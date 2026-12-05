@@ -94,3 +94,8 @@ Desktop.ini
 /tools/sequence-dragon-egg.md
 /tools/test_creative_airtight.cjs
 /tools/test_sequence_conversion.cjs
+
+# Private multiplayer connection settings
+/connection.local.*
+**/quickPlay/
+**/quickPlay*.json

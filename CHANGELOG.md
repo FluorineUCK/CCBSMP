@@ -21,7 +21,7 @@
 - 完整本地专用服启动、Hotai 补丁、召唤僵尸和正常保存退出测试通过；正式服加载现有世界并到达 Done，RCON 与 AutoModpack running。
 - AutoModpack 受控目录 342 个文件，生成索引 341 个（自动排除 AutoModpack 自身 JAR），逐项 SHA1/大小匹配；客户端共 136 个 JAR，含 AutoModpack。
 - 正式服停服备份 1063 个文件，975598326 字节；应用阶段 508 个受保护文件哈希未变。保留世界/认证数据、15 人白名单和原 TLS 身份。
-- 新完整 mrpack：CCBSMP-v1.1-20261125.mrpack；默认 zh_cn，预置 CCBSMP / server.example.invalid:25565，包含资源包、光影包及启用的 Hotai 补丁。作者用 class/badiff 档案继续保存在 tools/hotai，不重复作为运行补丁分发。
+- 新完整 mrpack：CCBSMP-v1.1-20261125.mrpack；默认 zh_cn，包含资源包、光影包及启用的 Hotai 补丁。作者用 class/badiff 档案继续保存在 tools/hotai，不重复作为运行补丁分发。
 - 已验证归档完整性和每个内容文件哈希；未在本轮实际启动该完整客户端进行多人交互回归。
 
 ## 历史测试版本 — 1.1.0-rc.1
