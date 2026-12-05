@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": {
+    "anvilcraft:exp_fluid": 20,
+    "anvilcraft:flowing_exp_fluid": 20
+  }
+}

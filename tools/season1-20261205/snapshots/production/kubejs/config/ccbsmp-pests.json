@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "entityTypes": ["spawn:stickbug"],
+  "dimensions": ["minecraft:overworld", "minecraft:the_nether", "minecraft:the_end"],
+  "manualCooldownMillis": 300000,
+  "maxEntitiesPerSweep": 500,
+  "maxSnapshotBytes": 8388608
+}

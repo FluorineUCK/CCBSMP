@@ -1,0 +1,53 @@
+{
+  "status": "isolated-dedicated-server-verified-not-deployed",
+  "target_mod_id": "spawn",
+  "target_version": "4.0.8-1.21.1",
+  "target_jar_sha256": "705dabdfb29b163500334a08c095b51ea8800db08b6c96ec430c52b30d6d9842",
+  "tested_side": "server",
+  "runtime_path": "hotai/com/ninni/spawn/server/events/ForgeEvents.badiff",
+  "class_source": {
+    "path": "tools/hotai/artifacts/com/ninni/spawn/server/events/ForgeEvents.class",
+    "sha256": "e600943dfa3b4e7bbf2c9f456e9298c94306d7ba978c31760192d5f4b4026a12"
+  },
+  "diff_source": {
+    "path": "tools/hotai/artifacts/com/ninni/spawn/server/events/ForgeEvents.badiff",
+    "sha256": "9b0766307d3b969c194c646af976176d756cad04a99e707cb363efceb7a737c0"
+  },
+  "original_source": {
+    "path": "tools/hotai/spawn-container/original/com/ninni/spawn/server/events/ForgeEvents.class",
+    "sha256": "285dd5dbdb6d5a22904fc1ea5fb52b9b415df8c93b7a8b5557c80e3c59bd302f"
+  },
+  "distribution": {
+    "path": "D:\\CCBSMP\\outputs\\hotai-spawn-container\\spawn-4.0.8-container-facing-hotai.zip",
+    "sha256": "97671b172cf632010ead689bdfbf6330a830ed07bdd1bb54ca04d2a5cc0946c7"
+  },
+  "tests": [
+    "original event reproduces missing ChestBlock.FACING on barrel",
+    "Hotai target patched on real NeoForge 21.1.265 dedicated server",
+    "186 event calls: 6 barrel directions, empty/bait/non-bait inventories, 4 chest directions, stale menu fallback",
+    "inventory stacks unchanged",
+    "save-all flush; clean stop exit 0",
+    "ASM BasicVerifier; reverse substitution exact event equality; all unrelated methods identical",
+    "normalized badiff serialize/deserialize/apply matches full class",
+    "two builds byte-identical class and badiff",
+    "wrong target JAR SHA rejected without output"
+  ],
+  "not_tested": [
+    "real player GUI and visual particles",
+    "full modpack/production world",
+    "multi-client concurrency",
+    "integrated client server"
+  ],
+  "repository_checks": {
+    "python_tests": "10 passed, 2 failed due to pre-existing unindexed pack files",
+    "verify_pack": "pre-existing unindexed files; pack and locks not edited",
+    "unindexed": [
+      "kubejs/config/ccbsmp-pests.json",
+      "kubejs/config/ccbsmp-trash.json",
+      "kubejs/server_scripts/ccbsmp/cleanup.js",
+      "kubejs/server_scripts/ccbsmp/pests.js"
+    ],
+    "stale": []
+  },
+  "evidence": "D:\\CCBSMP\\outputs\\hotai-spawn-container"
+}

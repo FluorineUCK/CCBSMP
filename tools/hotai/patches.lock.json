@@ -55,5 +55,62 @@
       "path": "tools/hotai/artifacts/net/abraxator/moresnifferflowers/mixins/client/CreativeInventoryScreenMixin.badiff",
       "sha256": "5e8b9ff990752872203c860ec44b73497473e33f3a68327ee945126d84bce77b"
     }
+  },
+  {
+    "path": "hotai/org/forsteri/ratatouille/compat/jei/RatatouilleJei$CategoryBuilder.badiff",
+    "sha256": "aa2f1b34bb6266ac553ebaf32cf1ea7b3c05ea7d5365a6828ec6b6c392a1511a",
+    "side": "client",
+    "target_mod_id": "ratatouille",
+    "target_file": "[机械动力：齿轮与麦穗] create_ratatouille-1.21.1-1.4.0.jar",
+    "target_jar_sha256": "718725af78207805901df06f5dbcbf5f5f30fb6def1795b07ff0b60c653df194",
+    "target_enabled": true,
+    "runtime_verified": true,
+    "note": "Isolated NeoForge 21.1.265 client with Create 6.0.10/JEI 19.76.1.481: Hotai applied; seven category types are RecipeHolder; 44 recipes including 5 composting; every registered recipe layout constructed. Baking empty in minimal fixture. No visual/manual UI or machine-processing acceptance.",
+    "class_source": {
+      "path": "tools/hotai/artifacts/org/forsteri/ratatouille/compat/jei/RatatouilleJei$CategoryBuilder.class",
+      "sha256": "f5dc3743793aaddb6b3b68983f89c572c165137dcb398dc382a12f509b584baf"
+    },
+    "diff_source": {
+      "path": "tools/hotai/artifacts/org/forsteri/ratatouille/compat/jei/RatatouilleJei$CategoryBuilder.badiff",
+      "sha256": "aa2f1b34bb6266ac553ebaf32cf1ea7b3c05ea7d5365a6828ec6b6c392a1511a"
+    }
+  },
+  {
+    "target_mod_id": "ratatouille",
+    "target_file": "[机械动力：齿轮与麦穗] create_ratatouille-1.21.1-1.4.0.jar",
+    "target_jar_sha256": "718725af78207805901df06f5dbcbf5f5f30fb6def1795b07ff0b60c653df194",
+    "path": "hotai/org/forsteri/ratatouille/content/compost_tower/CompostFluidTank.badiff",
+    "sha256": "c53a3489771050a925efa55b98f51ee240d914e4731cc192ef847b93411f6833",
+    "side": "both",
+    "target_enabled": true,
+    "runtime_verified": false,
+    "note": "2026-12-05 file/hash confirmed installed in production; this inventory is not a new gameplay regression test.",
+    "class_source": {
+      "path": "tools/hotai/artifacts/org/forsteri/ratatouille/content/compost_tower/CompostFluidTank.class",
+      "sha256": "117471785bf1174105ce1bf4ca685b0befaa32ae9253f5378ec981bcd5b6b473"
+    },
+    "diff_source": {
+      "path": "tools/hotai/artifacts/org/forsteri/ratatouille/content/compost_tower/CompostFluidTank.badiff",
+      "sha256": "c53a3489771050a925efa55b98f51ee240d914e4731cc192ef847b93411f6833"
+    }
+  },
+  {
+    "target_mod_id": "moresnifferflowers",
+    "target_file": "[更多嗅探兽花卉] MoreSnifferFlowers-1.21.1-neo-6.8.jar",
+    "target_jar_sha256": "1a84878443b85d9e9623fc59c7fa7fe31562030d669a2adf08780325aeb917b0",
+    "path": "hotai/net/abraxator/moresnifferflowers/blockentities/SaltemoneBlockEntity.badiff",
+    "sha256": "1f1f14431c6ce482dd555a3e82b9d09f34e67e95a041b34d26b3eb5df3b03021",
+    "side": "client",
+    "target_enabled": true,
+    "runtime_verified": false,
+    "note": "2026-12-05 file/hash confirmed installed in hotfix1; this inventory is not a new gameplay regression test.",
+    "class_source": {
+      "path": "tools/hotai/artifacts/net/abraxator/moresnifferflowers/blockentities/SaltemoneBlockEntity.class",
+      "sha256": "27b4118093326d35d34a742b5bbe7db711d12d500fc89abda2718eb897dbf17a"
+    },
+    "diff_source": {
+      "path": "tools/hotai/artifacts/net/abraxator/moresnifferflowers/blockentities/SaltemoneBlockEntity.badiff",
+      "sha256": "1f1f14431c6ce482dd555a3e82b9d09f34e67e95a041b34d26b3eb5df3b03021"
+    }
   }
 ]

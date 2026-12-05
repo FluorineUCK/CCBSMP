@@ -85,3 +85,6 @@ Desktop.ini
 /pack/oeb/
 /tools/server-world-backup/fixture-*/
 /tools/server-watchdog/fixture-*/
+
+# KubeJS web control credentials must never be versioned.
+**/kubejs/config/web_server.json

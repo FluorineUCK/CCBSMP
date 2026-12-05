@@ -1,0 +1,13 @@
+[
+  {
+    "matchFluid": [
+      "electroenergetics:plant_oil"
+    ],
+    "resultFluid": "createdieselgenerators:plant_oil",
+    "rules": {
+      "data": {
+        "recipe": "replace"
+      }
+    }
+  }
+]

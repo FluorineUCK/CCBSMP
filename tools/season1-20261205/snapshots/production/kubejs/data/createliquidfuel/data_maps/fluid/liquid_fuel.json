@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": {
+    "anvilcraft:oil": {
+      "burnTime": 20,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    }
+  }
+}

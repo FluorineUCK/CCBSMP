@@ -1,0 +1,598 @@
+{
+  "date": "2026-12-05",
+  "sources": {
+    "production": [
+      {
+        "path": "kubejs/config/ccbsmp-pests.json",
+        "sha256": "a1ca98edea965d45d5476451f2b7baf14c724c0525b9de744d7e33d6f6f7abf2",
+        "bytes": 240,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/config/ccbsmp-pests.json"
+      },
+      {
+        "path": "kubejs/config/ccbsmp-trash.json",
+        "sha256": "75a089386be277941fea2ad32af496c51cd3bdd870dddfb65cab904031f491be",
+        "bytes": 275,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/config/ccbsmp-trash.json"
+      },
+      {
+        "path": "kubejs/config/client.json",
+        "sha256": "0aeb4cb329b896e33a0777a1683b0b813a6f2f0adc5bc2cf3e6d10e18e442fef",
+        "bytes": 184,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/config/client.json"
+      },
+      {
+        "path": "kubejs/config/common.json",
+        "sha256": "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3",
+        "bytes": 446,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/config/common.json"
+      },
+      {
+        "path": "kubejs/server_scripts/main.js",
+        "sha256": "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f",
+        "bytes": 116,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/main.js"
+      },
+      {
+        "path": "kubejs/startup_scripts/main.js",
+        "sha256": "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe",
+        "bytes": 117,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/startup_scripts/main.js"
+      },
+      {
+        "path": "kubejs/assets/kubejs/textures/block/example_block.png",
+        "sha256": "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc",
+        "bytes": 247,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/assets/kubejs/textures/block/example_block.png"
+      },
+      {
+        "path": "kubejs/assets/kubejs/textures/item/example_item.png",
+        "sha256": "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b",
+        "bytes": 372,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/assets/kubejs/textures/item/example_item.png"
+      },
+      {
+        "path": "kubejs/data/createliquidfuel/data_maps/fluid/liquid_fuel.json",
+        "sha256": "b1bdc55bc12de9a072d80476b5a57258563d7b3c144b9c7d465b973ff4c9bfa3",
+        "bytes": 161,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/createliquidfuel/data_maps/fluid/liquid_fuel.json"
+      },
+      {
+        "path": "kubejs/data/create_enchantment_industry/data_maps/fluid/unit/experience.json",
+        "sha256": "c217f999d44f5e5fa083331350caf36d7b5c56a3823204534134c23aaa7254ec",
+        "bytes": 118,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/create_enchantment_industry/data_maps/fluid/unit/experience.json"
+      },
+      {
+        "path": "kubejs/data/oef/replacements/crude_oil.json",
+        "sha256": "7abea37cfc8f2ec5301d5c40dc6036bae8d2c648fa94fe4d971b09e76eb30f10",
+        "bytes": 201,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oef/replacements/crude_oil.json"
+      },
+      {
+        "path": "kubejs/data/oef/replacements/honey.json",
+        "sha256": "998f632c7f5f2bb507ea09bed6aa42b5133d3d791abf078b38a4c5d11eeb5076",
+        "bytes": 185,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oef/replacements/honey.json"
+      },
+      {
+        "path": "kubejs/data/oef/replacements/plant_oil.json",
+        "sha256": "93bed7aca8b28a5430f8bed52ee30e05f0363a2d184098ce675fb096b045e5c8",
+        "bytes": 214,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oef/replacements/plant_oil.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/amber.json",
+        "sha256": "85d8de1b3232f46f99ccf48f2e3703a412c8ca5015ed175b2e2161875fe844c9",
+        "bytes": 122,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/amber.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/brass_ingot.json",
+        "sha256": "05f0cb211932605572c7b56ab5680384eea45e876ef8f7d8be31bc574f7148cc",
+        "bytes": 116,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/brass_ingot.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/brass_nugget.json",
+        "sha256": "67376f0314bb9c9c04d749f42a7ea67a2d25fc8b300e484d7f62d8094fdf2015",
+        "bytes": 118,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/brass_nugget.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/cocoa_butter.json",
+        "sha256": "ee04e8d1d7e7cb9bc62ecf1449d9c5ad9c99bfd7d66e9ed81db67bf8b69cab21",
+        "bytes": 123,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/cocoa_butter.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/cocoa_powder.json",
+        "sha256": "833a591796ad3ab921a518ae9d68dd4d03f523c67c44faa7ae71db78a6243963",
+        "bytes": 123,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/cocoa_powder.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/copper_nugget.json",
+        "sha256": "4d4fe1f897872f17c151efd6e13e6bfb070193252eff135815fa343dd20a6cc5",
+        "bytes": 154,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/copper_nugget.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/dough.json",
+        "sha256": "e9189ad677d3b973f252ed826993d57e4fc7fe7886f602edea4e9c939be3cf14",
+        "bytes": 182,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/dough.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/raw_zinc.json",
+        "sha256": "0a8106790dbef382e2abcdbfd9f5b53373221d7ab47a15b94f5783aaa06b636e",
+        "bytes": 110,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/raw_zinc.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/rice_crop.json",
+        "sha256": "4784c886e9fefdcfd45a24158d614baf7eba3eb77cff5c259ae3a0b5919525b6",
+        "bytes": 125,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/rice_crop.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/sunflower.json",
+        "sha256": "e290caa46ee17a673d16adbb7b4a5d7209a351644b206c2ea102fc43f98cb49b",
+        "bytes": 110,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/sunflower.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/tomato.json",
+        "sha256": "7fc06c0bda149f710b43b7661fb57dd3185ecf967f8222e6a6cb489c0a1b8fb2",
+        "bytes": 124,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/tomato.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/wheat_flour.json",
+        "sha256": "a809748cf876fd94b0ad626afcc3e987e11ebe530f2176de7c00b767733d9102",
+        "bytes": 147,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/wheat_flour.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/zinc_ingot.json",
+        "sha256": "26bfd2428568c3c3960d88ec830f394511e5875af881f681137349f4a15a1b9a",
+        "bytes": 114,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/zinc_ingot.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/zinc_nugget.json",
+        "sha256": "bb23ce1e9472ca1cd4a20c74bea291be75085087fbb5ee1038b0c3eb72d04f5d",
+        "bytes": 116,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/zinc_nugget.json"
+      },
+      {
+        "path": "kubejs/data/oei/replacements/zinc_sheet.json",
+        "sha256": "d82f58113ce13c2c8dedd2aecfe80c0bea9f77c15cf7aea61e72a97f1b0bcf90",
+        "bytes": 153,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/data/oei/replacements/zinc_sheet.json"
+      },
+      {
+        "path": "kubejs/server_scripts/ccbsmp/cleanup.js",
+        "sha256": "1caddd7efa9a56dd77ac0062a99d0a4cfe425df83ec620942f32c179c8a8c396",
+        "bytes": 31481,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/ccbsmp/cleanup.js"
+      },
+      {
+        "path": "kubejs/server_scripts/ccbsmp/pests.js",
+        "sha256": "9b442714d05269c5f02a6cea2145e09a06f6147b5c882392c88b761de3e69df4",
+        "bytes": 19610,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/ccbsmp/pests.js"
+      },
+      {
+        "path": "kubejs/server_scripts/ccbsmp/seqconv_core.js",
+        "sha256": "36072091a853f8e08cba3ba3cc1c0ecba64cb029864fe7e879928aea34a71698",
+        "bytes": 42394,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/ccbsmp/seqconv_core.js"
+      },
+      {
+        "path": "kubejs/server_scripts/ccbsmp/trash-core.js.disabled",
+        "sha256": "c35212f2a9bad23757fc92bc9a665a12a6f3abe28d344f65210e285bc1b8289b",
+        "bytes": 5515,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/ccbsmp/trash-core.js.disabled"
+      },
+      {
+        "path": "kubejs/server_scripts/ccbsmp/trash-minecraft.js.disabled",
+        "sha256": "d5482b9d6ec27f4b7f3d0676505c8aeeb34031865536add3d23b4c6d4d046610",
+        "bytes": 16515,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/ccbsmp/trash-minecraft.js.disabled"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/unbreakable_smithing.js",
+        "sha256": "de55284700cc4b8519414a7326423c2355696bc11cc34e6bb2cff57937bf0b68",
+        "bytes": 2999,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/unbreakable_smithing.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/anvilcraft/exp_exchange.js",
+        "sha256": "62d1cd56bb3dcf61a1a2c4abd72cd2c88fdad9d65112faec656ce08d7f0349f0",
+        "bytes": 730,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/anvilcraft/exp_exchange.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/createdieselgenerator/blaze_rodz.js",
+        "sha256": "f8006235be488746498b45ee8701add381e2a9deb277d689054301966f8a735e",
+        "bytes": 576,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/createdieselgenerator/blaze_rodz.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/create_blaze_cake.js",
+        "sha256": "03c18d9633f1a757b795b701a4dbe4291d9a664d02eef6600e001648d41be893",
+        "bytes": 459,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/create_blaze_cake.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/creative_air.js",
+        "sha256": "f0a63ab8328ea587be52f662c310dac8ac61cdcc2bad2db8eb39cd9544e06911",
+        "bytes": 460,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/creative_air.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/creative_crate.js",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/creative_crate.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/creative_current_source.js",
+        "sha256": "696571a73768bafdf139362d5d2fe0874ff474db26cba50877103ccb7b538b88",
+        "bytes": 424,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/creative_current_source.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/creative_gas_canister.js",
+        "sha256": "349da71f81fbf105a47704acef22a7ed66b9e6dbaf136316b33126c8c0118a2c",
+        "bytes": 276,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/creative_gas_canister.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/creative_generator.js",
+        "sha256": "67c51a9170a444041ef205709107fd5e72ebbee7a087408a8a8b84e6225a6bd1",
+        "bytes": 712,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/creative_generator.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/creative_icecream.js",
+        "sha256": "2fbe5aef0876ba909ce06c00aca934f3716057e467d0cde458792df89af391fd",
+        "bytes": 705,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/creative_icecream.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/creative_items.js",
+        "sha256": "74ed003e15eca17ee0740c197b00005effa6085124862de441875d32fcf4592a",
+        "bytes": 4860,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/creative_items.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/creative_lazer.js",
+        "sha256": "d4cf0dd19bb64190108a4bf45916cae310ab246870f23e67439c8f93bc443920",
+        "bytes": 709,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/creative_lazer.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/creative_motor.js",
+        "sha256": "9442c24f9be5c797b723e3d53ec12194aacf36934efaf70fec5dd4f538b2df0b",
+        "bytes": 657,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/creative_motor.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/creative_physics_staff.js",
+        "sha256": "fa3251bd0c52282947b9f4bc6c90756ff88ff54f2d029d96ab40df151e7fdb48",
+        "bytes": 1115,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/creative_physics_staff.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/creative_train_relocator.js",
+        "sha256": "690413b252caaf43188ca235c970b5b9f88ded8787d85c83b718b07b0e856fcb",
+        "bytes": 250,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/creative_train_relocator.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/creative_votage_sources.js",
+        "sha256": "261949013843b1d4c0705c3b4a96d69e7109f1355bee02bb33a5892f240fe0c8",
+        "bytes": 539,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/creative_votage_sources.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/dragon_dust.js",
+        "sha256": "a4eabef970e36581c4d0074b4d0c1e44ae3b90393db997a99c2a4a84769c4431",
+        "bytes": 1492,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/dragon_dust.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/dragon_egg.js",
+        "sha256": "93f636579ab8a5bd237fac94e14999b5d284adc478865e2deb727df512b9d362",
+        "bytes": 1479,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/dragon_egg.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/world_shaper.js",
+        "sha256": "42d22efcfbd63e29ceefdcc59bf0793d3e2ddf9c8d2c57abf30b2dddf48dc1cb",
+        "bytes": 657,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/world_shaper.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/transform/creative_crate.js",
+        "sha256": "079d18cd9267aa7bf884ad88b6d479c1e28fa31177fbe2799d9b889bf3555156",
+        "bytes": 316,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/transform/creative_crate.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/transform/creative_fluid_tank.js",
+        "sha256": "4d110b7fd0c0d6e9f447fb1de5fb70133e3b70a8019294500ccd5e792ecc8caa",
+        "bytes": 784,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/transform/creative_fluid_tank.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/transform/creative_resister.js",
+        "sha256": "c4eaa36d83fa78e42965195557b60c37e80fc7a162929ee1f37937c264d50e12",
+        "bytes": 354,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/transform/creative_resister.js"
+      },
+      {
+        "path": "kubejs/server_scripts/recpies/creative_items/transform/creative_voltage_source.js",
+        "sha256": "c972da5bfb67762074a8bbacffbb917bd5bedbb6d1e1bf75ab7c33d7ba968b54",
+        "bytes": 376,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/server_scripts/recpies/creative_items/transform/creative_voltage_source.js"
+      },
+      {
+        "path": "kubejs/startup_scripts/recipes/creative_items/create_blaze_cake.js",
+        "sha256": "a6a1586c8c0d42de2a69560115a9786a2aaf9cee01537b4668ac8c3ab22fb171",
+        "bytes": 2170,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/startup_scripts/recipes/creative_items/create_blaze_cake.js"
+      },
+      {
+        "path": "kubejs/startup_scripts/recipes/seqconv/seqconv.js",
+        "sha256": "4d70bd70dd6d03099476e8642efbab571df8b36d333d3cdbc65b286127970e73",
+        "bytes": 2515,
+        "archive": "tools/season1-20261205/snapshots/production/kubejs/startup_scripts/recipes/seqconv/seqconv.js"
+      },
+      {
+        "path": "hotai/dev/leo/sableplayerragdoll/mob/MobRagdollSourceRecovery.badiff",
+        "sha256": "316e4265b82b08a117be0579411e02ca472c8b536cb3ce01ad9ad7c65c7788e3",
+        "bytes": 977,
+        "archive": "tools/season1-20261205/snapshots/production/hotai/dev/leo/sableplayerragdoll/mob/MobRagdollSourceRecovery.badiff"
+      },
+      {
+        "path": "hotai/org/forsteri/ratatouille/content/compost_tower/CompostFluidTank.badiff",
+        "sha256": "c53a3489771050a925efa55b98f51ee240d914e4731cc192ef847b93411f6833",
+        "bytes": 7376,
+        "archive": "tools/season1-20261205/snapshots/production/hotai/org/forsteri/ratatouille/content/compost_tower/CompostFluidTank.badiff"
+      }
+    ],
+    "test": [
+      {
+        "path": "kubejs/README.txt",
+        "sha256": "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af",
+        "bytes": 1203,
+        "archive": "tools/season1-20261205/snapshots/test/kubejs/README.txt"
+      },
+      {
+        "path": "kubejs/client_scripts/main.js",
+        "sha256": "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf",
+        "bytes": 116,
+        "archive": "tools/season1-20261205/snapshots/test/kubejs/client_scripts/main.js"
+      },
+      {
+        "path": "kubejs/config/client.json",
+        "sha256": "0aeb4cb329b896e33a0777a1683b0b813a6f2f0adc5bc2cf3e6d10e18e442fef",
+        "bytes": 184,
+        "archive": "tools/season1-20261205/snapshots/test/kubejs/config/client.json"
+      },
+      {
+        "path": "kubejs/config/common.json",
+        "sha256": "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3",
+        "bytes": 446,
+        "archive": "tools/season1-20261205/snapshots/test/kubejs/config/common.json"
+      },
+      {
+        "path": "kubejs/server_scripts/main.js",
+        "sha256": "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f",
+        "bytes": 116,
+        "archive": "tools/season1-20261205/snapshots/test/kubejs/server_scripts/main.js"
+      },
+      {
+        "path": "kubejs/startup_scripts/main.js",
+        "sha256": "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe",
+        "bytes": 117,
+        "archive": "tools/season1-20261205/snapshots/test/kubejs/startup_scripts/main.js"
+      },
+      {
+        "path": "kubejs/assets/kubejs/textures/block/example_block.png",
+        "sha256": "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc",
+        "bytes": 247,
+        "archive": "tools/season1-20261205/snapshots/test/kubejs/assets/kubejs/textures/block/example_block.png"
+      },
+      {
+        "path": "kubejs/assets/kubejs/textures/item/example_item.png",
+        "sha256": "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b",
+        "bytes": 372,
+        "archive": "tools/season1-20261205/snapshots/test/kubejs/assets/kubejs/textures/item/example_item.png"
+      },
+      {
+        "path": "hotai/ca/fxco/moreculling/mixin/models/cullshape/BlockStateBase_cullShapeMixin.class",
+        "sha256": "76a67f673208335a6d177fff8c4cfb46f4862f0787f1682f2ed94ebfe27ca916",
+        "bytes": 5295,
+        "archive": "tools/season1-20261205/snapshots/test/hotai/ca/fxco/moreculling/mixin/models/cullshape/BlockStateBase_cullShapeMixin.class"
+      },
+      {
+        "path": "hotai/com/ninni/spawn/server/events/ForgeEvents.badiff",
+        "sha256": "9b0766307d3b969c194c646af976176d756cad04a99e707cb363efceb7a737c0",
+        "bytes": 9468,
+        "archive": "tools/season1-20261205/snapshots/test/hotai/com/ninni/spawn/server/events/ForgeEvents.badiff"
+      },
+      {
+        "path": "hotai/com/simibubi/create/content/kinetics/press/PressingBehaviour.badiff",
+        "sha256": "3b9f53e1d4696a059bc240cc73ac88811c607c41bd7b9a10e35e4b5a10793cdf",
+        "bytes": 6312,
+        "archive": "tools/season1-20261205/snapshots/test/hotai/com/simibubi/create/content/kinetics/press/PressingBehaviour.badiff"
+      },
+      {
+        "path": "hotai/dev/leo/sableplayerragdoll/mob/MobRagdollSourceRecovery.badiff",
+        "sha256": "316e4265b82b08a117be0579411e02ca472c8b536cb3ce01ad9ad7c65c7788e3",
+        "bytes": 977,
+        "archive": "tools/season1-20261205/snapshots/test/hotai/dev/leo/sableplayerragdoll/mob/MobRagdollSourceRecovery.badiff"
+      },
+      {
+        "path": "hotai/net/abraxator/moresnifferflowers/blockentities/SaltemoneBlockEntity.badiff",
+        "sha256": "1f1f14431c6ce482dd555a3e82b9d09f34e67e95a041b34d26b3eb5df3b03021",
+        "bytes": 2268,
+        "archive": "tools/season1-20261205/snapshots/test/hotai/net/abraxator/moresnifferflowers/blockentities/SaltemoneBlockEntity.badiff"
+      },
+      {
+        "path": "hotai/net/abraxator/moresnifferflowers/mixins/client/CreativeInventoryScreenMixin.badiff",
+        "sha256": "5e8b9ff990752872203c860ec44b73497473e33f3a68327ee945126d84bce77b",
+        "bytes": 62,
+        "archive": "tools/season1-20261205/snapshots/test/hotai/net/abraxator/moresnifferflowers/mixins/client/CreativeInventoryScreenMixin.badiff"
+      },
+      {
+        "path": "hotai/org/forsteri/ratatouille/compat/jei/RatatouilleJei$CategoryBuilder.badiff",
+        "sha256": "aa2f1b34bb6266ac553ebaf32cf1ea7b3c05ea7d5365a6828ec6b6c392a1511a",
+        "bytes": 1079,
+        "archive": "tools/season1-20261205/snapshots/test/hotai/org/forsteri/ratatouille/compat/jei/RatatouilleJei$CategoryBuilder.badiff"
+      },
+      {
+        "path": "hotai/org/forsteri/ratatouille/content/compost_tower/CompostFluidTank.badiff",
+        "sha256": "c53a3489771050a925efa55b98f51ee240d914e4731cc192ef847b93411f6833",
+        "bytes": 7376,
+        "archive": "tools/season1-20261205/snapshots/test/hotai/org/forsteri/ratatouille/content/compost_tower/CompostFluidTank.badiff"
+      },
+      {
+        "path": "config/kaleidoscope_doll/custom/ccbsmp/lang/en_us.json",
+        "sha256": "b314e695c5e8821603828a81e513c3dc91a45c16816e325278eec33e6a958b7e",
+        "bytes": 151,
+        "archive": "tools/season1-20261205/snapshots/test/config/kaleidoscope_doll/custom/ccbsmp/lang/en_us.json"
+      },
+      {
+        "path": "config/kaleidoscope_doll/custom/ccbsmp/lang/zh_cn.json",
+        "sha256": "bf467442cf7704b605f2d70857a7d9570753aeb4b59ae57a1fd0f2ec7677d55a",
+        "bytes": 159,
+        "archive": "tools/season1-20261205/snapshots/test/config/kaleidoscope_doll/custom/ccbsmp/lang/zh_cn.json"
+      },
+      {
+        "path": "config/kaleidoscope_doll/custom/ccbsmp/models/geometry.test.ff0.json",
+        "sha256": "ed053be8514cd723519ab614825ad641641f62c9bd5c4e5076f6c5dcac9e1560",
+        "bytes": 6099,
+        "archive": "tools/season1-20261205/snapshots/test/config/kaleidoscope_doll/custom/ccbsmp/models/geometry.test.ff0.json"
+      },
+      {
+        "path": "config/kaleidoscope_doll/custom/ccbsmp/models/geometry.test.lmlawa.json",
+        "sha256": "c4235d4e29f56291bbe4f9a5614255490dbe237fd62255d8a3e37e232ccf50db",
+        "bytes": 4538,
+        "archive": "tools/season1-20261205/snapshots/test/config/kaleidoscope_doll/custom/ccbsmp/models/geometry.test.lmlawa.json"
+      },
+      {
+        "path": "config/kaleidoscope_doll/custom/ccbsmp/models/geometry.test.teto.json",
+        "sha256": "6404033aa94af04fc4452b66a98e40c56c1b95eaed4a2beb6a44e315ab1a371a",
+        "bytes": 5323,
+        "archive": "tools/season1-20261205/snapshots/test/config/kaleidoscope_doll/custom/ccbsmp/models/geometry.test.teto.json"
+      },
+      {
+        "path": "config/kaleidoscope_doll/custom/ccbsmp/models/geometry.test.zll.json",
+        "sha256": "527a0753b8b1934032b180e315cca2c77777edbed5e6004b0a68f758cd4a6f2d",
+        "bytes": 5141,
+        "archive": "tools/season1-20261205/snapshots/test/config/kaleidoscope_doll/custom/ccbsmp/models/geometry.test.zll.json"
+      },
+      {
+        "path": "config/kaleidoscope_doll/custom/ccbsmp/textures/geometry.test.ff0.png",
+        "sha256": "0c402b9df641153aa86464304c5ffb6a94f585eb3fe6ebb25aafa32e82c7af70",
+        "bytes": 3449,
+        "archive": "tools/season1-20261205/snapshots/test/config/kaleidoscope_doll/custom/ccbsmp/textures/geometry.test.ff0.png"
+      },
+      {
+        "path": "config/kaleidoscope_doll/custom/ccbsmp/textures/geometry.test.lmlawa.png",
+        "sha256": "c03b32c35855750a3d632d8717d4cb6adc698c3f43db2684400c74035e3797e2",
+        "bytes": 1995,
+        "archive": "tools/season1-20261205/snapshots/test/config/kaleidoscope_doll/custom/ccbsmp/textures/geometry.test.lmlawa.png"
+      },
+      {
+        "path": "config/kaleidoscope_doll/custom/ccbsmp/textures/geometry.test.teto.png",
+        "sha256": "3f12caae41b7b80c1bd1b6e960eed109aab51d34cbcafe8e8ddb932204ce39eb",
+        "bytes": 2567,
+        "archive": "tools/season1-20261205/snapshots/test/config/kaleidoscope_doll/custom/ccbsmp/textures/geometry.test.teto.png"
+      },
+      {
+        "path": "config/kaleidoscope_doll/custom/ccbsmp/textures/geometry.test.zll.png",
+        "sha256": "e92acf609f09dee65b125526d6d3e17e2da55f10f083b78365c76634029af895",
+        "bytes": 2357,
+        "archive": "tools/season1-20261205/snapshots/test/config/kaleidoscope_doll/custom/ccbsmp/textures/geometry.test.zll.png"
+      }
+    ],
+    "hotfix1": [
+      {
+        "path": "kubejs/README.txt",
+        "sha256": "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af",
+        "bytes": 1203,
+        "archive": "tools/season1-20261205/snapshots/hotfix1/kubejs/README.txt"
+      },
+      {
+        "path": "kubejs/client_scripts/main.js",
+        "sha256": "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf",
+        "bytes": 116,
+        "archive": "tools/season1-20261205/snapshots/hotfix1/kubejs/client_scripts/main.js"
+      },
+      {
+        "path": "kubejs/config/client.json",
+        "sha256": "0aeb4cb329b896e33a0777a1683b0b813a6f2f0adc5bc2cf3e6d10e18e442fef",
+        "bytes": 184,
+        "archive": "tools/season1-20261205/snapshots/hotfix1/kubejs/config/client.json"
+      },
+      {
+        "path": "kubejs/config/common.json",
+        "sha256": "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3",
+        "bytes": 446,
+        "archive": "tools/season1-20261205/snapshots/hotfix1/kubejs/config/common.json"
+      },
+      {
+        "path": "kubejs/server_scripts/main.js",
+        "sha256": "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f",
+        "bytes": 116,
+        "archive": "tools/season1-20261205/snapshots/hotfix1/kubejs/server_scripts/main.js"
+      },
+      {
+        "path": "kubejs/startup_scripts/main.js",
+        "sha256": "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe",
+        "bytes": 117,
+        "archive": "tools/season1-20261205/snapshots/hotfix1/kubejs/startup_scripts/main.js"
+      },
+      {
+        "path": "kubejs/assets/kubejs/textures/block/example_block.png",
+        "sha256": "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc",
+        "bytes": 247,
+        "archive": "tools/season1-20261205/snapshots/hotfix1/kubejs/assets/kubejs/textures/block/example_block.png"
+      },
+      {
+        "path": "kubejs/assets/kubejs/textures/item/example_item.png",
+        "sha256": "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b",
+        "bytes": 372,
+        "archive": "tools/season1-20261205/snapshots/hotfix1/kubejs/assets/kubejs/textures/item/example_item.png"
+      },
+      {
+        "path": "hotai/dev/leo/sableplayerragdoll/mob/MobRagdollSourceRecovery.badiff",
+        "sha256": "316e4265b82b08a117be0579411e02ca472c8b536cb3ce01ad9ad7c65c7788e3",
+        "bytes": 977,
+        "archive": "tools/season1-20261205/snapshots/hotfix1/hotai/dev/leo/sableplayerragdoll/mob/MobRagdollSourceRecovery.badiff"
+      },
+      {
+        "path": "hotai/net/abraxator/moresnifferflowers/blockentities/SaltemoneBlockEntity.badiff",
+        "sha256": "1f1f14431c6ce482dd555a3e82b9d09f34e67e95a041b34d26b3eb5df3b03021",
+        "bytes": 2268,
+        "archive": "tools/season1-20261205/snapshots/hotfix1/hotai/net/abraxator/moresnifferflowers/blockentities/SaltemoneBlockEntity.badiff"
+      }
+    ]
+  },
+  "excluded": [
+    "kubejs/config/web_server.json (authentication secret)",
+    "runtime caches, worlds, player data, logs"
+  ],
+  "removed_from_runtime_preserved_in_pre_sync": [
+    "kubejs/server_scripts/diesel_generator_recipes.js",
+    "kubejs/server_scripts/ccbsmp/creative_airtight.js",
+    "kubejs/server_scripts/ccbsmp/sequence_conversion_core.js",
+    "kubejs/server_scripts/ccbsmp/sequence_dragon_egg.js",
+    "kubejs/startup_scripts/ccbsmp_sequence_api.js"
+  ]
+}

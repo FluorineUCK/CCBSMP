@@ -1,0 +1,8 @@
+[
+  {
+    "matchItems": [
+      "minecraft:sunflower"
+    ],
+    "resultItems": "spawn:sunflower"
+  }
+]

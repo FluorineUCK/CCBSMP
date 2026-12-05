@@ -1,0 +1,26 @@
+{
+  "status": "candidate-not-deployed",
+  "target_mod_id": "create",
+  "target_version": "6.0.10",
+  "target_jar_sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+  "side": "both",
+  "class_source": {
+    "path": "tools/hotai/artifacts/com/simibubi/create/content/kinetics/press/PressingBehaviour.class",
+    "sha256": "9684a850ef0409a91a5791e884742237d56b48585603504456fe7ecc7c09f145"
+  },
+  "diff_source": {
+    "path": "tools/hotai/artifacts/com/simibubi/create/content/kinetics/press/PressingBehaviour.badiff",
+    "sha256": "3b9f53e1d4696a059bc240cc73ac88811c607c41bd7b9a10e35e4b5a10793cdf"
+  },
+  "original_source": {
+    "path": "tools/hotai/press-empty/original/com/simibubi/create/content/kinetics/press/PressingBehaviour.class",
+    "sha256": "7aab75b917d925de24f200ef0fa29a02d5e50f435f0fa203847b2d1fe7e7a567"
+  },
+  "validation": {
+    "baseline_empty_stack_exception_reproduced": true,
+    "client_in_process_regression": true,
+    "dedicated_server_serialization_regression": true,
+    "full_pack_multi_client_gameplay": false
+  },
+  "evidence_dir": "D:\\CCBSMP\\outputs\\hotai-press-empty"
+}

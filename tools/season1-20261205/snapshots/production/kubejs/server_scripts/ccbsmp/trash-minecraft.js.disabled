@@ -1,0 +1,278 @@
+// priority: 0
+// Server-only shared trash. No player inventory capture and no /kill command.
+(function () {
+  var Files = Java.loadClass('java.nio.file.Files');
+  var Paths = Java.loadClass('java.nio.file.Paths');
+  var UTF8 = Java.loadClass('java.nio.charset.StandardCharsets').UTF_8;
+  var Copy = Java.loadClass('java.nio.file.StandardCopyOption');
+  var Open = Java.loadClass('java.nio.file.StandardOpenOption');
+  var Channel = Java.loadClass('java.nio.channels.FileChannel');
+  var ByteBuffer = Java.loadClass('java.nio.ByteBuffer');
+  var JString = Java.loadClass('java.lang.String');
+  var LevelResource = Java.loadClass('net.minecraft.world.level.storage.LevelResource');
+  var Stack = Java.loadClass('net.minecraft.world.item.ItemStack');
+  var TagParser = Java.loadClass('net.minecraft.nbt.TagParser');
+  var NbtIo = Java.loadClass('net.minecraft.nbt.NbtIo');
+  var NbtAccounter = Java.loadClass('net.minecraft.nbt.NbtAccounter');
+  var ItemEntity = Java.loadClass('net.minecraft.world.entity.item.ItemEntity');
+  var Registries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries');
+  var ChestData = Java.loadClass('dev.latvian.mods.kubejs.gui.chest.ChestMenuData');
+  var ChestMenu = Java.loadClass('dev.latvian.mods.kubejs.gui.chest.CustomChestMenu');
+  var MenuProvider = Java.loadClass('net.minecraft.world.SimpleMenuProvider');
+  var ClickType = Java.loadClass('net.minecraft.world.inventory.ClickType');
+  var runtime = null;
+  var lastTickSecond = -1;
+  var generation = Number(global.CCBTrashGeneration || 0) + 1;
+  if (global.CCBTrashShutdown) global.CCBTrashShutdown();
+  global.CCBTrashGeneration = generation;
+  var cfg = JSON.parse(String(Files.readString(Paths.get('kubejs/config/ccbsmp-trash.json'), UTF8)));
+  if (!Array.isArray(cfg.dimensions) || cfg.dimensions.length === 0 || cfg.pageSize !== 45 ||
+      cfg.maxEntitiesPerSweep < 1 || cfg.maxSnapshotBytes < 1024 || cfg.claimCooldownMillis < 0) {
+    throw new Error('Invalid ccbsmp-trash.json configuration');
+  }
+  function now() { return Date.now(); }
+  function parseStack(server, snbt) {
+    var result = Stack.parse(server.registryAccess(), TagParser.parseTag(String(snbt)));
+    if (!result.isPresent() || result.get().isEmpty()) throw new Error('无法完整解码物品快照');
+    return result.get();
+  }
+  function same(a, b) { return a.getCount() === b.getCount() && Stack.isSameItemSameComponents(a, b); }
+  function snapshot(server, entity) {
+    var stack = entity.getItem().copy();
+    var snbt = String(stack.save(server.registryAccess()).toString());
+    if (!same(stack, parseStack(server, snbt))) throw new Error('物品序列化回读不一致，取消清理');
+    return {uuid: String(entity.getUUID()), dimension: String(entity.level().dimension().location()),
+      position: [entity.getX(), entity.getY(), entity.getZ()],
+      item: String(Registries.ITEM.getKey(stack.getItem())), count: stack.getCount(), snbt: snbt};
+  }
+  function store(root) {
+    Files.createDirectories(root);
+    function path(name) {
+      if (!/^[a-z0-9-]+\.json$/.test(name)) throw new Error('Invalid state filename');
+      return root.resolve(name);
+    }
+    function read(name) {
+      var p = path(name);
+      return Files.exists(p) ? JSON.parse(String(Files.readString(p, UTF8))) : null;
+    }
+    function write(name, value) {
+      var bytes = new JString(JSON.stringify(value)).getBytes(UTF8);
+      if (bytes.length > cfg.maxSnapshotBytes) throw new Error('快照超出大小限制，未继续清理/领取');
+      var target = path(name), temp = root.resolve(name + '.tmp');
+      var channel = Channel.open(temp, Open.CREATE, Open.TRUNCATE_EXISTING, Open.WRITE);
+      try {
+        var buffer = ByteBuffer.wrap(bytes);
+        while (buffer.hasRemaining()) channel.write(buffer);
+        channel.force(true);
+      } finally { channel.close(); }
+      // Fail closed if the filesystem cannot perform an atomic replacement.
+      Files.move(temp, target, Copy.ATOMIC_MOVE, Copy.REPLACE_EXISTING);
+    }
+    function audit(event) {
+      var log = root.resolve('audit.jsonl');
+      if (Files.exists(log) && Files.size(log) >= cfg.auditRotateBytes) Files.move(log, root.resolve('audit.previous.jsonl'), Copy.REPLACE_EXISTING);
+      var channel = Channel.open(log, Open.CREATE, Open.APPEND, Open.WRITE);
+      try {
+        var buffer = ByteBuffer.wrap(new JString(JSON.stringify(event) + '\n').getBytes(UTF8));
+        while (buffer.hasRemaining()) channel.write(buffer);
+        channel.force(true);
+      } finally { channel.close(); }
+      console.info('[CCBTrash] ' + event.type + ' ' + JSON.stringify(event.data));
+    }
+    return {read: read, write: write, remove: function (name) { Files.deleteIfExists(path(name)); }, audit: audit};
+  }
+  function tell(server, text) { server.getPlayerList().broadcastSystemMessage(Text.of(text), false); }
+  function collect(server) {
+    var selected = [];
+    var worlds = server.getAllLevels().iterator();
+    while (worlds.hasNext()) {
+      var level = worlds.next();
+      if (cfg.dimensions.indexOf(String(level.dimension().location())) < 0) continue;
+      var entities = level.getAllEntities().iterator();
+      while (entities.hasNext()) {
+        var entity = entities.next();
+        if (String(Registries.ENTITY_TYPE.getKey(entity.getType())) !== 'minecraft:item' || entity.isRemoved() || entity.getItem().isEmpty()) continue;
+        if (selected.length >= cfg.maxEntitiesPerSweep) throw new Error('掉落物超过安全上限，未移除任何物品，请管理员分批处理');
+        selected.push({record: snapshot(server, entity), entity: entity});
+      }
+    }
+    return selected;
+  }
+  function freeSlots(player, count) {
+    var slots = [], inv = player.getInventory();
+    for (var i = 0; i < 36 && slots.length < count; i++) if (inv.getItem(i).isEmpty()) slots.push(i);
+    return slots;
+  }
+  function minecraftHost(server, storage) {
+    var delivered = {};
+    return {
+      now: now, read: storage.read, write: storage.write, remove: storage.remove, audit: storage.audit,
+      notice: function (message) { tell(server, message); },
+      collect: function () { return collect(server); },
+      discard: function (entity) { entity.discard(); if (!entity.isRemoved()) throw new Error('实体移除失败'); },
+      flush: function () { if (!server.saveEverything(true, true, true)) throw new Error('世界保存未成功'); },
+      playerId: function (player) { return String(player.getUUID()) + '/' + player.getGameProfile().getName(); },
+      canReceive: function (player, entry) {
+        var stack = parseStack(server, entry.snbt);
+        var required = Math.ceil(stack.getCount() / stack.getMaxStackSize());
+        return freeSlots(player, required).length === required;
+      },
+      deliver: function (player, entry) {
+        var stack = parseStack(server, entry.snbt), max = stack.getMaxStackSize();
+        var count = stack.getCount(), slots = freeSlots(player, Math.ceil(count / max));
+        if (slots.length !== Math.ceil(count / max)) throw new Error('背包空位发生变化');
+        var result = [];
+        slots.forEach(function (slot) {
+          var part = stack.copyWithCount(Math.min(count, max));
+          count -= part.getCount();
+          player.getInventory().setItem(slot, part);
+          result.push({slot: slot, snbt: String(part.save(server.registryAccess()))});
+        });
+        player.getInventory().setChanged();
+        player.inventoryMenu.broadcastFullState();
+        delivered[String(player.getUUID())] = result;
+      },
+      savePlayer: function (player) {
+        server.getPlayerList().saveAll();
+        // Minecraft catches player-save I/O failures internally; verify the actual file.
+        var p = server.getWorldPath(LevelResource.PLAYER_DATA_DIR).resolve(String(player.getUUID()) + '.dat');
+        var inventory = NbtIo.readCompressed(p, NbtAccounter.unlimitedHeap()).getList('Inventory', 10);
+        delivered[String(player.getUUID())].forEach(function (expected) {
+          var matched = false;
+          for (var i = 0; i < inventory.size(); i++) {
+            var tag = inventory.getCompound(i);
+            if ((tag.getByte('Slot') & 255) !== expected.slot) continue;
+            var actual = Stack.parse(server.registryAccess(), tag);
+            matched = actual.isPresent() && same(actual.get(), parseStack(server, expected.snbt));
+          }
+          if (!matched) throw new Error('玩家存档未确认写入，本次领取已锁定，请联系管理员');
+        });
+        delete delivered[String(player.getUUID())];
+      }
+    };
+  }
+  function ensure(server) {
+    if (!runtime) {
+      var root = server.getWorldPath(LevelResource.ROOT).resolve('ccbsmp-trash');
+      var storage = store(root);
+      var host = minecraftHost(server, storage);
+      runtime = {server: server, storage: storage, host: host, core: global.CCBTrashCore.create(host, cfg), viewers: {}, cooldown: {}};
+      storage.audit({time: now(), type: 'loaded', data: runtime.core.status()});
+    }
+    return runtime;
+  }
+  function report(server, error) {
+    console.error('[CCBTrash] ' + String(error));
+    tell(server, '[扫地阿姨] 本次操作已停止：' + String(error) + '。未确认的物品不会自动重复发放，请联系管理员。');
+  }
+  function makeData(player, rt, page, refresh) {
+    var entries = rt.core.available(), batch = rt.core.status().batch;
+    var pages = Math.max(1, Math.ceil(entries.length / cfg.pageSize));
+    page = Math.max(0, Math.min(page, pages - 1));
+    var data = new ChestData(player, Text.of('公共垃圾桶 ' + (page + 1) + '/' + pages), 6);
+    // Do not call openChestGUI/captureInventory or map any slots to player inventory.
+    data.playerSlots = false;
+    data.anyClicked = function (event) { event.setHandled(); };
+    function button(index, stack, action) {
+      var slot = data.getSlot(index % 9, Math.floor(index / 9));
+      slot.setItem(stack);
+      slot.setLeftClicked(function (event) {
+        event.setHandled();
+        if (global.CCBTrashGeneration !== generation) { player.closeContainer(); return; }
+        action();
+      });
+    }
+    entries.slice(page * cfg.pageSize, (page + 1) * cfg.pageSize).forEach(function (entry, index) {
+      button(index, parseStack(rt.server, entry.snbt), function () {
+        var uuid = String(player.getUUID());
+        if (now() < (rt.cooldown[uuid] || 0)) return;
+        rt.cooldown[uuid] = now() + cfg.claimCooldownMillis;
+        try {
+          var ok = rt.core.claim(player, batch, entry.uuid);
+          player.sendSystemMessage(Text.of(ok ? '[垃圾桶] 已取回 ' + entry.count + ' 件物品。' : '[垃圾桶] 物品已被领取、批次已更新或背包没有足够空位。'));
+          refresh(page);
+        } catch (error) { player.closeContainer(); report(rt.server, error); }
+      });
+    });
+    button(45, Item.of('minecraft:arrow').withCustomName(Text.of('上一页')), function () { refresh(page - 1); });
+    button(49, Item.of('minecraft:paper').withCustomName(Text.of('剩余 ' + entries.length + ' 组｜左键领取｜需要空背包格')), function () { refresh(page); });
+    button(53, Item.of('minecraft:arrow').withCustomName(Text.of('下一页')), function () { refresh(page + 1); });
+    return data;
+  }
+  function openTrash(player, page) {
+    var rt = ensure(player.getServer());
+    if (!player.containerMenu.getCarried().isEmpty()) { player.sendSystemMessage(Text.of('[垃圾桶] 请先放回鼠标上拿着的物品。')); return; }
+    if (rt.core.status().blocked) { player.sendSystemMessage(Text.of('[垃圾桶] 存在未完成事务，等待管理员检查。')); return; }
+    var data = makeData(player, rt, page, function (next) { openTrash(player, next); });
+    player.openMenu(new MenuProvider(function (id, inv, ignored) { return new ChestMenu(id, data); }, data.title));
+    rt.viewers[String(player.getUUID())] = {player: player, menu: player.containerMenu};
+  }
+  function closeViewers(rt) {
+    Object.keys(rt.viewers).forEach(function (id) {
+      var viewer = rt.viewers[id];
+      if (viewer.player.containerMenu === viewer.menu) viewer.player.closeContainer();
+    });
+    rt.viewers = {};
+  }
+  global.CCBTrashShutdown = function () {
+    if (!runtime) return;
+    if (runtime.core.cancel()) tell(runtime.server, '[扫地阿姨] 脚本重新加载，本轮倒计时取消；等待下一次计划任务。');
+    closeViewers(runtime);
+  };
+  function selftest(server) {
+    // Detached native ItemEntity: never added to a world or public trash batch.
+    var rt = ensure(server), root = server.getWorldPath(LevelResource.ROOT).resolve('ccbsmp-trash').resolve('selftests').resolve(String(now()));
+    var storage = store(root), host = minecraftHost(server, storage);
+    var sample = parseStack(server, '{id:"minecraft:diamond_sword",count:1,components:{"minecraft:custom_name":\'{"text":"CCB回收测试"}\',"minecraft:damage":17,"minecraft:enchantments":{levels:{"minecraft:sharpness":3}},"minecraft:custom_data":{ccb_test:1}}}');
+    var entity = new ItemEntity(server.overworld(), 0, -60, 0, sample.copy());
+    var entry = snapshot(server, entity), received = null;
+    host.collect = function () { return [{record: entry, entity: entity}]; };
+    host.notice = function () {};
+    host.flush = function () {};
+    host.canReceive = function () { return true; };
+    host.playerId = function () { return 'isolated-selftest'; };
+    host.deliver = function (player, record) { received = parseStack(server, record.snbt); };
+    host.savePlayer = function () { storage.write('test-player.json', {snbt: String(received.save(server.registryAccess()))}); };
+    var core = global.CCBTrashCore.create(host, cfg);
+    core.sweep();
+    if (!entity.isRemoved() || !same(sample, parseStack(server, core.available()[0].snbt))) throw new Error('Native archive roundtrip failed');
+    core = global.CCBTrashCore.create(host, cfg);
+    if (!core.claim(null, core.status().batch, entry.uuid) || !same(sample, received)) throw new Error('Claim roundtrip failed');
+    core = global.CCBTrashCore.create(host, cfg);
+    if (core.claim(null, core.status().batch, entry.uuid) || core.available().length !== 0) throw new Error('Duplicate claim guard failed');
+    storage.audit({time: now(), type: 'selftest_passed', data: {nativeComponents: true, nativeDiscard: true, diskReload: true, duplicateBlocked: true, publicItemsAffected: 0}});
+    return String(root);
+  }
+  ServerEvents.commandRegistry(function (event) {
+    var C = event.commands;
+    event.register(C.literal('trash').requires(function (source) { return source.isPlayer(); }).executes(function (ctx) {
+      try { openTrash(ctx.source.getPlayerOrException(), 0); return 1; }
+      catch (error) { ctx.source.sendFailure(Text.of('[垃圾桶] ' + String(error))); return 0; }
+    }));
+    function command(name, fn) {
+      return C.literal(name).executes(function (ctx) {
+        try {
+          var message = fn(ensure(ctx.source.getServer()));
+          ctx.source.sendSuccess(function () { return Text.of(message); }, false);
+          return 1;
+        } catch (error) { ctx.source.sendFailure(Text.of('[CCBTrash] ' + String(error))); console.error('[CCBTrash] ' + String(error)); return 0; }
+      });
+    }
+    event.register(C.literal('ccbsmp_cleanup').requires(function (source) { return source.hasPermission(2); })
+      .then(command('start', function (rt) { return rt.core.start() ? '已开始 10 分钟清理倒计时。' : '未启动：已有倒计时或未完成事务。'; }))
+      .then(command('cancel', function (rt) { var result = rt.core.cancel(); if (result) tell(rt.server, '[扫地阿姨] 本轮清理已取消。'); return result ? '倒计时已取消。' : '没有倒计时。'; }))
+      .then(command('status', function (rt) { return JSON.stringify(rt.core.status()) + ' available=' + rt.core.available().length; }))
+      .then(command('selftest', function (rt) { return 'SELFTEST PASSED ' + selftest(rt.server); })));
+  });
+  ServerEvents.tick(function (event) {
+    var second = Math.floor(now() / 1000);
+    if (second === lastTickSecond || !runtime) return;
+    lastTickSecond = second;
+    try {
+      var status = runtime.core.status();
+      if (status.countdown && now() >= status.deadline) closeViewers(runtime);
+      runtime.core.tick();
+    } catch (error) { report(event.server, error); }
+  });
+  console.info('[CCBTrash] Scripts registered; schedule requires ccbsmp_cleanup start.');
+})();

@@ -64,7 +64,7 @@ python -m unittest discover -s tools -p "test_*.py"
 
 格式参考：https://packwiz.infra.link/reference/pack-format/pack-toml/
 
-## 2026-11-28 同步基线
+## 历史：2026-11-28 同步基线
 
 - 客户端以 `CCBSMP v1.1 Hotfix 1` 为准；正式服只读核对，不在这次 Git 同步中部署或重启。
 - `pack/mods` 是客户端与服务端的联合清单，按 `side` 筛选。ModernFix、Lithium 和 Fuck Sable 当前仅服务端；认证模组继续由 `deploy/auth/version.lock.json` 管理。
@@ -96,3 +96,7 @@ pack/kubejs/data/oeb/replacements/*.json
 ## 致谢
 
 感谢 [YunXian_LI（@YunXianLI338）](https://github.com/YunXianLI338) 为 CCBSMP 提供两个 KubeJS JavaScript 脚本，帮助完善整合包。
+
+## 一周目结档前盘点（2026-12-05）
+
+最新脚本、补丁状态与来源见 [归档清单](tools/season1-20261205/README.md)。正式服脚本已对齐；Test 候选和已回滚补丁单独归档，不自动部署。此为代码归档，不是最终结档或客户端发布。

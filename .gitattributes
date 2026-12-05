@@ -13,3 +13,7 @@
 
 # Pack hashes refer to exact payload bytes; disable checkout line-ending conversion.
 /pack/** -text
+
+# Exact-byte season-one evidence snapshots.
+/tools/season1-20261205/snapshots/** -text
+/tools/season1-20261205/pre-sync/** -text

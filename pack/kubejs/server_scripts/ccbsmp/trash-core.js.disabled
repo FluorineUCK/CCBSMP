@@ -1,0 +1,107 @@
+// priority: 100
+// Transaction/state logic; Minecraft/filesystem details are supplied by the host adapter.
+var CCBTrashCore = (function () {
+  function clone(value) { return JSON.parse(JSON.stringify(value)); }
+  function create(host, options) {
+    var cfg = options || {};
+    var countdown = null;
+    var last = host.read('last.json');
+    var blocked = !!host.read('pending.json');
+    var claims = host.read('claims.json') || {batch: null, entries: {}};
+    var busy = false;
+    function uncertainClaims() {
+      return Object.keys(claims.entries).some(function (id) { return claims.entries[id].state === 'reserved'; });
+    }
+    function record(type, data) { host.audit({time: host.now(), type: type, data: data}); }
+    function status() {
+      return {blocked: blocked || uncertainClaims(), countdown: !!countdown, deadline: countdown ? countdown.deadline : null,
+        batch: last ? last.id : null, entries: last ? last.entries.length : 0};
+    }
+    function available() {
+      if (blocked || busy || !last) return [];
+      return last.entries.filter(function (e) { return claims.batch !== last.id || !claims.entries[e.uuid]; });
+    }
+    function clean() {
+      if (blocked || busy || uncertainClaims()) throw new Error('存在未完成事务，禁止清理');
+      busy = true;
+      var started = host.now();
+      try {
+        var selected = host.collect();
+        var batch = {schema: 1, id: String(started), created: started, entries: [], items: 0};
+        if (last && last.id === batch.id) batch.id += '-next';
+        selected.forEach(function (entry) { batch.entries.push(clone(entry.record)); batch.items += entry.record.count; });
+        // One snapshot and all discards happen on the same server-thread callback.
+        if (last) host.write('previous.json', last);
+        host.write('previous-claims.json', claims);
+        host.write('pending.json', {schema: 1, phase: 'prepared', batch: batch});
+        record('cleanup_prepared', {batch: batch.id, entities: selected.length, items: batch.items});
+        selected.forEach(function (entry) { host.discard(entry.entity); });
+        host.flush();
+        host.write('last.json', batch);
+        host.remove('pending.json');
+        last = batch;
+        claims = {batch: batch.id, entries: {}};
+        record('cleanup_complete', {batch: batch.id, entities: selected.length, items: batch.items, milliseconds: host.now() - started});
+        host.notice('[扫地阿姨] 清理完成：' + selected.length + ' 个掉落物实体，共 ' + batch.items + ' 件物品，耗时 ' + (host.now() - started) + 'ms。输入 /trash 取回，下一轮成功清理后替换。');
+        return clone(batch);
+      } catch (error) {
+        blocked = !!host.read('pending.json');
+        throw error;
+      } finally { busy = false; }
+    }
+    function start() {
+      if (countdown || busy || blocked || uncertainClaims()) return false;
+      countdown = {deadline: host.now() + 600000, five: false, second: -1};
+      record('countdown_start', {deadline: countdown.deadline});
+      host.notice('[扫地阿姨] 10 分钟后清理掉落物；可通过 /trash 取回上一轮物品，下轮成功清理后将替换。');
+      return true;
+    }
+    function cancel() {
+      var had = !!countdown;
+      countdown = null;
+      if (had) record('countdown_cancelled', {});
+      return had;
+    }
+    function claim(player, batchId, uuid) {
+      if (blocked || busy || !last || last.id !== batchId) return false;
+      if (claims.batch !== last.id) claims = {batch: last.id, entries: {}};
+      if (claims.entries[uuid]) return false;
+      var found = last.entries.filter(function (e) { return e.uuid === uuid; });
+      if (found.length !== 1 || !host.canReceive(player, found[0])) return false;
+      busy = true;
+      var entry = found[0];
+      try {
+        claims.entries[uuid] = {state: 'reserved', player: host.playerId ? host.playerId(player) : String(player), time: host.now()};
+        host.write('claims.json', claims);
+        record('claim_reserved', {batch: batchId, uuid: uuid, player: claims.entries[uuid].player, item: entry.item, count: entry.count});
+        host.deliver(player, entry);
+        host.savePlayer(player);
+        claims.entries[uuid].state = 'claimed';
+        host.write('claims.json', claims);
+        record('claim_complete', {batch: batchId, uuid: uuid, player: claims.entries[uuid].player, item: entry.item, count: entry.count});
+        return true;
+      } catch (error) {
+        // A persisted reservation is never automatically retried after a crash/error.
+        claims.entries[uuid].state = 'reserved';
+        throw error;
+      } finally { busy = false; }
+    }
+    function tick() {
+      if (!countdown) return;
+      var left = Math.ceil((countdown.deadline - host.now()) / 1000);
+      if (left <= 0) { countdown = null; clean(); return; }
+      if (left <= 300 && !countdown.five) {
+        countdown.five = true;
+        host.notice('[扫地阿姨] 5 分钟后清理掉落物，请及时收好物品。');
+      }
+      if (left <= 10 && left !== countdown.second) {
+        countdown.second = left;
+        host.notice('[扫地阿姨] 距离清理还有 ' + left + ' 秒。');
+      }
+    }
+    return {start: start, tick: tick, status: status, sweep: clean, available: available, claim: claim, cancel: cancel};
+  }
+  return {create: create};
+})();
+if (typeof module !== 'undefined' && module.exports) module.exports = CCBTrashCore;
+else global.CCBTrashCore = CCBTrashCore;

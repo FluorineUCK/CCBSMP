@@ -1,0 +1,9 @@
+{
+  "dimensions": ["minecraft:overworld", "minecraft:the_nether", "minecraft:the_end"],
+  "maxEntitiesPerSweep": 10000,
+  "maxSnapshotBytes": 33554432,
+  "playerDataReadBudgetBytes": 67108864,
+  "pageSize": 45,
+  "claimCooldownMillis": 1000,
+  "auditRotateBytes": 16777216
+}

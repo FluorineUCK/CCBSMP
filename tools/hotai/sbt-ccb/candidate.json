@@ -1,0 +1,58 @@
+{
+  "status": "production-attempt-rolled-back",
+  "production_result": "2026-11-30: paired lifecycle patches loaded, but SBT storage reader failed with Invalid sector span on the existing world. Restored verified pre-deployment world and Fuck Sable. Do not redeploy before storage compatibility investigation.",
+  "installation": "paired; lifecycleGuard=true; no Fuck Sable",
+  "tested_side": "server",
+  "patches": [
+    {
+      "target_mod_id": "sablebettertps",
+      "target_jar_sha256": "8339cb2a64cb5b3b6b72717bfccb290b6c037d6f92f1ce6f8ef2ba91fbf4cff3",
+      "runtime_path": "hotai/com/moepus/sablebettertps/mixin/lifecycle/SubLevelContainerLifecycleMixin.badiff",
+      "class_source": {
+        "path": "tools/hotai/artifacts/com/moepus/sablebettertps/mixin/lifecycle/SubLevelContainerLifecycleMixin.class",
+        "sha256": "1c4006a74a92fc3426262cce478fcad70d02a9fca78ad268c6908b7818bcacd2"
+      },
+      "diff_source": {
+        "path": "tools/hotai/artifacts/com/moepus/sablebettertps/mixin/lifecycle/SubLevelContainerLifecycleMixin.badiff",
+        "sha256": "8520d9679115ef0f5be254dd563f9f115e7d3da4d9209efa9360a8719bf04915"
+      },
+      "original_source": {
+        "path": "tools/hotai/sbt-ccb/original/com/moepus/sablebettertps/mixin/lifecycle/SubLevelContainerLifecycleMixin.class",
+        "sha256": "c100e4f70a9c659e1fda9a5a3ad2eca017f446de2bd6f3014c2abb5cd52637b1"
+      }
+    },
+    {
+      "target_mod_id": "createcraftedbeginning",
+      "target_jar_sha256": "03a5f100d385093ff4b9e68c2ed0d94eae38ba04182f05a424ea1aa6fed2e075",
+      "runtime_path": "hotai/net/ty/createcraftedbeginning/mixin/compat/sable/SubLevelContainerMixin.badiff",
+      "class_source": {
+        "path": "tools/hotai/artifacts/net/ty/createcraftedbeginning/mixin/compat/sable/SubLevelContainerMixin.class",
+        "sha256": "f593195e4751db8f63a0ec7bdc606954e671347280a2d02499084916a3957b96"
+      },
+      "diff_source": {
+        "path": "tools/hotai/artifacts/net/ty/createcraftedbeginning/mixin/compat/sable/SubLevelContainerMixin.badiff",
+        "sha256": "7ccb546be01980b78b9903e6d96e3056be8d3c0d11906085e47be327fb82de62"
+      },
+      "original_source": {
+        "path": "tools/hotai/sbt-ccb/original/net/ty/createcraftedbeginning/mixin/compat/sable/SubLevelContainerMixin.class",
+        "sha256": "bdb4c96428f8c3c17e6442b08ebe1738af8a81404a58cb7d2d26cd977a76fce2"
+      }
+    }
+  ],
+  "tests": [
+    "ASM verification",
+    "badiff roundtrip",
+    "gameplay-mod-stack startup",
+    "real empty sublevel deletion",
+    "CCB physical-network test-entry cleanup",
+    "reentrant and throwing observer",
+    "save-all flush and clean shutdown"
+  ],
+  "not_tested": [
+    "populated ships",
+    "gas and optical machines",
+    "full production migration",
+    "client"
+  ],
+  "evidence": "D:\\CCBSMP\\outputs\\hotai-sbt-ccb"
+}

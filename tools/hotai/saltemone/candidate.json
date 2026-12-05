@@ -1,0 +1,42 @@
+{
+  "status": "isolated-client-and-integrated-server-API-verified-not-deployed",
+  "target_mod_id": "moresnifferflowers",
+  "target_version": "6.8",
+  "target_jar_sha256": "1a84878443b85d9e9623fc59c7fa7fe31562030d669a2adf08780325aeb917b0",
+  "required_side": "client (includes integrated server); server-only installation does not fix remote clients",
+  "runtime_path": "hotai/net/abraxator/moresnifferflowers/blockentities/SaltemoneBlockEntity.badiff",
+  "class_source": {
+    "path": "tools/hotai/artifacts/net/abraxator/moresnifferflowers/blockentities/SaltemoneBlockEntity.class",
+    "sha256": "27b4118093326d35d34a742b5bbe7db711d12d500fc89abda2718eb897dbf17a"
+  },
+  "diff_source": {
+    "path": "tools/hotai/artifacts/net/abraxator/moresnifferflowers/blockentities/SaltemoneBlockEntity.badiff",
+    "sha256": "1f1f14431c6ce482dd555a3e82b9d09f34e67e95a041b34d26b3eb5df3b03021"
+  },
+  "original_source": {
+    "path": "tools/hotai/saltemone/original/net/abraxator/moresnifferflowers/blockentities/SaltemoneBlockEntity.class",
+    "sha256": "12ca4cea87a35e76e9f0ea041106d667a05979d12e1bd6bf7b359615caf5bcfc"
+  },
+  "distribution": {
+    "path": "D:\\CCBSMP\\outputs\\hotai-saltemone\\msf-6.8-saltemone-hotai.zip",
+    "sha256": "e0a37da5342c0038bdfb1b20d2714d3f833616b7a35fcb5a1fbb0d773c01bdfa"
+  },
+  "tests": [
+    "unpatched client tick mutates fullBubbleTicks 37->38",
+    "real client Hotai target transformation",
+    "3602 client tick calls no mutation and early return",
+    "2 integrated server ticks: full counter increment, stuck reset and sheared gate",
+    "ASM verifier",
+    "whole normalized original class identical after guard removal",
+    "badiff roundtrip",
+    "deterministic rebuild",
+    "unsupported jar hash rejected"
+  ],
+  "not_tested": [
+    "full modpack",
+    "multiplayer packets and visible bubble rendering",
+    "original crash coordinate/world",
+    "fresh JVM save reload persistence"
+  ],
+  "evidence": "D:\\CCBSMP\\outputs\\hotai-saltemone"
+}
