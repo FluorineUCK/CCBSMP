@@ -1,11 +1,11 @@
-name = "CCBSMP v1.1"
-version = "1.1.0"
+name = "CCBSMP v1.2"
+version = "1.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "cacd52a3a630d394dee4f8839cae2a6442f32b78fcfea47301f44746b53a8d0b"
+hash = "47e1d7e54eb3bdb52e012ce9a43c4fdf449a9fabd3c5b6712fb4e24bb7fa4182"
 
 [versions]
 minecraft = "1.21.1"

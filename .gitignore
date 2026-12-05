@@ -88,3 +88,9 @@ Desktop.ini
 
 # KubeJS web control credentials must never be versioned.
 **/kubejs/config/web_server.json
+
+# Local review material; keep the rest of tools under version control.
+/tools/season1-20261205/
+/tools/sequence-dragon-egg.md
+/tools/test_creative_airtight.cjs
+/tools/test_sequence_conversion.cjs

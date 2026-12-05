@@ -1989,3 +1989,53 @@ metafile = true
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "30957b8db5627c46c9aadf1b1a9f041db236cb455b78e88a71a376a9598899e8"
 metafile = true
+
+[[files]]
+file = "config/kaleidoscope_doll/custom/ccbsmp/lang/en_us.json"
+hash = "b314e695c5e8821603828a81e513c3dc91a45c16816e325278eec33e6a958b7e"
+metafile = false
+
+[[files]]
+file = "config/kaleidoscope_doll/custom/ccbsmp/lang/zh_cn.json"
+hash = "bf467442cf7704b605f2d70857a7d9570753aeb4b59ae57a1fd0f2ec7677d55a"
+metafile = false
+
+[[files]]
+file = "config/kaleidoscope_doll/custom/ccbsmp/models/geometry.test.ff0.json"
+hash = "ed053be8514cd723519ab614825ad641641f62c9bd5c4e5076f6c5dcac9e1560"
+metafile = false
+
+[[files]]
+file = "config/kaleidoscope_doll/custom/ccbsmp/models/geometry.test.lmlawa.json"
+hash = "c4235d4e29f56291bbe4f9a5614255490dbe237fd62255d8a3e37e232ccf50db"
+metafile = false
+
+[[files]]
+file = "config/kaleidoscope_doll/custom/ccbsmp/models/geometry.test.teto.json"
+hash = "6404033aa94af04fc4452b66a98e40c56c1b95eaed4a2beb6a44e315ab1a371a"
+metafile = false
+
+[[files]]
+file = "config/kaleidoscope_doll/custom/ccbsmp/models/geometry.test.zll.json"
+hash = "527a0753b8b1934032b180e315cca2c77777edbed5e6004b0a68f758cd4a6f2d"
+metafile = false
+
+[[files]]
+file = "config/kaleidoscope_doll/custom/ccbsmp/textures/geometry.test.ff0.png"
+hash = "0c402b9df641153aa86464304c5ffb6a94f585eb3fe6ebb25aafa32e82c7af70"
+metafile = false
+
+[[files]]
+file = "config/kaleidoscope_doll/custom/ccbsmp/textures/geometry.test.lmlawa.png"
+hash = "c03b32c35855750a3d632d8717d4cb6adc698c3f43db2684400c74035e3797e2"
+metafile = false
+
+[[files]]
+file = "config/kaleidoscope_doll/custom/ccbsmp/textures/geometry.test.teto.png"
+hash = "3f12caae41b7b80c1bd1b6e960eed109aab51d34cbcafe8e8ddb932204ce39eb"
+metafile = false
+
+[[files]]
+file = "config/kaleidoscope_doll/custom/ccbsmp/textures/geometry.test.zll.png"
+hash = "e92acf609f09dee65b125526d6d3e17e2da55f10f083b78365c76634029af895"
+metafile = false
