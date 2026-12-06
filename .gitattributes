@@ -1,0 +1,8 @@
+* text=auto
+*.md text eol=lf
+*.toml text eol=lf
+*.png binary
+*.class binary
+*.badiff binary
+# packwiz hashes the bytes distributed to players; do not convert on checkout.
+/pack/** -text
