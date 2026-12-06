@@ -1,0 +1,81 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0b527024fc868f46"
+	group: ""
+	id: "0B527024FC868F46"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "656F343ECBC5905E"
+			rewards: [
+				{
+					count: 64
+					id: "3A81FF2FC32BB1F1"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "2392083568A8B1BB"
+					item: {
+						count: 1
+						id: "minecraft:iron_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					id: "726FB4BA9A46A555"
+					item: {
+						count: 1
+						id: "anvilcraft:geode"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "55D82ADC95A310FA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "294E09E34E9408E5"
+			rewards: [{
+				id: "61FC22FBAABDF79D"
+				item: {
+					count: 1
+					id: "spawn:suspicious_stick"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["656F343ECBC5905E"]
+			dependency_requirement: "one_completed"
+			id: "31A73236C7A553F2"
+			rewards: [{
+				id: "20ACC507E6BB1B69"
+				item: {
+					count: 1
+					id: "minecraft:enchanted_golden_apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "299C6CDB8C1A803B"
+				item: { count: 1, id: "minecraft:shulker_box" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+}

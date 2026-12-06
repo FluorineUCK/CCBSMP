@@ -2039,3 +2039,43 @@ metafile = false
 file = "config/kaleidoscope_doll/custom/ccbsmp/textures/geometry.test.zll.png"
 hash = "e92acf609f09dee65b125526d6d3e17e2da55f10f083b78365c76634029af895"
 metafile = false
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
+metafile = false
+
+[[files]]
+file = "config/ftbquests/quests/chapters/0b527024fc868f46.snbt"
+hash = "5c07baf0733b0cb0957527ca66495229f45ac4da44b8186aad9ca58d9ea08776"
+metafile = false
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "29d47ae6d733546ee2443b53597cb260bc70327d34cc7ef8491e66d3cb5500e0"
+metafile = false
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "2a04349cf77c126b2956ee051a1bd8d32d096002965a4335eabe65ea2cde9a9b"
+metafile = false
+
+[[files]]
+file = "config/ftbquests/quests/lang/zh_cn.snbt"
+hash = "f70a7e40342d892f4d213dc61f5882680b37a0be5d05885edc92dfc876fb78ea"
+metafile = false
+
+[[files]]
+file = "config/iris.properties"
+hash = "a763cefec2ce6ecd5ae44b97bd68be5d53f1c70a06e7e1dbbb11f29bc8e6255b"
+metafile = false
+
+[[files]]
+file = "config/sodium-extra-options.json"
+hash = "3e45258c3103e16f128a11f421bdd00745ec74c017aa8f60e0610efd6f5f0dbf"
+metafile = false
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
+metafile = false
