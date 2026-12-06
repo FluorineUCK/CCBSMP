@@ -1,0 +1,51 @@
+name: 添加分类
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const issue = context.payload.issue;
+            // Only strip the form's first field and final confirmation; keep free text verbatim.
+            const body = issue.body ?? '';
+            const top = /^### 模组分类[ \t]*\r?\n(?:[ \t]*\r?\n)*([^\r\n]+)\r?\n(?:[ \t]*\r?\n)*(?=### 模组发布页[ \t]*\r?\n)/.exec(body);
+            const end = /(?:\r?\n)+### 检查\.\.\.[ \t]*\r?\n(?:[ \t]*\r?\n)*- \[[xX]\] 我已经检查完成，没有重复的模组需求[ \t]*(?:\r?\n)*$/.exec(body);
+            if (!top || !end) return;
+            const categoryLabels = new Map([
+              ['机械动力附属', 'mod stastics: create related'],
+              ['航空学附属', 'mod stastics: aero related'],
+              ['森罗系列', 'mod stastics: kaleido related'],
+              ['农夫乐事附属', 'mod stastics: FD related'],
+              ['应用能源 2 附属', 'mod stastics: AE related'],
+              ['咒法学附属', 'mod stastics: hex related'],
+              ['新生魔艺附属', 'mod stastics: ars related'],
+              ['铁魔法附属', 'mod stastics: iron-spell related'],
+              ['其他或不确定', 'mod stastics'],
+            ]);
+            const choice = top[1].trim();
+            const name = categoryLabels.get(choice) ?? [...categoryLabels.values()].find(v => v === choice);
+            if (!name) {
+              core.warning('未匹配到模组分类，已跳过自动打标签');
+              return;
+            }
+
+            const repo = context.repo;
+            const labels = await github.paginate(
+              github.rest.issues.listLabelsForRepo, { ...repo, per_page: 100 }
+            );
+            if (!labels.some(label => label.name === name)) return;
+            await github.rest.issues.addLabels({
+              ...repo, issue_number: issue.number, labels: [name]
+            });
+            const params = { ...repo, issue_number: issue.number };
+            const latest = await github.rest.issues.get(params);
+            if (latest.data.body !== body) return; // Don't overwrite an intervening edit.
+            await github.rest.issues.update({ ...params, body: body.slice(top[0].length, end.index) });

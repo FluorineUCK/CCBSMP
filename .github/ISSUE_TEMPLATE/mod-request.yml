@@ -1,0 +1,58 @@
+name: "二周目模组提案"
+description: "推荐一个模组，按所属系列分类。"
+title: "[二周目] "
+
+body:
+  - type: markdown
+    attributes:
+      value: "用模组名作为标题，一条 Issue 只推荐一个模组 \n 注意：提交前请先搜索是否已有同一模组的提案"
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 模组分类
+      description: "如题字数补丁"
+      multiple: false
+      options:
+        - "机械动力附属"
+        - "航空学附属"
+        - "森罗系列"
+        - "农夫乐事附属"
+        - "应用能源 2 附属"
+        - "咒法学附属"
+        - "新生魔艺附属"
+        - "铁魔法附属"
+        - "其他或不确定"
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: 模组发布页
+      description: 优先填写 Modrinth、CurseForge 或作者的 GitHub release 链接。
+      placeholder: "https://modrinth.com/mod/..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: 为什么想加这个模组？
+      description: 说说你想用它做什么，或者它能解决什么问题。
+    validations:
+      required: true
+
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: 版本与兼容性（可选）
+      description: 如果经过测试，写明是否有已知的前置、冲突或客户端要求。
+
+  - type: checkboxes
+    id: duplicate_check
+    attributes:
+      label: 检查...
+      options:
+        - label: "我已经检查完成，没有重复的模组需求"
+          required: true
