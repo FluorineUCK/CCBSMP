@@ -28,6 +28,8 @@ jobs:
               ['咒法学附属', 'mod stastics: hex related'],
               ['新生魔艺附属', 'mod stastics: ars related'],
               ['铁魔法附属', 'mod stastics: iron-spell related'],
+              ['优化与修复','mod stastics: Fix and optimizations related'],
+              ['游戏体验增强','Improved Gameplay Experience related'],
               ['其他或不确定', 'mod stastics'],
             ]);
             const choice = top[1].trim();
