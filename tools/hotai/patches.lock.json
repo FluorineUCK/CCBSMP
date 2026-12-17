@@ -1,0 +1,173 @@
+[
+  {
+    "path": "hotai/com/aelux/buddybattles/client/BattleScreen.badiff",
+    "side": "client",
+    "sha256": "9f660d08c927dacb3fdb0964c51d803901a65463a763515e8fa74b4e879cd99f",
+    "target_mod_id": "buddybattles",
+    "target_file": "buddybattles-1.21.1-0.1.0.jar",
+    "target_jar_sha256": "4132124afa82e49e859f2c99bc5a19c25f93b3ad0ec6ffca5a69291fcfb8f50b",
+    "source": "tools/buddy-battles/v2/hotai"
+  },
+  {
+    "path": "hotai/com/aelux/buddybattles/client/BattleTooltipHandler.badiff",
+    "side": "client",
+    "sha256": "08736fa270a32eb78694a49a0d6bbd9b05eaf679c3d7cdf4d80e8f7b2ee3dd13",
+    "target_mod_id": "buddybattles",
+    "target_file": "buddybattles-1.21.1-0.1.0.jar",
+    "target_jar_sha256": "4132124afa82e49e859f2c99bc5a19c25f93b3ad0ec6ffca5a69291fcfb8f50b",
+    "source": "tools/buddy-battles/v2/hotai"
+  },
+  {
+    "path": "hotai/com/aelux/buddybattles/network/BattleNetworkHandlers.badiff",
+    "side": "both",
+    "sha256": "47d1600d8c91b13a7e625622cb74e32a49170352b64a84b89853b89b52f45821",
+    "target_mod_id": "buddybattles",
+    "target_file": "buddybattles-1.21.1-0.1.0.jar",
+    "target_jar_sha256": "4132124afa82e49e859f2c99bc5a19c25f93b3ad0ec6ffca5a69291fcfb8f50b",
+    "source": "tools/buddy-battles/v2/hotai"
+  },
+  {
+    "path": "hotai/com/aelux/buddybattles/session/BattleSession.badiff",
+    "side": "both",
+    "sha256": "411c67f823f161ecbc6f6e28c7d59327de3fabb4538e5f509d6767ef6b2c5333",
+    "target_mod_id": "buddybattles",
+    "target_file": "buddybattles-1.21.1-0.1.0.jar",
+    "target_jar_sha256": "4132124afa82e49e859f2c99bc5a19c25f93b3ad0ec6ffca5a69291fcfb8f50b",
+    "source": "tools/buddy-battles/v2/hotai"
+  },
+  {
+    "path": "hotai/com/aelux/buddybattles/session/BattleSessionManager.badiff",
+    "side": "both",
+    "sha256": "3422248b08a719d16d770387eef97558df012393fa151313791527d41cd0ee22",
+    "target_mod_id": "buddybattles",
+    "target_file": "buddybattles-1.21.1-0.1.0.jar",
+    "target_jar_sha256": "4132124afa82e49e859f2c99bc5a19c25f93b3ad0ec6ffca5a69291fcfb8f50b",
+    "source": "tools/buddy-battles/v2/hotai"
+  },
+  {
+    "path": "hotai/com/forsteri/createliquidfuel/core/BurnerStomachHandler.badiff",
+    "side": "both",
+    "sha256": "b928b777552710917da3a31aff5908e7e7a841264dc1339ab8eb6bce47eec3ec",
+    "target_mod_id": "createliquidfuel",
+    "target_file": "createliquidfuel-3.0.0-1.21.1.jar",
+    "target_jar_sha256": "6b0ccd1579f59d13b927d7462a1f3c60b1069da967e54d3fb5629dbe2ff89216",
+    "source": "tools/liquidfuel-s2"
+  },
+  {
+    "path": "hotai/com/ninni/species/client/renderer/update_3/entity/CoilRenderer.badiff",
+    "side": "client",
+    "sha256": "74881d621bc76dd50f64836468a2c21d1e07576de1201ef4f0dc877a732db221",
+    "target_mod_id": "species",
+    "target_file": "species-4.1_1.21.1.jar",
+    "target_jar_sha256": "a1e8264a9f6a428241c7c5bf8bd368233217101f13d6d4b24a8be15585960a2c",
+    "source": "tools/species-rope-v2"
+  },
+  {
+    "path": "hotai/com/ninni/species/mixin/client/geckolib/GeoBoneSurfingMixin.badiff",
+    "side": "client",
+    "sha256": "c63b37c97f86b6634645fc8dfa1d9bbd00b9b58430488e84d1048848d7514951",
+    "target_mod_id": "species",
+    "target_file": "species-4.1_1.21.1.jar",
+    "target_jar_sha256": "a1e8264a9f6a428241c7c5bf8bd368233217101f13d6d4b24a8be15585960a2c",
+    "source": "tools/gecko-species-s2"
+  },
+  {
+    "path": "hotai/com/ninni/species/server/entity/mob/update_3/Coil.badiff",
+    "side": "both",
+    "sha256": "12c595fd4b7473e0cb8e2949b9a2793eb618ff3c1a6940780e16bc763a8cfac6",
+    "target_mod_id": "species",
+    "target_file": "species-4.1_1.21.1.jar",
+    "target_jar_sha256": "a1e8264a9f6a428241c7c5bf8bd368233217101f13d6d4b24a8be15585960a2c",
+    "source": "tools/species-rope-v2"
+  },
+  {
+    "path": "hotai/com/ninni/species/server/entity/mob/update_3/Harpoon.badiff",
+    "side": "both",
+    "sha256": "8aeae42e430e2a56644beb160005d4c637252bdf145d241877ae33a1cba846c7",
+    "target_mod_id": "species",
+    "target_file": "species-4.1_1.21.1.jar",
+    "target_jar_sha256": "a1e8264a9f6a428241c7c5bf8bd368233217101f13d6d4b24a8be15585960a2c",
+    "source": "tools/species-rope-v2"
+  },
+  {
+    "path": "hotai/com/ninni/species/server/entity/mob/update_4/Flaminco.badiff",
+    "side": "server",
+    "sha256": "113df6909d1c41dc5e2d3540818f83e0c802963a2fd429dbb28d05e59bc590af",
+    "target_mod_id": "species",
+    "target_file": "species-4.1_1.21.1.jar",
+    "target_jar_sha256": "a1e8264a9f6a428241c7c5bf8bd368233217101f13d6d4b24a8be15585960a2c",
+    "source": "tools/flaminco-s2"
+  },
+  {
+    "path": "hotai/com/ninni/species/server/item/CoilItem.badiff",
+    "side": "both",
+    "sha256": "f3154692a59d89221082560ceb0a34599fb306bc7858d674a2f869a28f24090f",
+    "target_mod_id": "species",
+    "target_file": "species-4.1_1.21.1.jar",
+    "target_jar_sha256": "a1e8264a9f6a428241c7c5bf8bd368233217101f13d6d4b24a8be15585960a2c",
+    "source": "tools/species-rope-v2"
+  },
+  {
+    "path": "hotai/dev/ryanhcode/sable/physics/impl/rapier/RapierPhysicsPipeline.badiff",
+    "side": "both",
+    "sha256": "971082aca3fbf53ab9df231536052107c46a91241f96713c20bbaa1467c1bd99",
+    "target_mod_id": "sable",
+    "target_file": "sable-neoforge-1.21.1-2.0.6.jar",
+    "target_jar_sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+    "source": "tools/sable-joint-guard"
+  },
+  {
+    "path": "hotai/dev/terminalmc/clientsort/network/handler/TransferHandler.badiff",
+    "side": "both",
+    "sha256": "ce30ec3956e944d1df9544cd0ea376075e25e65a19418af208158bfb314635dc",
+    "target_mod_id": "clientsort",
+    "target_file": "clientsort-neoforge-3.89.2+1.21.1.jar",
+    "target_jar_sha256": "de14d1671e25b5446b7a9cd17f3693202ddb78351675d166e2723cbeef7c27e7",
+    "source": "tools/clientsort-corpse-s2"
+  },
+  {
+    "path": "hotai/me/cortex/voxy/Voxy.badiff",
+    "side": "server",
+    "sha256": "2e5d569befb8491f76ad6d3dfca55b2687f781b2764ce0dd40b9e6bc86749573",
+    "target_mod_id": "voxy",
+    "target_file": "voxy超远视野-0.4.14-1.21.1-neoforge-alpha.jar",
+    "target_jar_sha256": "ea118067cfebd9b479ca267abb5dcd9f67baad1ae1389ff678bc264589a0baa5",
+    "source": "tools/voxy-optional-s2"
+  },
+  {
+    "path": "hotai/me/cortex/voxy/commonImpl/compat/create/CreateTrainSampler.badiff",
+    "side": "server",
+    "sha256": "38f55f58a406b516641738c3ae78627bcf18abe3969ba6b12211776b6713a09e",
+    "target_mod_id": "voxy",
+    "target_file": "voxy超远视野-0.4.14-1.21.1-neoforge-alpha.jar",
+    "target_jar_sha256": "ea118067cfebd9b479ca267abb5dcd9f67baad1ae1389ff678bc264589a0baa5",
+    "source": "tools/voxy-optional-s2"
+  },
+  {
+    "path": "hotai/net/minecraft/server/level/ChunkMap.badiff",
+    "side": "server",
+    "sha256": "1f14902a816945e9ba1bb29b5948e35e0cb1ea3c9844c5d0ca53fc1a56244e71",
+    "target_mod_id": "minecraft",
+    "target_file": "server-1.21.1-20240808.144430-srg.jar",
+    "target_jar_sha256": "26ca9c40d7e1681190b428583c38816852218e78df3f8bdb60a59a78503aec71",
+    "source": "tools/unload-fix-s2"
+  },
+  {
+    "path": "hotai/net/ty/createcraftedbeginning/content/opticalpower/amethystcapturecage/AmethystCaptureCageBlockEntity.badiff",
+    "side": "both",
+    "sha256": "e2e71ff81bfdc13b2398921a6d31496ec4deadd3bdbf7988cac7066e02eea2d1",
+    "target_mod_id": "createcraftedbeginning",
+    "target_file": "createcraftedbeginning-0.2.1.jar",
+    "target_jar_sha256": "93a0720cc05c894ee2d74d21314db9716741407faee0e53ce66068c77d9f09f8",
+    "source": "tools/ccb-cage-s2"
+  },
+  {
+    "path": "hotai/net/ty/createcraftedbeginning/mixin/common/create/FactoryPanelNativeDropsMixin.badiff",
+    "side": "both",
+    "sha256": "d6ab1a4959b7c99c0bacf4520bac3a43e678625ebf445326b5a99a059512b952",
+    "target_mod_id": "createcraftedbeginning",
+    "target_file": "createcraftedbeginning-0.2.1.jar",
+    "target_jar_sha256": "93a0720cc05c894ee2d74d21314db9716741407faee0e53ce66068c77d9f09f8",
+    "source": "tools/deployer-ccb-s2"
+  }
+]

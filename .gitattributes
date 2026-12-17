@@ -6,3 +6,4 @@
 *.badiff binary
 # packwiz hashes the bytes distributed to players; do not convert on checkout.
 /pack/** -text
+/deploy/server/** -text

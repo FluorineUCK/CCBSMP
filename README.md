@@ -6,61 +6,34 @@
 
 欢迎，这里是CCBSMP的仓库
 
-你可以在这里找到CCBSMP使用的所有模组（的下载路径），kjs脚本，或者hotai补丁。如果你对共同维护这个项目感兴趣，欢迎以PR的形式向服务器投稿配方/修复/兼容，它们将会以热更新的方式添加到服务器中。或者，你希望某些新模组出现在这个服务器/希望某些模组赶紧消失，你可以在issue提供你的意见，我们会根据支持率（比投票更好！）来决定模组的去留。
+默认分支 `season-2` 归档 **CCBSMP v2.2**（Minecraft 1.21.1 / NeoForge 21.1.265）正在使用的脚本、资源和补丁。一周目留在 `season-1`。这是在现有整合包上维护的文件，不是完整的可启动客户端，不包含模组 JAR、玩家数据或连接凭据。欢迎通过 PR 投稿配方与兼容修复。
 
 ## 项目结构
 
-```text
-pack/
-  pack.toml             # Minecraft、NeoForge、整合包候选版本
-  index.toml            # 文件索引和哈希
-  .packwizignore        # 不进入整合包的目录标记
-  mods/                 # jei.pw.toml、imblocker.pw.toml 等模组元数据
-  config/               # 经审查的整合包配置
-  defaultconfigs/       # 新世界默认服务端配置
-  kubejs/               # 脚本与资源
-  hotai/                # 按内部类名路径组织的补丁或下载元数据
-deploy/                # 与 pack 同级，不参与客户端文件索引
-  server.properties.example
-  automodpack/          # 无凭据模板
-tools/                 # 与 pack 同级：校验、构建、部署脚本
-CHANGELOG.md
-README.md
-.gitignore
-.gitattributes
-```
+- [pack/kubejs](pack/kubejs)：客户端、启动和服务端脚本，语言资源、数据包及受控配置。配方按 `server_scripts/recpies/<主题>/<产物>.js` 拆分；尽量使用已有物品。
+- [pack/ldlib2](pack/ldlib2)：工业补给和货币置换两个商店。
+- [pack/hotai](pack/hotai)：双端和客户端差分。**专服不能整目录复制**，按 [补丁清单](tools/hotai/patches.lock.json) 的 `side` 选择。
+- [deploy/server](deploy/server)：专服独有的 Hotai 差分，不进入客户端索引。切换前先看 [部署说明](deploy/README.md)。
+- [tools](tools)：补丁生成、卡牌和清理脚本源文件、维护工具。与 [docs](docs) 一样不进入 packwiz。
+- [pack/index.toml](pack/index.toml)：记录 pack 下运行文件的 SHA-256；`pack.toml` 记录索引本身的哈希。
 
-## 本地检查
+## 本地校验
 
-Python 3.11+，不依赖第三方 Python 包：
+在仓库根目录，用 Python 3.11+ 和 Node.js 运行：
 
 ```powershell
-python tools/verify_pack.py --allow-incomplete  # 检查现有文件和索引
-python tools/verify_pack.py                     # 严格检查索引、哈希和下载源完整性
-python -m unittest discover -s tools -p "test_*.py"
+python tools/verify_pack.py
+node --test tools/ccbsmp-cleanup-s2/trash-core.test.cjs tools/ccbsmp-cleanup-s2/trash-menu.test.cjs
 ```
 
-`tools/import_test.py --source <实例目录>` 按已核对的审计锁导入，不下载模组、不修改实例、不自动删除仓库文件。
-再次导入前先审阅源文件变化并更新锁；删除/排除已有文件需显式审核，校验器会拒绝未纳入索引的文件。
-`tools/import-report.json` 列出所有导入、排除与未匹配项。
+新增或修改文件后，先审阅变更与安装侧，更新对应补丁清单，再执行 `python tools/verify_pack.py --refresh` 重新生成索引。无参数校验只读，不会更新、部署或下载任何文件。
 
-## 模组与索引
+## 维护脚本
 
-模组使用 packwiz `.pw.toml`，记录名称、目标文件名、安装侧、真实下载来源和内容哈希。
-安装侧使用 `client`、`server` 或 `both`
-文件变动后在 `pack/` 内运行 `packwiz refresh` 更新索引及 pack.toml 中的索引哈希。
-`pack/config` 不是运行实例 config 的全量副本；个人偏好、凭据与缓存不导入。
-部署模板不纳入 pack 索引，且不会自动覆盖正式服配置。
-
-## Hotai 版本化
-
-- `pack/hotai/<内部类路径>.badiff` 可作为受控文件直接提交，由 index.toml 记录哈希。
-- 外部托管补丁可用 `pack/hotai/<内部类路径>.pw.toml`，其 filename 指向同目录下的 `.badiff`，并填写安装侧、固定下载地址和哈希。
-- 这两种方式对同一个补丁只选一种，不重复分发。
-- `.class` 是编写/转换阶段的完整类替换；稳定发布优先使用经过 Hotai 转换、测试的 `.badiff`。
-- 在 `tools/hotai/` 维护补丁制作说明或生成脚本，记录目标模组 ID/版本、原始 JAR SHA256、目标类、补丁哈希、安装侧、测试结果。这些约束不是 packwiz 自动验证项，后续校验工具需明确检查。
-
-格式参考：https://packwiz.infra.link/reference/pack-format/pack-toml/
+- [Buddy Battles V2](tools/buddy-battles/v2)：P26 的服务端代码从模块和 [卡牌文案](docs/management/buddy-battles-copy) 生成。使用 `python tools/buddy-battles/v2/build.py --stage --server-only` 在 outputs 下生成候选脚本并与 pack 比较。非纯脚本的构建还需对应 JDK、游戏依赖和原模组。
+- [公共回收箱](tools/ccbsmp-cleanup-s2)：由两个源码文件生成 cleanup.js；交易逻辑另见 [ccbsmp-trades 源码](tools/villager-currency)。
+- [Hotai](tools/hotai/README.md)：按原始类路径归档二进制差分，原版类和模组不入库。Hotai 或启动脚本变动需要完整重启，不是普通数据包重载。
+- 服务端备份工具依赖进程看门狗的 `Probe` 操作；这些是独立运维工具，不会随包安装。不要将真实配置或操作记录提交到仓库。
 
 ## 致谢
 

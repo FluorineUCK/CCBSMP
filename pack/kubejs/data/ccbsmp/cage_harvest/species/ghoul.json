@@ -1,0 +1,8 @@
+{
+  "minimum_flux_lm": 4,
+  "processing_ticks": 600,
+  "result": {
+    "id": "species:ghoul_tongue",
+    "count": 1
+  }
+}

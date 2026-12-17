@@ -1,0 +1,15 @@
+{
+  "decks": ["leatherworker_4", "default_4"],
+  "loot": [
+    {"numismatics:spur": 5, "minecraft:leather": 4},
+    {"numismatics:spur": 5, "minecraft:leather": 4},
+    {"numismatics:spur": 5, "minecraft:leather": 4},
+    {"numismatics:spur": 5, "minecraft:leather": 4, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 5, "minecraft:leather": 4, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 5, "minecraft:leather": 4, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 5, "minecraft:leather": 4, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 5, "minecraft:leather": 4, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 5, "minecraft:leather": 4, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 5, "minecraft:leather": 4, "delightfulbuddycards:buddycard_pack_delightful": 1, "buddycards:buddycard_pack_base": 1}
+  ]
+}

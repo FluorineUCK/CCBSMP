@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "creaturefeature:pathogen",
+    "species:ghoul",
+    "species:wicked",
+    "creaturefeature:blitz",
+    "creaturefeature:machination",
+    "species:quake"
+  ]
+}

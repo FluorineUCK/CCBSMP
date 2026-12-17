@@ -1,0 +1,10 @@
+{
+  "decks": ["toolsmith_1", "default_1"],
+  "loot": [
+    {"numismatics:spur": 1, "minecraft:copper_ingot": 1},
+    {"numismatics:spur": 1, "minecraft:copper_ingot": 1},
+    {"numismatics:spur": 1, "minecraft:copper_ingot": 1},
+    {"numismatics:spur": 1, "minecraft:copper_ingot": 1},
+    {"numismatics:spur": 1, "minecraft:copper_ingot": 1, "buddycards:buddycard_pack_base": 1}
+  ]
+}

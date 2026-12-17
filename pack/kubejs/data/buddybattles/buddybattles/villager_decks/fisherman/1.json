@@ -1,0 +1,20 @@
+{
+  "decks": ["fisherman_1", "default_1"],
+  "loot": [
+    {"numismatics:spur": 1, "minecraft:salmon": 4},
+    {"numismatics:spur": 1, "minecraft:salmon": 4},
+    {"numismatics:spur": 1, "minecraft:salmon": 4},
+    {"numismatics:spur": 1, "minecraft:salmon": 4},
+    {"numismatics:spur": 1, "minecraft:salmon": 4, "buddycards:buddycard_pack_base": 1},
+    {"numismatics:spur": 1, "minecraft:cod": 4},
+    {"numismatics:spur": 1, "minecraft:cod": 4},
+    {"numismatics:spur": 1, "minecraft:cod": 4},
+    {"numismatics:spur": 1, "minecraft:cod": 4},
+    {"numismatics:spur": 1, "minecraft:cod": 4, "buddycards:buddycard_pack_base": 1},
+    {"numismatics:spur": 1, "minecraft:string": 4},
+    {"numismatics:spur": 1, "minecraft:string": 4},
+    {"numismatics:spur": 1, "minecraft:string": 4},
+    {"numismatics:spur": 1, "minecraft:string": 4},
+    {"numismatics:spur": 1, "minecraft:string": 4, "buddycards:buddycard_pack_base": 1}
+  ]
+}

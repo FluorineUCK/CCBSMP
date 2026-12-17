@@ -1,0 +1,13 @@
+{
+  "decks": ["butcher_3", "default_3"],
+  "loot": [
+    {"numismatics:spur": 3, "minecraft:porkchop": 8},
+    {"numismatics:spur": 3, "minecraft:porkchop": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 3, "minecraft:beef": 8},
+    {"numismatics:spur": 3, "minecraft:beef": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 3, "minecraft:rabbit": 8},
+    {"numismatics:spur": 3, "minecraft:rabbit": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 3, "minecraft:mutton": 8},
+    {"numismatics:spur": 3, "minecraft:mutton": 8, "delightfulbuddycards:buddycard_pack_delightful": 1}
+  ]
+}

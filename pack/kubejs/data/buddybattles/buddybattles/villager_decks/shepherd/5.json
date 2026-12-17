@@ -1,0 +1,10 @@
+{
+  "decks": ["shepherd_5", "default_5"],
+  "loot": [
+    {"numismatics:spur": 8, "minecraft:white_wool": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:white_wool": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:white_wool": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:white_wool": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:white_wool": 8, "delightfulbuddycards:buddycard_pack_delightful": 2}
+  ]
+}

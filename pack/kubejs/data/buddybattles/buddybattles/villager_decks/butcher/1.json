@@ -1,0 +1,25 @@
+{
+  "decks": ["butcher_1", "default_1"],
+  "loot": [
+    {"numismatics:spur": 1, "minecraft:porkchop": 4},
+    {"numismatics:spur": 1, "minecraft:porkchop": 4},
+    {"numismatics:spur": 1, "minecraft:porkchop": 4},
+    {"numismatics:spur": 1, "minecraft:porkchop": 4},
+    {"numismatics:spur": 1, "minecraft:porkchop": 4, "buddycards:buddycard_pack_base": 1},
+    {"numismatics:spur": 1, "minecraft:beef": 4},
+    {"numismatics:spur": 1, "minecraft:beef": 4},
+    {"numismatics:spur": 1, "minecraft:beef": 4},
+    {"numismatics:spur": 1, "minecraft:beef": 4},
+    {"numismatics:spur": 1, "minecraft:beef": 4, "buddycards:buddycard_pack_base": 1},
+    {"numismatics:spur": 1, "minecraft:rabbit": 4},
+    {"numismatics:spur": 1, "minecraft:rabbit": 4},
+    {"numismatics:spur": 1, "minecraft:rabbit": 4},
+    {"numismatics:spur": 1, "minecraft:rabbit": 4},
+    {"numismatics:spur": 1, "minecraft:rabbit": 4, "buddycards:buddycard_pack_base": 1},
+    {"numismatics:spur": 1, "minecraft:mutton": 4},
+    {"numismatics:spur": 1, "minecraft:mutton": 4},
+    {"numismatics:spur": 1, "minecraft:mutton": 4},
+    {"numismatics:spur": 1, "minecraft:mutton": 4},
+    {"numismatics:spur": 1, "minecraft:mutton": 4, "buddycards:buddycard_pack_base": 1}
+  ]
+}

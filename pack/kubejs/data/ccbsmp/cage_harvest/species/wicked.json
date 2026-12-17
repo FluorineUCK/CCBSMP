@@ -1,0 +1,8 @@
+{
+  "minimum_flux_lm": 12,
+  "processing_ticks": 600,
+  "result": {
+    "id": "species:wicked_wax",
+    "count": 2
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "decks": ["farmer_3", "default_3"],
+  "loot": [
+    {"numismatics:spur": 3, "minecraft:wheat": 8},
+    {"numismatics:spur": 3, "minecraft:wheat": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 3, "minecraft:carrot": 8},
+    {"numismatics:spur": 3, "minecraft:carrot": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 3, "minecraft:potato": 8},
+    {"numismatics:spur": 3, "minecraft:potato": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 3, "minecraft:beetroot": 8},
+    {"numismatics:spur": 3, "minecraft:beetroot": 8, "delightfulbuddycards:buddycard_pack_delightful": 1}
+  ]
+}

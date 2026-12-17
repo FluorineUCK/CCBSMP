@@ -1,0 +1,15 @@
+{
+  "decks": ["cleric_4", "default_4"],
+  "loot": [
+    {"numismatics:spur": 5, "minecraft:redstone": 8},
+    {"numismatics:spur": 5, "minecraft:redstone": 8},
+    {"numismatics:spur": 5, "minecraft:redstone": 8},
+    {"numismatics:spur": 5, "minecraft:redstone": 8, "buddycards:buddycard_pack_cave": 1},
+    {"numismatics:spur": 5, "minecraft:redstone": 8, "buddycards:buddycard_pack_cave": 1},
+    {"numismatics:spur": 5, "minecraft:redstone": 8, "buddycards:buddycard_pack_cave": 1},
+    {"numismatics:spur": 5, "minecraft:redstone": 8, "buddycards:buddycard_pack_cave": 1},
+    {"numismatics:spur": 5, "minecraft:redstone": 8, "buddycards:buddycard_pack_cave": 1},
+    {"numismatics:spur": 5, "minecraft:redstone": 8, "buddycards:buddycard_pack_cave": 1},
+    {"numismatics:spur": 5, "minecraft:redstone": 8, "buddycards:buddycard_pack_cave": 1, "buddycards:buddycard_pack_base": 1}
+  ]
+}

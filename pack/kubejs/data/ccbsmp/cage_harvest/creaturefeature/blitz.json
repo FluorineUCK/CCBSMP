@@ -1,0 +1,8 @@
+{
+  "minimum_flux_lm": 12,
+  "processing_ticks": 800,
+  "result": {
+    "id": "creaturefeature:blitz_rod",
+    "count": 1
+  }
+}

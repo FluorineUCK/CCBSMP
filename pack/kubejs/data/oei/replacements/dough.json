@@ -1,0 +1,14 @@
+[
+  {
+    "matchItems": [
+      "farmersdelight:wheat_dough",
+      "create:dough"
+    ],
+    "resultItems": "kaleidoscope_cookery:raw_dough",
+    "rules": {
+      "data": {
+        "recipe": "replace"
+      }
+    }
+  }
+]

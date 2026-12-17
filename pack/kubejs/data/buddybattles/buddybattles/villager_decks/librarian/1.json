@@ -1,0 +1,10 @@
+{
+  "decks": ["librarian_1", "default_1"],
+  "loot": [
+    {"numismatics:spur": 1, "minecraft:book": 2},
+    {"numismatics:spur": 1, "minecraft:book": 2},
+    {"numismatics:spur": 1, "minecraft:book": 2},
+    {"numismatics:spur": 1, "minecraft:book": 2},
+    {"numismatics:spur": 1, "minecraft:book": 2, "buddycards:buddycard_pack_base": 1}
+  ]
+}

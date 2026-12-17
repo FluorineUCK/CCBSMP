@@ -1,0 +1,7 @@
+{
+  "decks": ["fletcher_3", "default_3"],
+  "loot": [
+    {"numismatics:spur": 3, "minecraft:arrow": 8},
+    {"numismatics:spur": 3, "minecraft:arrow": 8, "createbuddycards:buddycard_pack_create": 1}
+  ]
+}

@@ -1,2 +1,1441 @@
 hash-format = "sha256"
-files = []
+
+[[files]]
+file = "hotai/com/aelux/buddybattles/client/BattleScreen.badiff"
+hash = "9f660d08c927dacb3fdb0964c51d803901a65463a763515e8fa74b4e879cd99f"
+metafile = false
+
+[[files]]
+file = "hotai/com/aelux/buddybattles/client/BattleTooltipHandler.badiff"
+hash = "08736fa270a32eb78694a49a0d6bbd9b05eaf679c3d7cdf4d80e8f7b2ee3dd13"
+metafile = false
+
+[[files]]
+file = "hotai/com/aelux/buddybattles/network/BattleNetworkHandlers.badiff"
+hash = "47d1600d8c91b13a7e625622cb74e32a49170352b64a84b89853b89b52f45821"
+metafile = false
+
+[[files]]
+file = "hotai/com/aelux/buddybattles/session/BattleSession.badiff"
+hash = "411c67f823f161ecbc6f6e28c7d59327de3fabb4538e5f509d6767ef6b2c5333"
+metafile = false
+
+[[files]]
+file = "hotai/com/aelux/buddybattles/session/BattleSessionManager.badiff"
+hash = "3422248b08a719d16d770387eef97558df012393fa151313791527d41cd0ee22"
+metafile = false
+
+[[files]]
+file = "hotai/com/forsteri/createliquidfuel/core/BurnerStomachHandler.badiff"
+hash = "b928b777552710917da3a31aff5908e7e7a841264dc1339ab8eb6bce47eec3ec"
+metafile = false
+
+[[files]]
+file = "hotai/com/ninni/species/client/renderer/update_3/entity/CoilRenderer.badiff"
+hash = "74881d621bc76dd50f64836468a2c21d1e07576de1201ef4f0dc877a732db221"
+metafile = false
+
+[[files]]
+file = "hotai/com/ninni/species/mixin/client/geckolib/GeoBoneSurfingMixin.badiff"
+hash = "c63b37c97f86b6634645fc8dfa1d9bbd00b9b58430488e84d1048848d7514951"
+metafile = false
+
+[[files]]
+file = "hotai/com/ninni/species/server/entity/mob/update_3/Coil.badiff"
+hash = "12c595fd4b7473e0cb8e2949b9a2793eb618ff3c1a6940780e16bc763a8cfac6"
+metafile = false
+
+[[files]]
+file = "hotai/com/ninni/species/server/entity/mob/update_3/Harpoon.badiff"
+hash = "8aeae42e430e2a56644beb160005d4c637252bdf145d241877ae33a1cba846c7"
+metafile = false
+
+[[files]]
+file = "hotai/com/ninni/species/server/item/CoilItem.badiff"
+hash = "f3154692a59d89221082560ceb0a34599fb306bc7858d674a2f869a28f24090f"
+metafile = false
+
+[[files]]
+file = "hotai/dev/ryanhcode/sable/physics/impl/rapier/RapierPhysicsPipeline.badiff"
+hash = "971082aca3fbf53ab9df231536052107c46a91241f96713c20bbaa1467c1bd99"
+metafile = false
+
+[[files]]
+file = "hotai/dev/terminalmc/clientsort/network/handler/TransferHandler.badiff"
+hash = "ce30ec3956e944d1df9544cd0ea376075e25e65a19418af208158bfb314635dc"
+metafile = false
+
+[[files]]
+file = "hotai/net/ty/createcraftedbeginning/content/opticalpower/amethystcapturecage/AmethystCaptureCageBlockEntity.badiff"
+hash = "e2e71ff81bfdc13b2398921a6d31496ec4deadd3bdbf7988cac7066e02eea2d1"
+metafile = false
+
+[[files]]
+file = "hotai/net/ty/createcraftedbeginning/mixin/common/create/FactoryPanelNativeDropsMixin.badiff"
+hash = "d6ab1a4959b7c99c0bacf4520bac3a43e678625ebf445326b5a99a059512b952"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/buddybattles/lang/zh_cn.json"
+hash = "657d8890ebf401d3845df542f97c2a0fcc11cb527756c93baafe33a5633c759c"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/buddycards/lang/zh_cn.json"
+hash = "40d4bda24e2e8302c823458829228ae97d6bedab1243d218fbbb6bde8d458fec"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/ccbsmp_bb_v2/lang/en_us.json"
+hash = "4b1859758897b4c1747261914283fb9730dc4a8cc34603a853ebd9a8cb280ccc"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/ccbsmp_bb_v2/lang/zh_cn.json"
+hash = "dfa80249ffece6692dd5565c387b4068fd05dc5dfbaf101869edefc47c382560"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/ccbsmp_create/lang/en_us.json"
+hash = "6c50042f03d4ffc309f8710dfd88e1ea3c11358c92eb962f5a8669cc252e28f2"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/ccbsmp_create/lang/zh_cn.json"
+hash = "9922c2cac5c31283a059e4e4f079a28ac8f4f7272c56702c810c8783bfa32383"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/ccbsmp_delightful/lang/en_us.json"
+hash = "782533f9eb45da1a1f11f1b20175630427d33e2386c4f27a9ecbd15f373f5dc6"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/ccbsmp_delightful/lang/zh_cn.json"
+hash = "fc9660f791005176426de55c67707f8715fabf72e46afbf397268bb9c266044d"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/create_ltab/lang/zh_cn.json"
+hash = "767fc740a87604eb115aa1f6bc50f78c3b4cee250ed12efd51c9da6524f266b8"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/create_mechanical_spawner/lang/zh_cn.json"
+hash = "254ff96d5c611860b3088e48b0f6fd214a74a79da214c3fec816d0e6ee4e761a"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/create_riftborne/lang/en_us.json"
+hash = "e6f5f520491d25e3f3c66f0803955391da53e9fa0f4a48b3c06e1062e6081036"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/create_riftborne/lang/zh_cn.json"
+hash = "885d344757ee6176b96cbea405036d10d8875c74777030ac6e048e98e70af8a0"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/create_riftborne_ponder/lang/zh_cn.json"
+hash = "5b2ae7b703e86f833394053f3da1cda51c69bdf76a24b1a452c7f1216338c030"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/createbuddycards/lang/zh_cn.json"
+hash = "be180ce87548d3565594811c178b0a8da5fd0a365c2c62e0cc917997d18616a2"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/createrancher/lang/zh_cn.json"
+hash = "d64e80410bef44f4df61c0668e7fef1629391883226d6052a47aa454cb77e82e"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/creaturefeature/lang/zh_cn.json"
+hash = "58f2e8a75e007240f6597fb118456c1d06ffeb59f1ddcf4ac293f70402a27204"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/delightfulbuddycards/lang/zh_cn.json"
+hash = "21c0ca7ef660b4b28bb6120d03f802b1a02e29933fccc6e4bdb8040115c41acc"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/icys-better-horses/lang/zh_cn.json"
+hash = "f2b2c42442723bad57f6c3103c39790779a20f526741135356324552241e5e16"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "c92edc729143ccd9f9204e380a5158ee2c1f487d956452b99740f6167fe6fab3"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/zh_cn.json"
+hash = "3252c426896dded9f64db51210ad9afcdc7fa9285130620d4c47d7dfa3fe96dc"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/rainbow_alloy_sheet.png"
+hash = "caf30730c664372a5179ac47ad5e0caa16fa5e748dadd5e1679fb36d7b86cc66"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/minecraft/atlases/blocks.json"
+hash = "5bbf42409cad11928a0a14e4f6363b41a83399ed5302401c765a03a3d8ae4a69"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/numismatics/lang/zh_cn.json"
+hash = "b8732f689a7126db38f2ba2d1aa9a471ec5d9c3414e533e7677e3382c241138e"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/ordertocook/lang/en_us.json"
+hash = "0fbabfbe3103d3ccf1019d5755d81e25854bf1da538739b622e38e188227047b"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/ordertocook/lang/zh_cn.json"
+hash = "102bbd00c7bfc521eab853e0052ba87c2d4e970bcd0884afb2f6328b04b73c3d"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/selling_bin/lang/zh_cn.json"
+hash = "dcdacf2b80617a0323361468e02ee31564fd0fc88677dae959fae60a2955ee89"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/species/lang/zh_cn.json"
+hash = "8bab47b83070bf2966b8912b311cc028770233b0e4c91ab831d41c05e667ebbe"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/starcatcher/lang/zh_cn.json"
+hash = "3a6fa31604168ce84cfd4de2441009964577bc893de249c0cc9b79a9cf43c716"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/starcatcher_delight/lang/zh_cn.json"
+hash = "12ec9cea49adb282e3e417304375d4d9f85061295c4a1cdec81f4c240c28e4df"
+metafile = false
+
+[[files]]
+file = "kubejs/assets/wildscapes/lang/zh_cn.json"
+hash = "2e20ad68a760c8afa330c1ae53ffd48a3bd8264e96d70301faeb5b50c81bb7fc"
+metafile = false
+
+[[files]]
+file = "kubejs/client_scripts/ccbsmp_buddy_v2_screen.js"
+hash = "8d115e8bc5be36f8bcb187c983d44fdc8166bccf5c1470b445cf746cfb8f7424"
+metafile = false
+
+[[files]]
+file = "kubejs/client_scripts/ccbsmp_buddy_v2_tooltip.js"
+hash = "4061d6ef5116c74cf5c6a0ed7ee9f839399efd5533155c2f0a20eeb0a8f9db83"
+metafile = false
+
+[[files]]
+file = "kubejs/client_scripts/compat001_plain_tooltip.js"
+hash = "191a2cd423fca3632139ac939db582e5a4e4b9f7bafd455c491c9aa09c49e724"
+metafile = false
+
+[[files]]
+file = "kubejs/client_scripts/main.js"
+hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
+metafile = false
+
+[[files]]
+file = "kubejs/config/ccbsmp-trash.json"
+hash = "0418d7727e4db089ea1b7b5af6a41bc585c6174d8cba741a1ec58b877e0224cc"
+metafile = false
+
+[[files]]
+file = "kubejs/config/client.json"
+hash = "0aeb4cb329b896e33a0777a1683b0b813a6f2f0adc5bc2cf3e6d10e18e442fef"
+metafile = false
+
+[[files]]
+file = "kubejs/config/common.json"
+hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/enderling_decks/default.json"
+hash = "b458a0767597290192c584ef2d0fec566ed07b1a8a35f3aca59d8da94c05c840"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/piglin_decks/default.json"
+hash = "53b07f8d3dce922fdbe8ef35cd303e2c8031a3e5abd39da5fee0a6042fe7f7d2"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/_default/1.json"
+hash = "d06f2a8ee2bd40e668e47d3047853832b1b3e621de97564141cfe216e33baf2e"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/_default/2.json"
+hash = "2b922c11c399622dab97378e3310c453d6c4a913d2b56dcdc566ee7127b2585d"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/_default/3.json"
+hash = "c6bbb40745610183d33f02e6c0d7a7279f1ec8475a7e9018706ace5fb7a975ad"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/_default/4.json"
+hash = "12e69e6aa3637a8b154e482cc7b742171cc4ef88580432b0818ea336eb5b9eb7"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/_default/5.json"
+hash = "134cb43643449668947e3c9cd936afb339e78a3962f060e7c0d8bb7766a63d52"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/armorer/1.json"
+hash = "a97c3d46cf0c87b17b6ebdd275b60087972ca402bd08b522ec3dfdf78999fcff"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/armorer/2.json"
+hash = "e2d83ca977a628b4945a3428e54527540c7a014e5e1e73e542b3ce450154bf59"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/armorer/3.json"
+hash = "575e3c875936d44fc22046b368a946265dcb7671f76d350ec39052f900a717bc"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/armorer/4.json"
+hash = "0af318cac1affe4dc8b0d838af4ae088976a1bf7b20c27e894bc46ac55354d3f"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/armorer/5.json"
+hash = "84ecd7dc61ae396c9fa8d5e452662a6c62d9d270a94a75c9dff8e9f7c3c5d491"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/butcher/1.json"
+hash = "7458b365916809b225afce0b7d007ea357d7649d9bd1727dbd0d4b52d772706b"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/butcher/2.json"
+hash = "3da877c6da0e70e3ea25782502ef5b1932dd7bc53aec62eb7e17b5a2b5ddbe84"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/butcher/3.json"
+hash = "cb5bdc962ebf155f0ac96da1ba442ccb1feb98135af036e2ada84b6899fa3f75"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/butcher/4.json"
+hash = "99a8399049a2209a42aeb7209ec5026089ea2d4349d829da067039f22f5b03e7"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/butcher/5.json"
+hash = "6a0c74a6665b6389d138d3a653b149f20535d7bdb56524cfa6a0da50856de6a1"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/cartographer/1.json"
+hash = "532e56ab7d26f0757400b8bb03f9f095a4fe32bca98083daaf5420e25ea0bc6c"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/cartographer/2.json"
+hash = "3cfda7d15949a41580e283f8f4aabd00451444f4bff7b745a2fe71b1e0eb752d"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/cartographer/3.json"
+hash = "185e7a533aa8a8f04400b4da29385f10a9b2dfcfa4c978f6553ae16b2f44cf77"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/cartographer/4.json"
+hash = "d65e1c99121753738da86864652639c3861e7189c48056d081f052343656ce8d"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/cartographer/5.json"
+hash = "2aa0094920e29d987559d860525554a7c09e329fe689f28c25950c18e6c8d6b6"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/cleric/1.json"
+hash = "a95574f6013b47d4f463d3aa173acbc06b436ab22b124af19cfb495b285a765c"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/cleric/2.json"
+hash = "bb89d5d98324deb21ea5dab48bc06b615908f5798e72296ced7341ca201d3eab"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/cleric/3.json"
+hash = "a282e0f7e95acbfdbabf7b61338a9ad9dfd994adec9b1ae51aee1ccaa9cf1e8f"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/cleric/4.json"
+hash = "28957190bc5836da61eb8bc0320b4d48120f170f2ca4dc8ee4a320869674eb17"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/cleric/5.json"
+hash = "e8948bdcca8435eba0749b0e95504d9ee70c9e47739679c901ec2a34c4f037ed"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/farmer/1.json"
+hash = "9761865f05b281a1c599afe20accf85b3da11f0a2210805a4872f8fdb028db24"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/farmer/2.json"
+hash = "a92908aebece36b3adbea5bbcb9eda3397f92bd106c7a834e16518f0ad1f3e98"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/farmer/3.json"
+hash = "15b59ef42ece622b17d71e1cb7194d43380d3c3f85a3f2a01a41905980237da0"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/farmer/4.json"
+hash = "bb39b0b928b0e0cd70cbf6d402c9e5b786b6c85419a6eb1ac2318d4ad53e4b06"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/farmer/5.json"
+hash = "ea7c387ca102f9d22067e65fc08c008aa10cb1e32fe8c00625afce778c41b696"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/fisherman/1.json"
+hash = "d46473a0e0832b678480f46eef4d350988705d0f94be087b90a811fa243b3a12"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/fisherman/2.json"
+hash = "5b1deed972d7d79ae57cf1b1fb9638bb8bbc38900ac3a15b0728cf0d1f62d65b"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/fisherman/3.json"
+hash = "dae07aa3e5e90ec34d593b44d849f2e172dc53226033f49ffc9a8699f36888eb"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/fisherman/4.json"
+hash = "2c075c166ef28963a74f19576568c40ddc92d13a014cb87ecfbee2e06c92264a"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/fisherman/5.json"
+hash = "5b7c8946d57468ab13d681696be525cd5e22f0a907725d54865a8d619f725d42"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/fletcher/1.json"
+hash = "d7d78794fcf9c4868e4f43636680165170a15c6289fef6af98b88d1f9a75edf3"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/fletcher/2.json"
+hash = "bcd3acb21cbe98bc2a6a81fe0904299c02fc5df4a2ca6a4cfd75962451268922"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/fletcher/3.json"
+hash = "bf600fdd91d509c62fd22205d3c73f400c7a2e239c93e17c9aac3406710d5dec"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/fletcher/4.json"
+hash = "155ef2d2c4fd1c3994831337fc9e3b2002d6281cfc79b82f8e9e58c308cf8855"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/fletcher/5.json"
+hash = "e97b2c857e340cbc64388f51ba4746a3b7843276c0a56628963679b6e8642424"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/leatherworker/1.json"
+hash = "d08e8109ac1c86c2ff81027ec8f83831d930ad61af84a06dd56c0bc5573081d2"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/leatherworker/2.json"
+hash = "d67ca1fa989299ccd0ca062398e119009d3232232d6a8e670d05dd41170c769c"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/leatherworker/3.json"
+hash = "e16896d4fe0611368af6913bfdf98bfe40fa7f79e2c9ba0bba91198896ec51ed"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/leatherworker/4.json"
+hash = "a72587d6fbfb0159e323a683d01292269f1ebb8a291a5f98bb5b6d815c4356fd"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/leatherworker/5.json"
+hash = "d1b202465d19b40415abbc4ccd0f1b390b0b5f9ac4e9a49024865c611f3d46e7"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/librarian/1.json"
+hash = "e3ac80819b19d7fb1557dae4a2e3dfbdf284c4e6bb2d8cd1c0b1822cb108dab6"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/librarian/2.json"
+hash = "3c2c5e8c5822b10e38ac1880a8292b30ddf58c2db9e0048fd856a8c73242057e"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/librarian/3.json"
+hash = "61afafcd2d006cea044bc84ef02fe57a17d1095e75691f569e7705ab94f6853d"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/librarian/4.json"
+hash = "cacd926e41de7f0b48a0f66e655c376ad80f5e0c67315c92ad5735aab6ee88c6"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/librarian/5.json"
+hash = "d95d72ca2c0faf98b5f4a5cfe3cc70967223b66d5ac3a8e1347c0a593e7cef01"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/mason/1.json"
+hash = "a05aae71cb5347165dd098344ffc751b9e4f065e4926528c3d9eef3ba3361b2b"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/mason/2.json"
+hash = "bbe24d040dc244fde8914a5db9ca313fe002cc6ac14ff323a60bf005a8d58be6"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/mason/3.json"
+hash = "ad7299b66a346596a07170e59fdfe193e6118062b722c46cf0b1b976ab2ed44f"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/mason/4.json"
+hash = "381a8e1dc1f4e26506f47bbcd7ae3d310aa0db08b496b7271f5a667928bf81d4"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/mason/5.json"
+hash = "a2f9ad701c6911aead8936fe0d22d4af2285f5bdb9668a49618a913aa9afad74"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/shepherd/1.json"
+hash = "d18d6cac31188d67468252f612e434b02aa3f0b65c406f02fb14351147a540e3"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/shepherd/2.json"
+hash = "f7e4757b7a4a0e34c88a45fee6e93cff7255a75aef0223dcacdf91ef4dd5b8f0"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/shepherd/3.json"
+hash = "b8a379af2ab78957cd59e42b06d3baed48d80e3faf195be2f36c3390e7062dd3"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/shepherd/4.json"
+hash = "4b42eef25e046d384e0c2b2bde5f73e957584ee4850c715cbb9f70931100190a"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/shepherd/5.json"
+hash = "23eff1b00177933c9d976e496e28e2170d1e8cfa19cb26a174f7970cbcb9aeed"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/toolsmith/1.json"
+hash = "ef8cb9091380786f33fa3b89da9bcc166bedfc0b921e4ad026dc033f17e81966"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/toolsmith/2.json"
+hash = "ba8ff62d82ea2cbc0e8170eeac51484d2761ff7c0e175744a33e36822b479f1a"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/toolsmith/3.json"
+hash = "0798583c77afc3686e4777a64fd71067aca6e6bae2ccf3218381dff5d218afa8"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/toolsmith/4.json"
+hash = "83840c3175a47e759ac47ff6ad7e67624f1749db68294c5befb24728880fbad2"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/toolsmith/5.json"
+hash = "9cdfce85352072e0741db20a9039e22a4df2f8e408c6e88ef984836e189908b7"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/weaponsmith/1.json"
+hash = "d7f9dce8f9f979fabbe6964506c56ca2cc693d4c61556ace7232e8be72667cfc"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/weaponsmith/2.json"
+hash = "71293c5a25708965733b7ccc0376b414643096b9e5ed84d27e2a1199ce21de7d"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/weaponsmith/3.json"
+hash = "f6ccd1cc0dec27410c54e8bb9ff5109de1065511032861f603470c92c4a35386"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/weaponsmith/4.json"
+hash = "e84f19a5b8c825cca71dea24d9741d75133f1af1ff13eea17513b47026b35f0d"
+metafile = false
+
+[[files]]
+file = "kubejs/data/buddybattles/buddybattles/villager_decks/weaponsmith/5.json"
+hash = "b7f45d826fc0a4062c3568e54066d121e52c4aecbbc685bff110952c2c8390fb"
+metafile = false
+
+[[files]]
+file = "kubejs/data/c/tags/item/crops/grain.json"
+hash = "91f7f46d7753422b4eb5acf2537dd2b3a75415d8650c2d7540f1d7999050217b"
+metafile = false
+
+[[files]]
+file = "kubejs/data/c/tags/item/foods/dough/wheat.json"
+hash = "8f6ff9c6a79154302b3ca629fe0effabff230a1735cb03e91599250b4dc2db21"
+metafile = false
+
+[[files]]
+file = "kubejs/data/c/tags/item/foods/tomato.json"
+hash = "224b3e136cedaa86315cf01e738dbe8e7e6c66bde842b58de82b9e4a5fd10ea0"
+metafile = false
+
+[[files]]
+file = "kubejs/data/c/tags/item/foods/vegetable.json"
+hash = "224b3e136cedaa86315cf01e738dbe8e7e6c66bde842b58de82b9e4a5fd10ea0"
+metafile = false
+
+[[files]]
+file = "kubejs/data/ccbsmp/cage_harvest/creaturefeature/blitz.json"
+hash = "f1a06fff467d0860a8756b0aa72dfc3b0760c0dc7603a57591010cafb82522f7"
+metafile = false
+
+[[files]]
+file = "kubejs/data/ccbsmp/cage_harvest/creaturefeature/machination.json"
+hash = "9fb3512b7fd61d71a63cded500039241f24e3fcf1753e932cff283f6ed016c1f"
+metafile = false
+
+[[files]]
+file = "kubejs/data/ccbsmp/cage_harvest/creaturefeature/pathogen.json"
+hash = "2478429d50e5afd93578c459e8291678202aa82756897b2932674a4c1146f4ba"
+metafile = false
+
+[[files]]
+file = "kubejs/data/ccbsmp/cage_harvest/species/ghoul.json"
+hash = "19fbab89104cd2bf8096a6028a8cf19a7c8daec7ee6e415c0dc8f51da880be40"
+metafile = false
+
+[[files]]
+file = "kubejs/data/ccbsmp/cage_harvest/species/quake.json"
+hash = "44e31b8fc27d9fa09dd85c7f6731af7f1b8752c6b3839fda6136e2bc80699609"
+metafile = false
+
+[[files]]
+file = "kubejs/data/ccbsmp/cage_harvest/species/wicked.json"
+hash = "9c762cb19b98f1a73b765b4515ec6cb77bcc5837ee1594ff2512b7d27f69e9d2"
+metafile = false
+
+[[files]]
+file = "kubejs/data/createcraftedbeginning/tags/entity_type/amethyst_cage_capturable.json"
+hash = "4289ad49b442bf4eee6f5a1a3c212f39d756868ce2b83020d99a88127ec2cf12"
+metafile = false
+
+[[files]]
+file = "kubejs/data/creaturefeature/neoforge/biome_modifier/friend.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+metafile = false
+
+[[files]]
+file = "kubejs/data/hexcasting/loot_modifiers/scroll/minecraft/chests/abandoned_mineshaft.json"
+hash = "8798193325af5b2a5a919e6f63447c90cd74900d123c281c867705839b5bf5ab"
+metafile = false
+
+[[files]]
+file = "kubejs/data/hexcasting/loot_modifiers/scroll/minecraft/chests/ancient_city.json"
+hash = "4e5eb1323ba014eac6c96c94e9a04e6b3ee3efcba8e6d47257bc52586060eff0"
+metafile = false
+
+[[files]]
+file = "kubejs/data/hexcasting/loot_modifiers/scroll/minecraft/chests/bastion_other.json"
+hash = "709128760366ce1d6d3c8412f2a1b143290c154423ef10c6b108cdc57cb057f7"
+metafile = false
+
+[[files]]
+file = "kubejs/data/hexcasting/loot_modifiers/scroll/minecraft/chests/bastion_treasure.json"
+hash = "e73f0aa3d357f60f006e54f45fe82544cd5cc3cf172caca6bdab6b9b14955c48"
+metafile = false
+
+[[files]]
+file = "kubejs/data/hexcasting/loot_modifiers/scroll/minecraft/chests/desert_pyramid.json"
+hash = "45b9b149d469da6a6613bdc63cb8bf8f0cc233b5fc654ba082ae3126dc46c0fe"
+metafile = false
+
+[[files]]
+file = "kubejs/data/hexcasting/loot_modifiers/scroll/minecraft/chests/end_city_treasure.json"
+hash = "77aa23df39851e956bbe6119bbc3134428a23a74fdfed6b6591d7de28379e7f9"
+metafile = false
+
+[[files]]
+file = "kubejs/data/hexcasting/loot_modifiers/scroll/minecraft/chests/jungle_temple.json"
+hash = "1ee6b4bd7057cfb837b4298e35b91c298b5d85f0663a549922c672339ca97064"
+metafile = false
+
+[[files]]
+file = "kubejs/data/hexcasting/loot_modifiers/scroll/minecraft/chests/nether_bridge.json"
+hash = "49d82157147d0929e8d4b09b25c9c72f640c2d9e51c54c7062ba3f93c1e6c5f4"
+metafile = false
+
+[[files]]
+file = "kubejs/data/hexcasting/loot_modifiers/scroll/minecraft/chests/pillager_outpost.json"
+hash = "3efcfd5b96fe6b6671538aeaa6bbdccd119e2c6dc5db9b1351362cf9bc1480b6"
+metafile = false
+
+[[files]]
+file = "kubejs/data/hexcasting/loot_modifiers/scroll/minecraft/chests/shipwreck_map.json"
+hash = "19ac2c9160c9b408e95efe8514125faa61ae500af07ede0137bbd3286d2c8ca0"
+metafile = false
+
+[[files]]
+file = "kubejs/data/hexcasting/loot_modifiers/scroll/minecraft/chests/simple_dungeon.json"
+hash = "7b67ef058047e5042d0a9b176d2dd499ae06cd388eec04d6f6b90237274566ea"
+metafile = false
+
+[[files]]
+file = "kubejs/data/hexcasting/loot_modifiers/scroll/minecraft/chests/stronghold_library.json"
+hash = "235bac7c0a5d585ea67cd9bf3cc5f2eeff02459a7b24311970078f5a19729ea9"
+metafile = false
+
+[[files]]
+file = "kubejs/data/hexcasting/loot_modifiers/scroll/minecraft/chests/village/village_cartographer.json"
+hash = "697733fcba7e4f8d3e3ff5fc98e956d606f50277cd937912d4da18a48d63b903"
+metafile = false
+
+[[files]]
+file = "kubejs/data/hexcasting/loot_modifiers/scroll/minecraft/chests/woodland_mansion.json"
+hash = "28281ccb40c958db4d71db0c959407498334fa54d084fcd5e28c3f4e7d1de028"
+metafile = false
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/structure_set/villages.json"
+hash = "819781cb071e034c3df94c36a788a21195d6c4266f5b51cff2b0a62f6b8fa1ef"
+metafile = false
+
+[[files]]
+file = "kubejs/data/oei/replacements/copper_nugget.json"
+hash = "3ecab209adb813816d39bc414451bb9f56cd76d1e444c4de3b7f4444d89c346d"
+metafile = false
+
+[[files]]
+file = "kubejs/data/oei/replacements/dough.json"
+hash = "220121e7eb97e13dbbed57affec24733b77dfc18f9a4acfc2b22f558a7db7f61"
+metafile = false
+
+[[files]]
+file = "kubejs/data/oei/replacements/rice_crop.json"
+hash = "297a9ba7556000382cf321459d677f00ac394055bd6bcfaec83c2fc39168fcda"
+metafile = false
+
+[[files]]
+file = "kubejs/data/oei/replacements/tomato.json"
+hash = "11bda35704f24dd8bdd1c22c53eddc3901b2f1d39678f213f27891ea5d10ab7b"
+metafile = false
+
+[[files]]
+file = "kubejs/data/oei/replacements/wheat_flour.json"
+hash = "451784c3bf6426b233bdbf0883b6b1f7308c78cf5cb6c500849ae3c090fb29fd"
+metafile = false
+
+[[files]]
+file = "kubejs/data/oneironaut/advancement/find_garden.json"
+hash = "6f4816f57d09bd7c36d38f8b68918bc3aff47e9548faca129d7fbf8e8f32e00f"
+metafile = false
+
+[[files]]
+file = "kubejs/data/oneironaut/advancement/find_media_lab.json"
+hash = "1b42ebf32aa6bf54842cbec2b0cfd4242bd8093dc01a294ed76dfe8b47adc85d"
+metafile = false
+
+[[files]]
+file = "kubejs/data/oneironaut/advancement/find_tower.json"
+hash = "3b0b87eb0ee37960602eecbeae877f730062da5ac8becaa9295934dc77cf1b07"
+metafile = false
+
+[[files]]
+file = "kubejs/data/ordertocook/advancement/ordertocook/earn_100.json"
+hash = "44b7b1eaed0b2597c0659b9db0cbea80a8d2ef385bfe4ab6a87efe3fe026683f"
+metafile = false
+
+[[files]]
+file = "kubejs/data/ordertocook/advancement/ordertocook/earn_1000.json"
+hash = "4a9474b6069bba771d19702d2a7b52a09a43329c90eb0da3e722099f25f438e7"
+metafile = false
+
+[[files]]
+file = "kubejs/data/ordertocook/advancement/ordertocook/earn_10000.json"
+hash = "88e5cee9b0e8624d46d9b723b24c21e6b88dc0293546a89cd0130c8262f7249d"
+metafile = false
+
+[[files]]
+file = "kubejs/data/ordertocook/advancement/ordertocook/golden_restaurant.json"
+hash = "23904413000aa872508dd1a3026ef28b6676a0fb934ed1a6b15cf86d43c56cc0"
+metafile = false
+
+[[files]]
+file = "kubejs/data/poopsky/loot_table/grant_book_on_first_join.json"
+hash = "dff3bcb3d641d8e5a9a90206ebee1b6915de00b347d8a7e9ad070aa2b4fc0beb"
+metafile = false
+
+[[files]]
+file = "kubejs/data/poopsky/worldgen/structure/poop_island.json"
+hash = "214701122716d2f657f21fedaf779f979393c4e3d8e3adead247df0feda12e34"
+metafile = false
+
+[[files]]
+file = "kubejs/data/poopsky/worldgen/structure_set/poop_islands.json"
+hash = "0b1450c964aa384b47da3bf32a3e1e9c06f3dd69ee0db4dcb3bfa89d460fd251"
+metafile = false
+
+[[files]]
+file = "kubejs/data/rainbowcompound/recipe/overcharged_casing.json"
+hash = "dcadc3fc1ca770fe631d639ab93b701955d4e8c2b12b8575ab7a8a1000143243"
+metafile = false
+
+[[files]]
+file = "kubejs/data/sable/tags/entity_type/retain_in_sub_level.json"
+hash = "a6b201880627feebc39bd4a79e437723340a77a26f4d48c677bc0d4c92da0e4c"
+metafile = false
+
+[[files]]
+file = "kubejs/data/sable_schematic_api/tags/block/blueprint/build_denied.json"
+hash = "dd5ee7de657cd6a0993db44fd275c3c3b3c820cef748835e24891551b852fc1b"
+metafile = false
+
+[[files]]
+file = "kubejs/data/sable_schematic_api/tags/block/blueprint/no_nbt_load.json"
+hash = "8f929bda858abb8e4c8a99eeddad78ec65053f4508451623dc71949712b90f2e"
+metafile = false
+
+[[files]]
+file = "kubejs/data/selling_bin/data_maps/item/selling_bin_currencies.json"
+hash = "2a6c2644b3b2b860f7c7b5bce1ab70fbeadf174927b71bcbf4bd6fc6b0fd1916"
+metafile = false
+
+[[files]]
+file = "kubejs/data/selling_bin/data_maps/item/selling_bin_value.json"
+hash = "e72bf522d02838e60ba303643c4173184d274e008479dcf11891651398532b08"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/ccbsmp/cleanup.js"
+hash = "c5dd4bf2c50493c18e94e5c5024d9e1257632d1a3a99e8785cc7b502a5d5a430"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/ccbsmp_buddy_v2.js"
+hash = "cc5029dc76711c1757dab22fbea2eb7adc64316e6606b4548b3f3da05424e941"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/effect/kaleidoscope_tavern_coaster_tap_compat.js"
+hash = "267804a9c969fa7d83bec8856471bd95d063f289b879d4712b4ee9e0570ca060"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/integration/cage_harvest_info.js"
+hash = "de211449e08cf640c796c78af0525a56705c53a1a7e4087713fe68656a3c2533"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/integration/ccb_gas_injection.js"
+hash = "5ab0f130a9b4e54858c69edca4777cd7bc92243da42edde2c2d8a885ef87cb66"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/integration/tavern_pouring.js"
+hash = "7b251f8cda0f71c6342d2fc58066c346820b6ab3d248c6ba3f7ad06191919795"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/main.js"
+hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/bio_industry/abomination_tongue.js"
+hash = "c21a24e6484914c271ff1945d1e6fabda34aaf77f390190bc05dbdd33b0b495d"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/bio_industry/barnacle_tooth.js"
+hash = "050a3696529e844cd6b6456d41d31c72a53babcc57f4051c86fcc5bf8f184da9"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/bio_industry/broken_links.js"
+hash = "2148f731592b6c5f83c0fb469f632971a8f016d1ba761c0296dd7899cd242472"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/bio_industry/carapace.js"
+hash = "616354af167e2652cb5259f5ae8858e22447b339ebed4459660b62509fcafb3f"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/bio_industry/dream_silk.js"
+hash = "aed664176d04f53c62fc8e77c737809e97c44d9b6b8d065b97a50129f69a886b"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/bio_industry/ectoplasm.js"
+hash = "5e37317a09ac6916a751e9fd9ced1644e522c9343cc12bd47d24bae8aaa12e97"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/bio_industry/living_glass_shards.js"
+hash = "81844826008cb511ab3898913ef35f610782edec61d2832d04f1785b6d292f19"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/bio_industry/minedflayer_goop.js"
+hash = "b692c4de0cc24153ce8a6a41094291e013c93a06ecd8ee40580388c442c7b377"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/bio_industry/vertigo_chunk.js"
+hash = "5f08384526626996193d3986ca61b69c5023fc27d881ce08ae47f78207a0256f"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/bio_industry/werefang.js"
+hash = "5a515bfadd3ed4b926df4a5f53169a5ea4eb7c26b723197274783c9553f1f3ef"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/bio_industry/wildfire_crown_fragment.js"
+hash = "40e0c39979c37a511641ac92dfc0da2a22b3f078db801d77e55c5ff36f9d8dc2"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/create_riftborne/apex_base.js"
+hash = "bb28c58cd3d31af8c56c86bd4f5f086c74b53940b0d62434e914c87861975fae"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/create_riftborne/noctite_ingot.js"
+hash = "f0ac8c87f73d80a765eff812489e1d9b8b453b716d98f2c82a7d955ba32de2f3"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/create_riftborne/phase_fluid_tank.js"
+hash = "2429c2e399e9f2169a419d2c9725b54e229dba1555dd2782426611e5faa596e8"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/create_riftborne/rift_engine_base.js"
+hash = "517e8bd5e3337dd7024c36e0efab616c76b81d63b4a299584366518be5b97213"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/create_riftborne/rift_engine_core.js"
+hash = "143da68ee9169a08bfb18534d480f4197b13a8bf51dbcbb23762fdcb0a8dbbe1"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/create_riftborne/rift_engine_stabilizer.js"
+hash = "702fcfcbb03c98f3d79c53a25001bbcdd5997b8a5e63918936a789c238ace3cd"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/createcraftedbeginning/airtight_sheet.js"
+hash = "040211894d965da72d5a7717c1290f1544007338088b64e5f5b2327665a0ed96"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/createcraftedbeginning/end_alloy.js"
+hash = "948f19d929ed73cd0803ec8542e403cca37efcf726cce5430635fe878a0b2414"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/createcraftedbeginning/eternal_steak.js"
+hash = "19d6aea6aedbc486f378831c9b3ecc49470d70f76cf77323a69e559c85f4892a"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/createutilities/void_steel_ingot.js"
+hash = "eea916924d3b7ca70b34fc50b285191eec021a5cb72249d91858df86de7f8ff6"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/antigravity_powder_modifier.js"
+hash = "7d3dc3c2983c72283103c4abe63b9d5e59e3ac554b0104762b23c191e9a2ed5a"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/arquebus.js"
+hash = "7d1e8281bf42d86f24f7d905cb681647f41a2595d8fe626653b7dfb1fef7acd7"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/bayonet_attachment_modifier.js"
+hash = "8c10f6c38694ae056ba9a5183850589471763f1c8ef29e8106a3bc3c42da11b9"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/blackpowder_charge_modifier.js"
+hash = "6db6b8107f67e9cc30a25a53e87331fdeba843dd169370ba1bff485c09e5d5ee"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/blackpowder_revolver.js"
+hash = "052dece362aef647c9de8671fcc71c4af79f844490b2931f987e73d0a42b3254"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/bloodletting_tip_modifier.js"
+hash = "751f1677f583bd92f5b7a574e202f1044fed1b419ea2fdd2b53ce9492a4320b9"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/blunderbuss.js"
+hash = "a11ab93803011f4cab1f2a94c3cd95690f6b35ec3d382070e0c6aeb0ef931f8e"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/breaching_shell_modifier.js"
+hash = "5979db09e8fbe74d186ddb374e3a376eb77eb0390c931d28e22251d98ba9c6b5"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/buffer_spring_modifier.js"
+hash = "47e5a8826868f650b7b9e835cc427478f4139fbae75206ff95bb0a921cb4f5ac"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/chain_shot_modifier.js"
+hash = "6e80e3067b82b08c628487c6618e681179ee4966a1200c116fca323b1220c4df"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/clockwork_components.js"
+hash = "edf8dd15c36e270fd0be4d69bbc3c66acfe3cc9623663da55807fbaeeb33ea6e"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/clockwork_rifle.js"
+hash = "e9e5505e47818e2947b21d786a2530fa101cb9800c2e1c853fa66cf57322cee7"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/enchanted_bullet_modifier.js"
+hash = "29f7b222019698dd3a5b8edd1560618e429bbe5c74d87a86524ea138c9ccbbb5"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/flintlock.js"
+hash = "b430c791deb7d1b9c4e1e901dd075049467716123b0aff92b2bd8c1f0ea4161a"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/frozen_jacket_modifier.js"
+hash = "e0eb31c274dca409e2ae9cc3b2c71324cf5fb92c45cdfd6f553df63177ce3c4f"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/gas_vent_modifier.js"
+hash = "53454a8a9b80525f5d378ff9a010df15fadae2c058917e884cd32225d1d7e723"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/gun_oil_modifier.js"
+hash = "f095230b225fa2acb766fd23c2eb3f93d5cdaa336f7f0dfab677fe25f15b469b"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/hair_trigger_modifier.js"
+hash = "3840e29baa9cb9fb4ce25e42fa0d5cae7253461027f4f439178fb751807594c1"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/hook_shot_modifier.js"
+hash = "e4c81cbe62a9345e5a36ab3a9c5b0aa4212455d8edba2277e20554562cde0356"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/incendiary_tip_modifier.js"
+hash = "c0dfe9e7f57133ec64b09cb895f8686e30d20b66763cad71b5399116140c3739"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/lead_core_modifier.js"
+hash = "c15e092b5c4f98039a4a097252095532dfd8e62537a37907ced76b7c157655d3"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/mechanical_accelerator_modifier.js"
+hash = "5ab81e441f9cdb36c225d174ef2224ace0603015fd249c9b1b3e1995625318b2"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/mechanical_components.js"
+hash = "970b53ae34d36943da4f449ce016c1056d9427fee3a97d9e043a001d0d1f60c5"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/mechanical_repeater_modifier.js"
+hash = "4f97969b5f29f99e094ec185b7e47cf96adfc043046fe346c910a50566456e02"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/musket.js"
+hash = "6610ab365ee1ef2c01d9bf6b65c0c24b479cc8c00857def44e0805de1c06ff42"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/overcharged_powder_modifier.js"
+hash = "ef5d878b1616e05c0086869d36b1561ffd61bc34691d834983fef8db78f574ba"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/scattershot_modifier.js"
+hash = "c2ea145c0764bab35f4e0ac29b70fe37fde49d1b4758243d22978009a41190f0"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/scope_attachment_modifier.js"
+hash = "dd493c5437135c4e1c23edd68ef930adffc7b6b8d06394a2d22637b8ef26e1f3"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/seeking_powder_modifier.js"
+hash = "b013876c21fc717dc3fbde108086b472b386d60c9332b91007fd861481061e81"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/simple_mechanical_components.js"
+hash = "a5c91a6b8d41e3f6511764863b3f8a7b847d4aae02140334a7aa7069286f21e6"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/singularity_charge_modifier.js"
+hash = "a65badd4667e291936800c00bb06ba7ffe338bc2c871b543a4e3bd85e7777ddb"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/six_shooter.js"
+hash = "b065b5e1f15cee15bf25cb116239b68cdbffc0ef8ba739dea6a5192dbcf981a1"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/soulfire_coin_modifier.js"
+hash = "b731d94ec0e720241469b5459264b63e797a96644bc803d40deb6211f6bfcd4a"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/spiral_tip_modifier.js"
+hash = "9cd652d2f315f1ece018d0e6f8521516d31b6e20cc6c1500c5590795fc934dfa"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/steel_core_modifier.js"
+hash = "10845111c55ccc47bd708c91fac25f1034a5bbdcb40ac1d8d8811da030ad9b56"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/suppressor_attachment_modifier.js"
+hash = "52c9a9fb402545b1cedabbb68be8c8f24a8757bd53e0f85e77c49e93324d4b87"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/trick_bullet_modifier.js"
+hash = "7796f2c4d6adc08a0d6324ea323536a06c34a88ac13843974ada312ea35605be"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/venom_capsule_modifier.js"
+hash = "6f252f430b271584f6bf62371de2af8466f6ed9469ce52a4d73d2c89edbbc5c1"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/voltaic_core_modifier.js"
+hash = "a2029ea43d96c2fb68da469d194393b0e366f72660a676ce38b959092f4c10a8"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/irons_artifice/wind_chamber_modifier.js"
+hash = "3d0dc18d9047e0251746d1e81dbf0b32a5f46924cc5868dc2f1d647c43802172"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_doll/ff0.js"
+hash = "63bd7b07950bfb5d1adaa8b453bbfb231cb5509916d0eb6a90b3aaf1fab6a2bb"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_doll/lmlawa.js"
+hash = "86adbbb33cbbbefc1dbd1da66976752a9f91f6040ceaf1a00ef874d7b8985684"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/beer.js"
+hash = "fd3f142867321608cadd52a92be31d70514da8d1c2497f879d1e0a7517ef977a"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/bloody_mary.js"
+hash = "771fa45819e27e0caa0933d17cdb6314033aaff92cd3bd17b73cb2bc925075a8"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/dread_nog.js"
+hash = "fc397c5fdf7a1a00731f439eaf0b072b3b4a34cae9430d4fbbbff8521c6b486e"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/egg_grog.js"
+hash = "63e2c9bcbcb0d4127834bbba072de65feeb286a3113820f48d23625d0cdc6b7d"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/glittering_grenadine.js"
+hash = "72c0af3bea851f428cb08a4b080ae0653ada2fb07dd98e878d0906fd792c044d"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/mead.js"
+hash = "90897e5737a0fa259266fcfa73e84c58a637f060412e5df0e429c3ead003db4f"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/pale_jane.js"
+hash = "bd789d11607f324d71bd9b832ab95e2f1c31902eb201a4ce6fed091362b6d27a"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/red_rum.js"
+hash = "0555ab55c8447ee97b284531fd506177a0623904bed35ef5a6f2b84122e3af26"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/rice_wine.js"
+hash = "b45d11e1be84b85dcadd3497b146c88766bb868c5516f48d3239b3d54099e289"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/saccharine_rum.js"
+hash = "564146ae4122c8d0478622c3391d955653fec57956525fd747013bccfcee6a8b"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/salty_folly.js"
+hash = "9239ecaa3ff5685a408a2f725565b09714bf1aab9316b13653f7508f9835c1f2"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/steel_toe_stout.js"
+hash = "70e55ef69c87d2211ec2d28121b066589eec8d72ab882dfd11209f136f829caa"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/strongroot_ale.js"
+hash = "38effbff0449e8a3ff224270c4e51bad2a9f9d7796a18572a28566dd1fa6938d"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/vodka.js"
+hash = "b012509d29405c048a4b9260f6db998e94b79bf869489b97b4103dfe63794549"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/kaleidoscope_tavern/withering_dross.js"
+hash = "9021ec427db1a7d0d7ab089f491e6c68301bc89a6a2962f6a5e79f5ad0059fc3"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/ordertocook/chef_coin_1.js"
+hash = "5040cf446c8bbb5c5352469654a195601a323d3d66c7c6bcac0a433f9d0d2b2b"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/ordertocook/chef_coin_100.js"
+hash = "4df2396d579de6a957c6e8d72ff15b1ff3889bdbf1ec78962067b4adc3a0a75d"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/ordertocook/chef_coin_20.js"
+hash = "745f82c42da96692798866348eda7505456211d4feebb8756a6f4f67d432aa2c"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/ordertocook/chef_coin_5.js"
+hash = "4d8fb9d0a2c53ecede1f1347f758de8281dda5c75651c6b2e3a54fa1218b90e6"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/ordertocook/helmet.js"
+hash = "0ae3c84b2cedb05c226773f74214faf8c382cbabd7779ce5a3d445e22e8888a5"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/ordertocook/motorcycle.js"
+hash = "7122632612f098a3a8b9adf09108e95647518e4ddca8865947855564adbce7c8"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/ordertocook/otc_upgrade_box.js"
+hash = "7c8bf11999802487eede66ac9c726fbf233537f940ac70307d1144e64867c223"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/poopsky/poop.js"
+hash = "c36d913b136f5f177eace6ba2f23d18572ec7a77b0809f8cbd4bdd0942067637"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/powergrid/constant_speed_motor.js"
+hash = "070da1994d1b1483b9761b6fe64bb7ac3c36c49af956a07217c06114acc103db"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/rainbowcompound/blazeite_ingot.js"
+hash = "04647b443a6d7d69a974f69940de2c1c7ff6906deb5af0422edc184b50127c9d"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/rainbowcompound/chorusite_ingot.js"
+hash = "20a66d63b8ee55e846e4231b93246d70ad4a0c574acb1a4bde4421ca3bfbe4e6"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/rainbowcompound/enderite_ingot.js"
+hash = "5be24b7fb8227fcab6c7c55b13f4688f540ea1d274d3677b0592b910342068c9"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/rainbowcompound/frostite_ingot.js"
+hash = "c55d8d90ae9aaa70800cf9bd205a605adab41951861ddbe9da5ef5e858121c13"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/rainbowcompound/glowstoneite_ingot.js"
+hash = "e6d0a32b1bd8a3f77b78dc845acc72e02be79014014d6a3db35fad26459c08a5"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/rainbowcompound/netherwartite_ingot.js"
+hash = "dc73a794b059d5682bd6e594fe695dd21453c8293b7904fab0de32c4261f337f"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/rainbowcompound/rainbow_alloy_sheet.js"
+hash = "2b42d41dcf5f07b9edd1d8c94ef73b4010e7822fc5cb6b08b5295a27bfb5b962"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/rainbowcompound/rainbow_compound.js"
+hash = "1a4d0c5ce18117a5b722c275becf3c7d32e777628fa491d28620e4693431a444"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/rainbowcompound/slimeite_ingot.js"
+hash = "7d89182e5ccb450c05a00fc618b81639a4db18b839b55717610717e21d3a3484"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/rainbowcompound/strange_colored_ingot.js"
+hash = "8187dcd61b022a8141bcaad820c3069bb490f6d41386dd3dcc5be0f5d682624d"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/rainbowcompound/warpedite_ingot.js"
+hash = "c201385264f17cba263b654413fcd913d34fc4cfaab0a91bc05a50ab9a87f6f1"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/sophisticatedcore/ender_linker.js"
+hash = "004419348db0dcb9c2dcc845393d7355c9706e8d646bd399cb54ffa41e0081fa"
+metafile = false
+
+[[files]]
+file = "kubejs/server_scripts/recpies/sophisticatedstorage/chest.js"
+hash = "089f8cc96e10f3f065b0ed922cefd498d6f92fafca6a675c1131cda686e3abdb"
+metafile = false
+
+[[files]]
+file = "kubejs/startup_scripts/ccbsmp_industry/rainbow_alloy_sheet.js"
+hash = "555e9f5d333da4556bf6fbb33c0cc2ae5c8febebbb78fab88f06cc3f717f5ceb"
+metafile = false
+
+[[files]]
+file = "kubejs/startup_scripts/compat001_cog.js"
+hash = "3e1eb14ba03f9c2361e66d88ec68332450c6832bc1c2858314b7ff26feb9293f"
+metafile = false
+
+[[files]]
+file = "kubejs/startup_scripts/compat001_create.js"
+hash = "b8911a03bb1ab31d68e9c98ddcc856e32ab8e53f348d9844f276b6b5f1c36d9c"
+metafile = false
+
+[[files]]
+file = "kubejs/startup_scripts/compat001_delightful.js"
+hash = "38087678b333da5c0c2e6855249ffeebeb71b3cfd4fb1e220e92b1493875e7f3"
+metafile = false
+
+[[files]]
+file = "kubejs/startup_scripts/compat001_registry.js"
+hash = "fb957b71a14c6116f8cd34f33e94278d394b6e97c4b5b1dcb7341e1f9302fa07"
+metafile = false
+
+[[files]]
+file = "kubejs/startup_scripts/integration/brewinandchewin_tavern_global.js"
+hash = "23d9a5e46e347c4be6b9412f666da3e425595c27052a9256dcc741df2f44735d"
+metafile = false
+
+[[files]]
+file = "kubejs/startup_scripts/main.js"
+hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
+metafile = false
+
+[[files]]
+file = "ldlib2/assets/viscript_shop/shop/工业补给.shop"
+hash = "893192d6b8f33bad482b774cba0b63e3b94c1c805a88550a1d9494d8068382f0"
+metafile = false
+
+[[files]]
+file = "ldlib2/assets/viscript_shop/shop/货币置换.shop"
+hash = "2c297e63fad36c1822506b95beb21d5b0729f4493c8e889224d3509f19d51781"
+metafile = false

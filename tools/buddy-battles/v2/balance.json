@@ -1,0 +1,86 @@
+{
+  "create2": {
+    "power": 1
+  },
+  "create8": {
+    "power": 4
+  },
+  "create12": {
+    "power": 2
+  },
+  "create15": {
+    "power": 3
+  },
+  "create16": {
+    "power": 3
+  },
+  "create21": {
+    "power": 4
+  },
+  "create31": {
+    "power": 4,
+    "cost": 3
+  },
+  "create34": {
+    "cost": 4,
+    "power": 4
+  },
+  "create35": {
+    "power": 3
+  },
+  "create36": {
+    "power": 4
+  },
+  "delightful1": {
+    "maturePower": 3
+  },
+  "delightful2": {
+    "power": 2,
+    "maturePower": 2
+  },
+  "delightful3": {
+    "maturePower": 3
+  },
+  "delightful4": {
+    "power": 3
+  },
+  "delightful5": {
+    "power": 2
+  },
+  "delightful7": {
+    "power": 3
+  },
+  "delightful8": {
+    "maturePower": 2
+  },
+  "delightful9": {
+    "power": 2
+  },
+  "delightful10": {
+    "power": 3
+  },
+  "delightful11": {
+    "power": 2,
+    "maturePower": 4
+  },
+  "delightful12": {
+    "power": 4
+  },
+  "delightful13": {
+    "maturePower": 4
+  },
+  "delightful14": {
+    "cost": 3,
+    "power": 4
+  },
+  "delightful16": {
+    "power": 3
+  },
+  "delightful17": {
+    "power": 3
+  },
+  "delightful18": {
+    "cost": 6,
+    "power": 5
+  }
+}

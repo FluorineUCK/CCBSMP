@@ -1,0 +1,25 @@
+{
+  "decks": ["farmer_5", "default_5"],
+  "loot": [
+    {"numismatics:spur": 8, "minecraft:wheat": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:wheat": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:wheat": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:wheat": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:wheat": 8, "delightfulbuddycards:buddycard_pack_delightful": 2},
+    {"numismatics:spur": 8, "minecraft:carrot": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:carrot": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:carrot": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:carrot": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:carrot": 8, "delightfulbuddycards:buddycard_pack_delightful": 2},
+    {"numismatics:spur": 8, "minecraft:potato": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:potato": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:potato": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:potato": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:potato": 8, "delightfulbuddycards:buddycard_pack_delightful": 2},
+    {"numismatics:spur": 8, "minecraft:beetroot": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:beetroot": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:beetroot": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:beetroot": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:beetroot": 8, "delightfulbuddycards:buddycard_pack_delightful": 2}
+  ]
+}

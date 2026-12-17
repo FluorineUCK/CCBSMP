@@ -1,0 +1,25 @@
+{
+  "decks": ["butcher_5", "default_5"],
+  "loot": [
+    {"numismatics:spur": 8, "minecraft:porkchop": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:porkchop": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:porkchop": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:porkchop": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:porkchop": 8, "delightfulbuddycards:buddycard_pack_delightful": 2},
+    {"numismatics:spur": 8, "minecraft:beef": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:beef": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:beef": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:beef": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:beef": 8, "delightfulbuddycards:buddycard_pack_delightful": 2},
+    {"numismatics:spur": 8, "minecraft:rabbit": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:rabbit": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:rabbit": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:rabbit": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:rabbit": 8, "delightfulbuddycards:buddycard_pack_delightful": 2},
+    {"numismatics:spur": 8, "minecraft:mutton": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:mutton": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:mutton": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:mutton": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:mutton": 8, "delightfulbuddycards:buddycard_pack_delightful": 2}
+  ]
+}

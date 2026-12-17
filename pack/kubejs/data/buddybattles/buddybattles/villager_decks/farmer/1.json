@@ -1,0 +1,25 @@
+{
+  "decks": ["farmer_1", "default_1"],
+  "loot": [
+    {"numismatics:spur": 1, "minecraft:wheat": 4},
+    {"numismatics:spur": 1, "minecraft:wheat": 4},
+    {"numismatics:spur": 1, "minecraft:wheat": 4},
+    {"numismatics:spur": 1, "minecraft:wheat": 4},
+    {"numismatics:spur": 1, "minecraft:wheat": 4, "buddycards:buddycard_pack_base": 1},
+    {"numismatics:spur": 1, "minecraft:carrot": 4},
+    {"numismatics:spur": 1, "minecraft:carrot": 4},
+    {"numismatics:spur": 1, "minecraft:carrot": 4},
+    {"numismatics:spur": 1, "minecraft:carrot": 4},
+    {"numismatics:spur": 1, "minecraft:carrot": 4, "buddycards:buddycard_pack_base": 1},
+    {"numismatics:spur": 1, "minecraft:potato": 4},
+    {"numismatics:spur": 1, "minecraft:potato": 4},
+    {"numismatics:spur": 1, "minecraft:potato": 4},
+    {"numismatics:spur": 1, "minecraft:potato": 4},
+    {"numismatics:spur": 1, "minecraft:potato": 4, "buddycards:buddycard_pack_base": 1},
+    {"numismatics:spur": 1, "minecraft:beetroot": 4},
+    {"numismatics:spur": 1, "minecraft:beetroot": 4},
+    {"numismatics:spur": 1, "minecraft:beetroot": 4},
+    {"numismatics:spur": 1, "minecraft:beetroot": 4},
+    {"numismatics:spur": 1, "minecraft:beetroot": 4, "buddycards:buddycard_pack_base": 1}
+  ]
+}

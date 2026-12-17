@@ -1,0 +1,155 @@
+{
+  "values": {
+    "#starcatcher:common_fishes": {
+      "base_value": 25,
+      "processors": [
+        {
+          "type": "starcatcher:fishes_processor",
+          "golden_multiplier": 10.0,
+          "percentile_increase": 2.0,
+          "fish_of_the_day_multiplier": 10.0
+        },
+        {
+          "type": "selling_bin:quality_foods_processor",
+          "quality_type": {
+            "quality_food:diamond": 2.0,
+            "quality_food:gold": 1.5,
+            "quality_food:iron": 1.25
+          }
+        }
+      ]
+    },
+    "#starcatcher:epic_fishes": {
+      "base_value": 150,
+      "processors": [
+        {
+          "type": "starcatcher:fishes_processor",
+          "golden_multiplier": 10.0,
+          "percentile_increase": 2.0,
+          "fish_of_the_day_multiplier": 10.0
+        },
+        {
+          "type": "selling_bin:quality_foods_processor",
+          "quality_type": {
+            "quality_food:diamond": 2.0,
+            "quality_food:gold": 1.5,
+            "quality_food:iron": 1.25
+          }
+        }
+      ]
+    },
+    "#starcatcher:legendary_fishes": {
+      "base_value": 200,
+      "processors": [
+        {
+          "type": "starcatcher:fishes_processor",
+          "golden_multiplier": 10.0,
+          "percentile_increase": 2.0,
+          "fish_of_the_day_multiplier": 10.0
+        },
+        {
+          "type": "selling_bin:quality_foods_processor",
+          "quality_type": {
+            "quality_food:diamond": 2.0,
+            "quality_food:gold": 1.5,
+            "quality_food:iron": 1.25
+          }
+        }
+      ]
+    },
+    "#starcatcher:rare_fishes": {
+      "base_value": 100,
+      "processors": [
+        {
+          "type": "starcatcher:fishes_processor",
+          "golden_multiplier": 10.0,
+          "percentile_increase": 2.0,
+          "fish_of_the_day_multiplier": 10.0
+        },
+        {
+          "type": "selling_bin:quality_foods_processor",
+          "quality_type": {
+            "quality_food:diamond": 2.0,
+            "quality_food:gold": 1.5,
+            "quality_food:iron": 1.25
+          }
+        }
+      ]
+    },
+    "#starcatcher:uncommon_fishes": {
+      "base_value": 50,
+      "processors": [
+        {
+          "type": "starcatcher:fishes_processor",
+          "golden_multiplier": 10.0,
+          "percentile_increase": 2.0,
+          "fish_of_the_day_multiplier": 10.0
+        },
+        {
+          "type": "selling_bin:quality_foods_processor",
+          "quality_type": {
+            "quality_food:diamond": 2.0,
+            "quality_food:gold": 1.5,
+            "quality_food:iron": 1.25
+          }
+        }
+      ]
+    },
+    "starcatcher:pearl": {
+      "base_value": 50,
+      "processors": []
+    },
+    "farmersdelight:rice_roll_medley_block": {
+      "base_value": 100,
+      "processors": []
+    },
+    "farmersdelight:shepherds_pie_block": {
+      "base_value": 80,
+      "processors": []
+    },
+    "mynethersdelight:roast_stuffed_hoglin": {
+      "base_value": 200,
+      "processors": []
+    },
+    "mynethersdelight:magma_cake_block": {
+      "base_value": 140,
+      "processors": []
+    },
+    "poopsky:ominous_filthy_ingot": {
+      "base_value": 160,
+      "processors": []
+    },
+    "buddycards:perfect_buddysteel_ingot": {
+      "base_value": 320,
+      "processors": []
+    },
+    "create:precision_mechanism": {
+      "base_value": 50,
+      "processors": []
+    },
+    "rainbowcompound:integrated_circuit": {
+      "base_value": 80,
+      "processors": []
+    },
+    "createcraftedbeginning:end_alloy": {
+      "base_value": 120,
+      "processors": []
+    },
+    "irons_artifice:clockwork_components": {
+      "base_value": 320,
+      "processors": []
+    },
+    "brewinandchewin:red_rum": {
+      "base_value": 60,
+      "processors": []
+    },
+    "brewinandchewin:dread_nog": {
+      "base_value": 60,
+      "processors": []
+    },
+    "brewinandchewin:steel_toe_stout": {
+      "base_value": 60,
+      "processors": []
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "item.buddybattles.deckbox": "卡组盒",
+  "item.buddybattles.deckbox.deckbuilding_limit": "组牌上限：",
+  "item.buddybattles.deckbox.deckbuilding_limit.common": " 张普通卡",
+  "item.buddybattles.deckbox.deckbuilding_limit.uncommon": " 张罕见卡",
+  "item.buddybattles.deckbox.deckbuilding_limit.rare": " 张稀有卡",
+  "item.buddybattles.deckbox.deckbuilding_limit.epic": " 张史诗卡"
+}

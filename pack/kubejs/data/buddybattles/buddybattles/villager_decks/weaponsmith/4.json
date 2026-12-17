@@ -1,0 +1,15 @@
+{
+  "decks": ["weaponsmith_4", "default_4"],
+  "loot": [
+    {"numismatics:spur": 5, "minecraft:flint": 8},
+    {"numismatics:spur": 5, "minecraft:flint": 8},
+    {"numismatics:spur": 5, "minecraft:flint": 8},
+    {"numismatics:spur": 5, "minecraft:flint": 8, "createbuddycards:buddycard_pack_create": 1},
+    {"numismatics:spur": 5, "minecraft:flint": 8, "createbuddycards:buddycard_pack_create": 1},
+    {"numismatics:spur": 5, "minecraft:flint": 8, "createbuddycards:buddycard_pack_create": 1},
+    {"numismatics:spur": 5, "minecraft:flint": 8, "createbuddycards:buddycard_pack_create": 1},
+    {"numismatics:spur": 5, "minecraft:flint": 8, "createbuddycards:buddycard_pack_create": 1},
+    {"numismatics:spur": 5, "minecraft:flint": 8, "createbuddycards:buddycard_pack_create": 1},
+    {"numismatics:spur": 5, "minecraft:flint": 8, "createbuddycards:buddycard_pack_create": 1, "buddycards:buddycard_pack_base": 1}
+  ]
+}

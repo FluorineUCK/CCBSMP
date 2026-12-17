@@ -1,0 +1,8 @@
+{
+  "minimum_flux_lm": 4,
+  "processing_ticks": 400,
+  "result": {
+    "id": "creaturefeature:bacterium_ball",
+    "count": 1
+  }
+}

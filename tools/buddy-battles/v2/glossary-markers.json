@@ -1,0 +1,169 @@
+{
+  "play": [
+    "【登场】"
+  ],
+  "active": [
+    "【主动】"
+  ],
+  "fight": [
+    "【交战】"
+  ],
+  "attack": [
+    "【攻击】",
+    "发动一次伤害",
+    "发动一次攻击"
+  ],
+  "kill": [
+    "【击杀】"
+  ],
+  "death": [
+    "【死亡】"
+  ],
+  "teleport": [
+    "【传送】"
+  ],
+  "shuffle": [
+    "【洗牌】"
+  ],
+  "feast": [
+    "【开席】"
+  ],
+  "position": [
+    "/本路/",
+    "/边路/",
+    "/中路/",
+    "/另一路/",
+    "相邻",
+    "正对",
+    "对位"
+  ],
+  "powered": [
+    "供能"
+  ],
+  "engine": [
+    "#引擎#"
+  ],
+  "transmission": [
+    "#传动#"
+  ],
+  "machine": [
+    "#机器#"
+  ],
+  "crop": [
+    "#幼苗#",
+    "#作物#",
+    "幼苗"
+  ],
+  "ingredient": [
+    "原料"
+  ],
+  "status_fire": [
+    "<着火>"
+  ],
+  "status_sleep": [
+    "<睡眠>"
+  ],
+  "status_stun": [
+    "<眩晕>"
+  ],
+  "status_flight": [
+    "<飞行>"
+  ],
+  "status_strength": [
+    "<力量>"
+  ],
+  "status_weak": [
+    "<虚弱>"
+  ],
+  "status_regen": [
+    "<再生>"
+  ],
+  "status_resist": [
+    "<抗性>"
+  ],
+  "status_poison": [
+    "<中毒>"
+  ],
+  "status_wither": [
+    "<凋零>"
+  ],
+  "nether": [
+    "#下界系列#"
+  ],
+  "type_animal": [
+    "#动物#"
+  ],
+  "type_food": [
+    "#食物#"
+  ],
+  "type_enchantable": [
+    "#可附魔#"
+  ],
+  "type_metal": [
+    "#金属#"
+  ],
+  "type_equipment": [
+    "#装备#"
+  ],
+  "type_fungal": [
+    "#菌类#"
+  ],
+  "type_redstone": [
+    "#红石#"
+  ],
+  "type_fire": [
+    "#火系#"
+  ],
+  "type_monster": [
+    "#怪物#"
+  ],
+  "drive": [
+    "【驱动】"
+  ],
+  "route": [
+    "「线路」"
+  ],
+  "relay": [
+    "「中继」"
+  ],
+  "shell": [
+    "「绝缘壳」"
+  ],
+  "exhaust": [
+    "【耗尽】"
+  ],
+  "cook": [
+    "【下厨】"
+  ],
+  "ripen": [
+    "【成熟】"
+  ],
+  "swap": [
+    "「易货」"
+  ],
+  "move": [
+    "【移动】"
+  ],
+  "hurt": [
+    "受损"
+  ],
+  "negative": [
+    "负面状态"
+  ],
+  "returned": [
+    "返回手牌",
+    "回到己方手牌",
+    "回到你的手牌",
+    "返回对手手中",
+    "移回手牌"
+  ],
+  "repeat": [],
+  "mixed_play": [],
+  "mixed_kill": [],
+  "hit": [
+    "受到伤害时",
+    "受到其他单位的伤害时",
+    "受到来自单位的伤害时",
+    "受到敌军伤害后"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "decks": ["leatherworker_3", "default_3"],
+  "loot": [
+    {"numismatics:spur": 3, "minecraft:leather": 4},
+    {"numismatics:spur": 3, "minecraft:leather": 4, "delightfulbuddycards:buddycard_pack_delightful": 1}
+  ]
+}

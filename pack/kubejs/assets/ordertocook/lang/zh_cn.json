@@ -1,0 +1,14 @@
+{
+  "tooltip.ordertocook.coin_reward": "订单收益：%s Spur",
+  "message.ordertocook.order_complete": "订单完成！获得 %s Spur。",
+  "message.ordertocook.order_completed_with_tip": "订单完成！共获得 %s Spur，其中包含 %s 给的 %s Spur 小费。",
+  "message.ordertocook.order_boom_bonus": "%s 餐厅为 %s 准备的食物好吃到爆炸！额外获得 %s Spur。",
+  "message.ordertocook.upgrade_not_enough": "Spur 不足，无法升级。",
+  "message.ordertocook.rename_not_enough": "Spur 不足，餐厅改名需要 1 Spur。",
+  "screen.ordertocook.order_machine.upgrade.cost": "需要 %s Spur",
+  "screen.ordertocook.order_machine.rename.tooltip": "首次命名免费，之后每次改名需要 1 Spur。",
+  "subtitles.ordertocook.prestige_get": "获得 Spur",
+  "advancement.ordertocook.earn_100.desc": "通过订单累计赚取 100 Spur",
+  "advancement.ordertocook.earn_1000.desc": "通过订单累计赚取 1000 Spur",
+  "advancement.ordertocook.earn_10000.desc": "通过订单累计赚取 10000 Spur"
+}

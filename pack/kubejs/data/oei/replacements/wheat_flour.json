@@ -1,0 +1,13 @@
+[
+  {
+    "matchItems": [
+      "kaleidoscope_cookery:flour"
+    ],
+    "resultItems": "create:wheat_flour",
+    "rules": {
+      "data": {
+        "recipe": "replace"
+      }
+    }
+  }
+]

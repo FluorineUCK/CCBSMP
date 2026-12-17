@@ -1,0 +1,7 @@
+{
+  "decks": ["piglin_1", "piglin_2", "piglin_3", "piglin_4", "piglin_5"],
+  "loot": [
+    {"numismatics:spur": 3, "minecraft:gold_ingot": 4},
+    {"numismatics:spur": 3, "minecraft:gold_ingot": 4, "buddycards:buddycard_pack_nether": 1}
+  ]
+}

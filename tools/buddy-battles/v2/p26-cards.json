@@ -1,0 +1,552 @@
+{
+  "buddycards:buddycard_end16": {
+    "code": "e16",
+    "phase": "A",
+    "stats": {},
+    "face": "battles.ability.buddycards.ccbsmp_v2_detail_chorus_harmony.desc",
+    "stock_zh": "【登场】：所有名为歌莱的友军各获得 2 点力量，包括本牌。",
+    "zh": "【登场】：本牌获得 2 点力量。其他名为歌莱的友军各获得 1 点力量。",
+    "en": "On play: this card gains 2 power. Each other friendly Chorus gains 1 power.",
+    "stock_en": "On play: each friendly Chorus, including this card, gains 2 power."
+  },
+  "buddycards:buddycard_end14": {
+    "code": "e14",
+    "phase": "A",
+    "stats": {},
+    "face": "battles.ability.buddycards.ccbsmp_v2_detail_chorus_bloom.desc",
+    "stock_zh": "【登场】：从己方抽牌堆将尽可能多的歌莱加入手牌。",
+    "zh": "【登场】：若己方手牌未满，从己方抽牌堆将一张歌莱加入手牌。",
+    "en": "On play: if your hand is not full, fetch one Chorus from your deck.",
+    "stock_en": "On play: fetch as many copies of Chorus from your deck as your hand can hold."
+  },
+  "buddycards:buddycard_end9": {
+    "code": "e9",
+    "phase": "A",
+    "stats": {
+      "cost": 3,
+      "power": 2
+    }
+  },
+  "buddycards:buddycard_base28": {
+    "code": "b28",
+    "phase": "A",
+    "stats": {
+      "cost": 5
+    }
+  },
+  "buddycards:buddycard_bpc5": {
+    "code": "x5",
+    "phase": "A",
+    "stats": {
+      "cost": 7
+    }
+  },
+  "delightful4": {
+    "code": "d4",
+    "phase": "B",
+    "stats": {
+      "power": 2
+    },
+    "face": "battles.ability.buddycards.ccbsmp_v2_delightful4.desc",
+    "stock_zh": "【登场】：选择一项：使一株己方幼苗立即【成熟】，或为一张受损友军恢复 1 点力量。",
+    "zh": "【登场】：若有其他友军，本牌获得 1 点力量。随后，选择一株己方幼苗使其立即【成熟】，或为一名受损友军恢复 1 点力量。",
+    "en": "On play, gain 1 power if you have another ally. Then mature an allied seedling or restore 1 power to a damaged ally.",
+    "stock_en": "On play, choose: immediately mature an allied seedling, or restore 1 power to a damaged ally."
+  },
+  "delightful3": {
+    "code": "d3",
+    "phase": "B",
+    "stats": {
+      "maturePower": 4
+    }
+  },
+  "delightful11": {
+    "code": "d11",
+    "phase": "B",
+    "stats": {
+      "power": 3,
+      "maturePower": 5
+    }
+  },
+  "delightful12": {
+    "code": "d12",
+    "phase": "B",
+    "stats": {},
+    "face": "battles.ability.buddycards.ccbsmp_v2_delightful12.desc",
+    "stock_zh": "【下厨】时：若原料被替换前的力量恰为 1，对/本路/敌军造成 1 点伤害。原料：已成熟的#作物#，或基础费用为 1 且不是#作物#的友军。",
+    "zh": "【下厨】时：本牌获得 2 点力量。若原料被替换前的力量恰为 1，对/本路/敌军造成 1 点伤害。原料：已成熟的#作物#，或基础费用为 1 且不是#作物#的友军。",
+    "en": "Cook: replace a mature crop or a non-crop ally with base cost 1. Gain 2 power. If the ingredient had exactly 1 power, deal 1 damage to the opposing unit.",
+    "stock_en": "Cook: replace a mature crop or a non-crop ally with base cost 1. If the ingredient had exactly 1 power, deal 1 damage to the opposing unit. An immature crop does not qualify."
+  },
+  "delightful14": {
+    "code": "d14",
+    "phase": "B",
+    "stats": {},
+    "face": "battles.ability.buddycards.ccbsmp_v2_delightful14.desc",
+    "stock_zh": "【登场】：你可以选另一张当前力量恰为 1 的友军，并查看库顶至多两张牌。若其中有#作物#，你可以展示其中一张，再【耗尽】所选友军，将展示的牌以幼苗面种入原格，其余牌按原顺序放回；若未种下作物，不【耗尽】友军。",
+    "zh": "【登场】：若有其他#作物#友军，本牌获得 1 点力量。随后，你可以选另一张当前力量恰为 1 的友军，并查看库顶至多两张牌。若其中有#作物#，你可以展示其中一张，再【耗尽】所选友军，将展示的牌以幼苗面种入原格，其余牌按原顺序放回；若未种下作物，不【耗尽】友军。",
+    "en": "On play, gain 1 power if you have another friendly crop. Then you may choose another ally with exactly 1 power and look at the top two cards of your deck. You may reveal a crop among them, exhaust that ally and plant the crop in its slot. Return unused cards in order.",
+    "stock_en": "On play, if another ally has exactly 1 power, look at the top two cards of your deck. You may reveal a crop among them, exhaust that ally and plant the crop as a seedling in its slot. Return unused cards in order. If there is no crop, do not exhaust the ally."
+  },
+  "create5": {
+    "code": "c5",
+    "phase": "B",
+    "stats": {
+      "power": 3
+    }
+  },
+  "buddycards:buddycard_base8": {
+    "code": "b8",
+    "phase": "B",
+    "stats": {},
+    "face": "battles.ability.buddycards.ccbsmp_v2_base8.desc",
+    "stock_zh": "【登场】：对敌方玩家造成 1 点伤害。",
+    "zh": "【登场】：对敌方玩家造成 1 点伤害。若结算前该玩家生命不超过 10，改为造成 2 点伤害。",
+    "en": "On play, deal 1 damage to the opponent, or 2 if they have 10 health or less.",
+    "stock_en": "On play, deal 1 damage to the opponent."
+  },
+  "buddycards:buddycard_cave9": {
+    "code": "v9",
+    "phase": "B",
+    "stats": {
+      "power": 3
+    },
+    "face": "battles.ability.buddycards.ccbsmp_v2_cave9.desc",
+    "stock_zh": "【死亡】：对敌方玩家造成 1 点伤害。",
+    "zh": "【死亡】：对敌方玩家造成 1 点伤害。若结算前该玩家生命不超过 8，改为造成 2 点伤害。",
+    "en": "On death, deal 1 damage to the opponent, or 2 if they have 8 health or less.",
+    "stock_en": "On death, deal 1 damage to the opponent."
+  },
+  "buddycards:buddycard_base4": {
+    "code": "b4",
+    "phase": "C",
+    "stats": {
+      "power": 4
+    }
+  },
+  "buddycards:buddycard_nether18": {
+    "code": "n18",
+    "phase": "C",
+    "stats": {
+      "power": 4
+    }
+  },
+  "buddycards:buddycard_nether21": {
+    "code": "n21",
+    "phase": "C",
+    "stats": {
+      "cost": 3,
+      "power": 4
+    }
+  },
+  "buddycards:buddycard_holiday4": {
+    "code": "h4",
+    "phase": "C",
+    "stats": {
+      "power": 4
+    },
+    "face": "battles.ability.buddycards.ccbsmp_v2_holiday4.desc",
+    "stock_zh": "【死亡】：使一名相邻友军获得 1 点力量。若该友军是#火系#，改为获得 2 点力量。",
+    "zh": "#火系#。【死亡】：使一名相邻友军获得 1 点力量。若该友军是#火系#，改为获得 2 点力量。",
+    "en": "Fire. On death: give an adjacent ally 1 power, or 2 if it is a Fire buddy.",
+    "tags": [
+      "fire"
+    ],
+    "stock_en": "On death: Give an adjacent ally 1 power, or 2 power if it is a Fire buddy."
+  },
+  "buddycards:buddycard_base11": {
+    "code": "b11",
+    "phase": "C",
+    "stats": {
+      "cost": 2,
+      "power": 2
+    }
+  },
+  "buddycards:buddycard_base12": {
+    "code": "b12",
+    "phase": "C",
+    "stats": {
+      "power": 3
+    }
+  },
+  "buddycards:buddycard_base13": {
+    "code": "b13",
+    "phase": "C",
+    "stats": {
+      "power": 4
+    }
+  },
+  "buddycards:buddycard_cave13": {
+    "code": "v13",
+    "phase": "C",
+    "stats": {
+      "power": 3
+    }
+  },
+  "buddycards:buddycard_cave20": {
+    "code": "v20",
+    "phase": "C",
+    "stats": {
+      "cost": 3,
+      "power": 4
+    }
+  },
+  "buddycards:buddycard_cave21": {
+    "code": "v21",
+    "phase": "C",
+    "stats": {
+      "cost": 4,
+      "power": 4
+    }
+  },
+  "buddycards:buddycard_base23": {
+    "code": "b23",
+    "phase": "C",
+    "stats": {
+      "power": 4
+    }
+  },
+  "buddycards:buddycard_nether9": {
+    "code": "n9",
+    "phase": "C",
+    "stats": {
+      "cost": 2,
+      "power": 2
+    }
+  },
+  "buddycards:buddycard_nether10": {
+    "code": "n10",
+    "phase": "C",
+    "stats": {
+      "power": 3
+    }
+  },
+  "buddycards:buddycard_cave11": {
+    "code": "v11",
+    "phase": "C",
+    "stats": {
+      "cost": 1,
+      "power": 2
+    }
+  },
+  "buddycards:buddycard_cave12": {
+    "code": "v12",
+    "phase": "C",
+    "stats": {
+      "power": 3
+    }
+  },
+  "buddycards:buddycard_cave23": {
+    "code": "v23",
+    "phase": "C",
+    "stats": {
+      "cost": 4
+    }
+  },
+  "buddycards:buddycard_base19": {
+    "code": "b19",
+    "phase": "D",
+    "stats": {
+      "cost": 2,
+      "power": 2
+    }
+  },
+  "buddycards:buddycard_base25": {
+    "code": "b25",
+    "phase": "D",
+    "stats": {
+      "cost": 2,
+      "power": 2
+    }
+  },
+  "buddycards:buddycard_base26": {
+    "code": "b26",
+    "phase": "D",
+    "stats": {
+      "power": 3
+    }
+  },
+  "buddycards:buddycard_base32": {
+    "code": "b32",
+    "phase": "D",
+    "stats": {
+      "cost": 6
+    }
+  },
+  "buddycards:buddycard_base7": {
+    "code": "b7",
+    "phase": "D",
+    "stats": {
+      "cost": 3,
+      "power": 3
+    }
+  },
+  "buddycards:buddycard_base9": {
+    "code": "b9",
+    "phase": "D",
+    "stats": {
+      "power": 2
+    }
+  },
+  "create15": {
+    "code": "c15",
+    "phase": "D",
+    "stats": {
+      "power": 4
+    }
+  },
+  "create17": {
+    "code": "c17",
+    "phase": "D",
+    "stats": {
+      "cost": 2,
+      "power": 2
+    }
+  },
+  "create24": {
+    "code": "c24",
+    "phase": "D",
+    "stats": {
+      "power": 2
+    }
+  },
+  "create29": {
+    "code": "c29",
+    "phase": "D",
+    "stats": {
+      "power": 4
+    }
+  },
+  "create30": {
+    "code": "c30",
+    "phase": "D",
+    "stats": {
+      "cost": 2
+    }
+  },
+  "create33": {
+    "code": "c33",
+    "phase": "D",
+    "stats": {
+      "power": 4
+    }
+  },
+  "create9": {
+    "code": "c9",
+    "phase": "D",
+    "stats": {
+      "power": 2
+    }
+  },
+  "delightful1": {
+    "code": "d1",
+    "phase": "D",
+    "stats": {
+      "maturePower": 4
+    }
+  },
+  "delightful15": {
+    "code": "d15",
+    "phase": "D",
+    "stats": {
+      "power": 2
+    }
+  },
+  "delightful17": {
+    "code": "d17",
+    "phase": "D",
+    "stats": {
+      "power": 4
+    }
+  },
+  "delightful8": {
+    "code": "d8",
+    "phase": "D",
+    "stats": {
+      "maturePower": 4
+    }
+  },
+  "buddycards:buddycard_end10": {
+    "code": "e10",
+    "phase": "D",
+    "stats": {
+      "power": 3
+    }
+  },
+  "buddycards:buddycard_end11": {
+    "code": "e11",
+    "phase": "D",
+    "stats": {
+      "power": 2
+    }
+  },
+  "buddycards:buddycard_end18": {
+    "code": "e18",
+    "phase": "D",
+    "stats": {
+      "power": 4
+    }
+  },
+  "buddycards:buddycard_end23": {
+    "code": "e23",
+    "phase": "D",
+    "stats": {
+      "power": 5,
+      "cost": 2
+    }
+  },
+  "buddycards:buddycard_end25": {
+    "code": "e25",
+    "phase": "D",
+    "stats": {
+      "power": 3
+    }
+  },
+  "buddycards:buddycard_end26": {
+    "code": "e26",
+    "phase": "D",
+    "stats": {
+      "cost": 3
+    }
+  },
+  "buddycards:buddycard_end3": {
+    "code": "e3",
+    "phase": "D",
+    "stats": {
+      "power": 3
+    }
+  },
+  "buddycards:buddycard_end4": {
+    "code": "e4",
+    "phase": "D",
+    "stats": {
+      "cost": 5,
+      "power": 5
+    }
+  },
+  "buddycards:buddycard_end8": {
+    "code": "e8",
+    "phase": "D",
+    "stats": {
+      "power": 2
+    }
+  },
+  "buddycards:buddycard_holiday5": {
+    "code": "h5",
+    "phase": "D",
+    "stats": {
+      "power": 2
+    }
+  },
+  "buddycards:buddycard_nether12": {
+    "code": "n12",
+    "phase": "D",
+    "stats": {
+      "cost": 5,
+      "power": 4
+    }
+  },
+  "buddycards:buddycard_nether13": {
+    "code": "n13",
+    "phase": "D",
+    "stats": {
+      "cost": 5,
+      "power": 5
+    }
+  },
+  "buddycards:buddycard_nether15": {
+    "code": "n15",
+    "phase": "D",
+    "stats": {
+      "power": 4
+    }
+  },
+  "buddycards:buddycard_nether16": {
+    "code": "n16",
+    "phase": "D",
+    "stats": {
+      "power": 2
+    }
+  },
+  "buddycards:buddycard_nether2": {
+    "code": "n2",
+    "phase": "D",
+    "stats": {
+      "power": 4
+    }
+  },
+  "buddycards:buddycard_nether25": {
+    "code": "n25",
+    "phase": "D",
+    "stats": {
+      "power": 7,
+      "cost": 5
+    }
+  },
+  "buddycards:buddycard_nether7": {
+    "code": "n7",
+    "phase": "D",
+    "stats": {
+      "power": 3,
+      "cost": 2
+    }
+  },
+  "buddycards:buddycard_cave10": {
+    "code": "v10",
+    "phase": "D",
+    "stats": {
+      "power": 2
+    }
+  },
+  "buddycards:buddycard_cave15": {
+    "code": "v15",
+    "phase": "D",
+    "stats": {
+      "power": 3,
+      "cost": 3
+    }
+  },
+  "buddycards:buddycard_cave17": {
+    "code": "v17",
+    "phase": "D",
+    "stats": {
+      "power": 2
+    }
+  },
+  "buddycards:buddycard_cave19": {
+    "code": "v19",
+    "phase": "D",
+    "stats": {
+      "power": 4
+    }
+  },
+  "buddycards:buddycard_cave24": {
+    "code": "v24",
+    "phase": "D",
+    "stats": {
+      "power": 4
+    }
+  },
+  "buddycards:buddycard_cave6": {
+    "code": "v6",
+    "phase": "D",
+    "stats": {
+      "cost": 2
+    }
+  },
+  "buddycards:buddycard_cave7": {
+    "code": "v7",
+    "phase": "D",
+    "stats": {
+      "cost": 2,
+      "power": 3
+    }
+  },
+  "buddycards:buddycard_cave8": {
+    "code": "v8",
+    "phase": "D",
+    "stats": {
+      "power": 3
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "tooltip.ordertocook.coin_reward": "Order income: %s Spur",
+  "message.ordertocook.order_complete": "Order complete! You received %s Spur.",
+  "message.ordertocook.order_completed_with_tip": "Order complete! You received %s Spur, including a tip from %s of %s Spur.",
+  "message.ordertocook.order_boom_bonus": "The food from %s for %s was explosively good! Bonus: %s Spur.",
+  "message.ordertocook.upgrade_not_enough": "Not enough Spur to upgrade.",
+  "message.ordertocook.rename_not_enough": "Not enough Spur. Renaming costs 1 Spur.",
+  "screen.ordertocook.order_machine.upgrade.cost": "Requires %s Spur",
+  "screen.ordertocook.order_machine.rename.tooltip": "The first name is free. Renaming costs 1 Spur.",
+  "subtitles.ordertocook.prestige_get": "Spur received",
+  "advancement.ordertocook.earn_100.desc": "Earn 100 Spur from orders",
+  "advancement.ordertocook.earn_1000.desc": "Earn 1,000 Spur from orders",
+  "advancement.ordertocook.earn_10000.desc": "Earn 10,000 Spur from orders"
+}

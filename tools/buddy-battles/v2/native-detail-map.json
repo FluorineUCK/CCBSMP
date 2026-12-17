@@ -1,0 +1,376 @@
+{
+  "buddycards:buddycard_base1": [
+    "growing_up"
+  ],
+  "buddycards:buddycard_base2": [
+    "stone_toss"
+  ],
+  "buddycards:buddycard_base3": [
+    "tasty_bacon"
+  ],
+  "buddycards:buddycard_base4": [
+    "stoke_flames"
+  ],
+  "buddycards:buddycard_base5": [
+    "iron_temper"
+  ],
+  "buddycards:buddycard_base6": [
+    "simple_enchant"
+  ],
+  "buddycards:buddycard_base7": [
+    "milk_maid"
+  ],
+  "buddycards:buddycard_base8": [
+    "snowball_fight"
+  ],
+  "buddycards:buddycard_base9": [
+    "wash_out"
+  ],
+  "buddycards:buddycard_base10": [
+    "tasty_treat"
+  ],
+  "buddycards:buddycard_base11": [
+    "fresh_harvest"
+  ],
+  "buddycards:buddycard_base12": [
+    "feeding_time"
+  ],
+  "buddycards:buddycard_base13": [
+    "thick_thicket"
+  ],
+  "buddycards:buddycard_base14": [
+    "conduction"
+  ],
+  "buddycards:buddycard_base15": [
+    "courage_chime"
+  ],
+  "buddycards:buddycard_base16": [
+    "drip_drop"
+  ],
+  "buddycards:buddycard_base17": [
+    "play_fetch"
+  ],
+  "buddycards:buddycard_base18": [
+    "lazy_cat"
+  ],
+  "buddycards:buddycard_base19": [
+    "gilded_gift"
+  ],
+  "buddycards:buddycard_base20": [
+    "rich_trade"
+  ],
+  "buddycards:buddycard_base21": [
+    "unbreakable"
+  ],
+  "buddycards:buddycard_base22": [
+    "delicious_desert"
+  ],
+  "buddycards:buddycard_base23": [
+    "energize"
+  ],
+  "buddycards:buddycard_base24": [
+    "sweet_treat"
+  ],
+  "buddycards:buddycard_base25": [
+    "spook_em"
+  ],
+  "buddycards:buddycard_base26": [
+    "pulse_extender"
+  ],
+  "buddycards:buddycard_base27": [
+    "waiting_game"
+  ],
+  "buddycards:buddycard_base28": [
+    "travel_game"
+  ],
+  "buddycards:buddycard_base29": [
+    "premium_enchant",
+    "xp_farm"
+  ],
+  "buddycards:buddycard_base30": [
+    "anvil_drop",
+    "reforge"
+  ],
+  "buddycards:buddycard_base31": [
+    "push_back",
+    "empowered_push"
+  ],
+  "buddycards:buddycard_base32": [
+    "prismarine_spines",
+    "laser_gaze"
+  ],
+  "buddycards:buddycard_base33": [
+    "axo-regeneration",
+    "rare_blue"
+  ],
+  "buddycards:buddycard_base34": [
+    "railway",
+    "mine_crash"
+  ],
+  "buddycards:buddycard_base35": [
+    "grand_creation",
+    "craft_together"
+  ],
+  "buddycards:buddycard_base36": [
+    "smeltdown",
+    "flaming_forge"
+  ],
+  "buddycards:buddycard_nether1": [
+    "brick_toss"
+  ],
+  "buddycards:buddycard_nether2": [
+    "tough_stuff"
+  ],
+  "buddycards:buddycard_nether3": [
+    "radiant_glow"
+  ],
+  "buddycards:buddycard_nether4": [
+    "bounce_back"
+  ],
+  "buddycards:buddycard_nether5": [
+    "hearty_bacon"
+  ],
+  "buddycards:buddycard_nether6": [
+    "soul_steal"
+  ],
+  "buddycards:buddycard_nether7": [
+    "igneous_extrusion"
+  ],
+  "buddycards:buddycard_nether8": [
+    "warped_growth"
+  ],
+  "buddycards:buddycard_nether9": [
+    "warping_spores"
+  ],
+  "buddycards:buddycard_nether10": [
+    "spreading_spores"
+  ],
+  "buddycards:buddycard_nether11": [
+    "spicy_flames"
+  ],
+  "buddycards:buddycard_nether12": [
+    "meltdown"
+  ],
+  "buddycards:buddycard_nether13": [
+    "withering_strike"
+  ],
+  "buddycards:buddycard_nether14": [
+    "flaming_shot"
+  ],
+  "buddycards:buddycard_nether15": [
+    "subtraction"
+  ],
+  "buddycards:buddycard_nether16": [
+    "fire_resistance"
+  ],
+  "buddycards:buddycard_nether17": [
+    "tough_tears"
+  ],
+  "buddycards:buddycard_nether18": [
+    "spirit_flames"
+  ],
+  "buddycards:buddycard_nether19": [
+    "soul_light"
+  ],
+  "buddycards:buddycard_nether20": [
+    "fire_spitball"
+  ],
+  "buddycards:buddycard_nether21": [
+    "magmawalk"
+  ],
+  "buddycards:buddycard_nether22": [
+    "furious_cocktail",
+    "splashy_potion"
+  ],
+  "buddycards:buddycard_nether23": [
+    "hellish_welcome",
+    "unwelcome_guest"
+  ],
+  "buddycards:buddycard_nether24": [
+    "withering_heights",
+    "withering_shot"
+  ],
+  "buddycards:buddycard_nether25": [
+    "charged_respawn",
+    "respawn_recharge"
+  ],
+  "buddycards:buddycard_nether26": [
+    "beacon_buff",
+    "color_shift"
+  ],
+  "buddycards:buddycard_nether27": [
+    "ancient_coating",
+    "gear_upgrade"
+  ],
+  "buddycards:buddycard_end1": [
+    "cheese_toss"
+  ],
+  "buddycards:buddycard_end2": [
+    "take_inventory"
+  ],
+  "buddycards:buddycard_end3": [
+    "floating_membrane"
+  ],
+  "buddycards:buddycard_end4": [
+    "teleport_away"
+  ],
+  "buddycards:buddycard_end5": [
+    "silver_swarm"
+  ],
+  "buddycards:buddycard_end6": [
+    "endless_knowledge"
+  ],
+  "buddycards:buddycard_end7": [
+    "fire_away"
+  ],
+  "buddycards:buddycard_end8": [
+    "sticky_situation"
+  ],
+  "buddycards:buddycard_end9": [
+    "bounce_and_swap"
+  ],
+  "buddycards:buddycard_end10": [
+    "tasty_teleportation"
+  ],
+  "buddycards:buddycard_end11": [
+    "mystical_glow"
+  ],
+  "buddycards:buddycard_end12": [
+    "big_bang"
+  ],
+  "buddycards:buddycard_end13": [
+    "returned_home"
+  ],
+  "buddycards:buddycard_end14": [
+    "chorus_bloom"
+  ],
+  "buddycards:buddycard_end15": [
+    "lingering"
+  ],
+  "buddycards:buddycard_end16": [
+    "chorus_harmony"
+  ],
+  "buddycards:buddycard_end17": [
+    "shulking"
+  ],
+  "buddycards:buddycard_end18": [
+    "menacing",
+    "insomnia"
+  ],
+  "buddycards:buddycard_end19": [
+    "foresight"
+  ],
+  "buddycards:buddycard_end20": [
+    "falls_asleep",
+    "sleeper_nova"
+  ],
+  "buddycards:buddycard_end21": [
+    "haunting"
+  ],
+  "buddycards:buddycard_end22": [
+    "package_surprise"
+  ],
+  "buddycards:buddycard_end23": [
+    "redirected_pain"
+  ],
+  "buddycards:buddycard_end24": [
+    "portal"
+  ],
+  "buddycards:buddycard_end25": [
+    "crystal_power"
+  ],
+  "buddycards:buddycard_end26": [
+    "gliding"
+  ],
+  "buddycards:buddycard_end27": [
+    "annihilation",
+    "ender_fades"
+  ],
+  "buddycards:buddycard_cave1": [
+    "diggy_diggy_hole",
+    "diggy_diggy_ouch"
+  ],
+  "buddycards:buddycard_cave2": [
+    "what_doesnt_grow_dies"
+  ],
+  "buddycards:buddycard_cave3": [
+    "shes_a_bumblebee"
+  ],
+  "buddycards:buddycard_cave4": [
+    "yer_a_relic"
+  ],
+  "buddycards:buddycard_cave5": [
+    "tricolored"
+  ],
+  "buddycards:buddycard_cave6": [
+    "dont_dead"
+  ],
+  "buddycards:buddycard_cave7": [
+    "just_a_sip"
+  ],
+  "buddycards:buddycard_cave8": [
+    "knowledge"
+  ],
+  "buddycards:buddycard_cave9": [
+    "bowmanship"
+  ],
+  "buddycards:buddycard_cave10": [
+    "light_up_my_world"
+  ],
+  "buddycards:buddycard_cave11": [
+    "so_sord"
+  ],
+  "buddycards:buddycard_cave12": [
+    "aim_and_fire"
+  ],
+  "buddycards:buddycard_cave13": [
+    "treasure_hunt"
+  ],
+  "buddycards:buddycard_cave14": [
+    "musical_talent"
+  ],
+  "buddycards:buddycard_cave15": [
+    "be_quiet"
+  ],
+  "buddycards:buddycard_cave16": [
+    "nice_everything"
+  ],
+  "buddycards:buddycard_cave17": [
+    "splode"
+  ],
+  "buddycards:buddycard_cave18": [
+    "axe_you_a_question"
+  ],
+  "buddycards:buddycard_cave19": [
+    "already_surrendering"
+  ],
+  "buddycards:buddycard_cave20": [
+    "inverting_and_powering"
+  ],
+  "buddycards:buddycard_cave21": [
+    "eyes_on_the_prize",
+    "eyes_energized"
+  ],
+  "buddycards:buddycard_cave22": [
+    "super_hostile"
+  ],
+  "buddycards:buddycard_cave23": [
+    "supportive"
+  ],
+  "buddycards:buddycard_cave24": [
+    "take_a_look",
+    "knowledge_is_power"
+  ],
+  "buddycards:buddycard_cave25": [
+    "just_a_ride",
+    "just_a_ride_boom"
+  ],
+  "buddycards:buddycard_cave26": [
+    "constantly_screaming",
+    "screaming_draw"
+  ],
+  "buddycards:buddycard_cave27": [
+    "spitting_shots",
+    "spitting_shots_manual"
+  ]
+}

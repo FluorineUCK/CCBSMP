@@ -1,0 +1,10 @@
+{
+  "decks": ["cartographer_5", "default_5"],
+  "loot": [
+    {"numismatics:spur": 8, "minecraft:paper": 8, "buddycards:buddycard_pack_cave": 1},
+    {"numismatics:spur": 8, "minecraft:paper": 8, "buddycards:buddycard_pack_cave": 1},
+    {"numismatics:spur": 8, "minecraft:paper": 8, "buddycards:buddycard_pack_cave": 1},
+    {"numismatics:spur": 8, "minecraft:paper": 8, "buddycards:buddycard_pack_cave": 1},
+    {"numismatics:spur": 8, "minecraft:paper": 8, "buddycards:buddycard_pack_cave": 2}
+  ]
+}

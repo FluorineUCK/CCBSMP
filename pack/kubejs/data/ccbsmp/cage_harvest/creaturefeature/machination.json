@@ -1,0 +1,8 @@
+{
+  "minimum_flux_lm": 24,
+  "processing_ticks": 1200,
+  "result": {
+    "id": "creaturefeature:thingamabob",
+    "count": 1
+  }
+}

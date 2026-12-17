@@ -1,0 +1,20 @@
+{
+  "decks": ["fisherman_5", "default_5"],
+  "loot": [
+    {"numismatics:spur": 8, "minecraft:salmon": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:salmon": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:salmon": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:salmon": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:salmon": 8, "delightfulbuddycards:buddycard_pack_delightful": 2},
+    {"numismatics:spur": 8, "minecraft:cod": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:cod": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:cod": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:cod": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:cod": 8, "delightfulbuddycards:buddycard_pack_delightful": 2},
+    {"numismatics:spur": 8, "minecraft:string": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:string": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:string": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:string": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 8, "minecraft:string": 8, "delightfulbuddycards:buddycard_pack_delightful": 2}
+  ]
+}

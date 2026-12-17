@@ -1,0 +1,10 @@
+{
+  "decks": ["mason_1", "default_1"],
+  "loot": [
+    {"numismatics:spur": 1, "minecraft:clay": 4},
+    {"numismatics:spur": 1, "minecraft:clay": 4},
+    {"numismatics:spur": 1, "minecraft:clay": 4},
+    {"numismatics:spur": 1, "minecraft:clay": 4},
+    {"numismatics:spur": 1, "minecraft:clay": 4, "buddycards:buddycard_pack_base": 1}
+  ]
+}

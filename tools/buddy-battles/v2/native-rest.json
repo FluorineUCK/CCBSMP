@@ -1,0 +1,936 @@
+{
+  "buddycards:buddycard_base4": {
+    "name": "Cole",
+    "cost": 3,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "stoke_flames",
+    "events": [
+      "DEATH"
+    ]
+  },
+  "buddycards:buddycard_base6": {
+    "name": "Dr.Lazuli",
+    "cost": 4,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "simple_enchant",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_base14": {
+    "name": "Coppor",
+    "cost": 2,
+    "power": 2,
+    "maturePower": null,
+    "animal": true,
+    "nativeAbility": "conduction",
+    "events": [
+      "POWERED"
+    ]
+  },
+  "buddycards:buddycard_base18": {
+    "name": "Yin",
+    "cost": 3,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "lazy_cat",
+    "events": [
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_base19": {
+    "name": "Bling",
+    "cost": 3,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "gilded_gift",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_base21": {
+    "name": "Dio",
+    "cost": 7,
+    "power": 5,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "unbreakable",
+    "events": [
+      "DAMAGED"
+    ]
+  },
+  "buddycards:buddycard_base23": {
+    "name": "Red",
+    "cost": 4,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "energize",
+    "events": [
+      "TURN"
+    ]
+  },
+  "buddycards:buddycard_base25": {
+    "name": "Spoopy",
+    "cost": 3,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "spook_em",
+    "events": [
+      "FIGHT"
+    ]
+  },
+  "buddycards:buddycard_base26": {
+    "name": "Tick",
+    "cost": 3,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "pulse_extender",
+    "events": [
+      "POWERED"
+    ]
+  },
+  "buddycards:buddycard_base27": {
+    "name": "Tock",
+    "cost": 4,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "waiting_game",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_base31": {
+    "name": "Pisty",
+    "cost": 5,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "push_back",
+    "events": [
+      "PLAYED",
+      "POWERED"
+    ]
+  },
+  "buddycards:buddycard_base32": {
+    "name": "Knight",
+    "cost": 7,
+    "power": 5,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "prismarine_spines",
+    "events": [
+      "DAMAGED",
+      "TURN"
+    ]
+  },
+  "buddycards:buddycard_base33": {
+    "name": "Ambystoma",
+    "cost": 3,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "axo-regeneration",
+    "events": [
+      "KILL",
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_base34": {
+    "name": "Kart",
+    "cost": 5,
+    "power": 4,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "railway",
+    "events": [
+      "TURN",
+      "POWERED"
+    ]
+  },
+  "buddycards:buddycard_base35": {
+    "name": "Creator",
+    "cost": 8,
+    "power": 4,
+    "maturePower": null,
+    "animal": true,
+    "nativeAbility": "grand_creation",
+    "events": [
+      "PLAYED",
+      "DEATH"
+    ]
+  },
+  "buddycards:buddycard_base36": {
+    "name": "Meltor",
+    "cost": 6,
+    "power": 4,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "smeltdown",
+    "events": [
+      "PLAYED",
+      "OBSERVE_DEATH"
+    ]
+  },
+  "buddycards:buddycard_nether3": {
+    "name": "Brite",
+    "cost": 2,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "radiant_glow",
+    "events": [
+      "TURN"
+    ]
+  },
+  "buddycards:buddycard_nether5": {
+    "name": "Big Pig",
+    "cost": 5,
+    "power": 3,
+    "maturePower": null,
+    "animal": true,
+    "nativeAbility": "hearty_bacon",
+    "events": [
+      "DEATH"
+    ]
+  },
+  "buddycards:buddycard_nether7": {
+    "name": "Baisal",
+    "cost": 3,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "igneous_extrusion",
+    "events": [
+      "FIGHT"
+    ]
+  },
+  "buddycards:buddycard_nether8": {
+    "name": "Vinnie",
+    "cost": 3,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "warped_growth",
+    "events": [
+      "FIGHT"
+    ]
+  },
+  "buddycards:buddycard_nether9": {
+    "name": "Shroom",
+    "cost": 3,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "warping_spores",
+    "events": [
+      "DEATH"
+    ]
+  },
+  "buddycards:buddycard_nether10": {
+    "name": "Warp Nye",
+    "cost": 2,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "spreading_spores",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_nether11": {
+    "name": "Fya",
+    "cost": 1,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "spicy_flames",
+    "events": [
+      "DAMAGED"
+    ]
+  },
+  "buddycards:buddycard_nether12": {
+    "name": "Magma",
+    "cost": 6,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "meltdown",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_nether13": {
+    "name": "Skully",
+    "cost": 6,
+    "power": 4,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "withering_strike",
+    "events": [
+      "FIGHT"
+    ]
+  },
+  "buddycards:buddycard_nether14": {
+    "name": "Blazt",
+    "cost": 5,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "flaming_shot",
+    "events": [
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_nether15": {
+    "name": "Quazi",
+    "cost": 3,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "subtraction",
+    "events": [
+      "POWERED"
+    ]
+  },
+  "buddycards:buddycard_nether16": {
+    "name": "Hot Pot",
+    "cost": 1,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "fire_resistance",
+    "events": [
+      "DEATH"
+    ]
+  },
+  "buddycards:buddycard_nether17": {
+    "name": "Crybaby",
+    "cost": 6,
+    "power": 4,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "tough_tears",
+    "events": [
+      "DAMAGED"
+    ]
+  },
+  "buddycards:buddycard_nether18": {
+    "name": "Fyo",
+    "cost": 4,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "spirit_flames",
+    "events": [
+      "DAMAGED"
+    ]
+  },
+  "buddycards:buddycard_nether19": {
+    "name": "Lamp",
+    "cost": 4,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "soul_light",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_nether20": {
+    "name": "Ghost",
+    "cost": 7,
+    "power": 5,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "fire_spitball",
+    "events": [
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_nether21": {
+    "name": "Stride",
+    "cost": 4,
+    "power": 3,
+    "maturePower": null,
+    "animal": true,
+    "nativeAbility": "magmawalk",
+    "events": [
+      "FIGHT"
+    ]
+  },
+  "buddycards:buddycard_nether22": {
+    "name": "Bartender",
+    "cost": 7,
+    "power": 4,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "furious_cocktail",
+    "events": [
+      "PLAYED",
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_nether23": {
+    "name": "Port",
+    "cost": 9,
+    "power": 6,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "hellish_welcome",
+    "events": [
+      "PLAYED",
+      "DEATH"
+    ]
+  },
+  "buddycards:buddycard_nether24": {
+    "name": "Triple",
+    "cost": 6,
+    "power": 4,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "withering_heights",
+    "events": [
+      "PLAYED",
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_nether25": {
+    "name": "Anker",
+    "cost": 7,
+    "power": 5,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "charged_respawn",
+    "events": [
+      "OBSERVE_DEATH",
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_nether26": {
+    "name": "Beaker",
+    "cost": 9,
+    "power": 5,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "beacon_buff",
+    "events": [
+      "PLAYED",
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_nether27": {
+    "name": "N-Rite",
+    "cost": 9,
+    "power": 4,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "ancient_coating",
+    "events": [
+      "PLAYED",
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_end2": {
+    "name": "Chester",
+    "cost": 4,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "take_inventory",
+    "events": [
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_end3": {
+    "name": "Scales",
+    "cost": 4,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "floating_membrane",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_end4": {
+    "name": "Vwoop",
+    "cost": 6,
+    "power": 4,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "teleport_away",
+    "events": [
+      "DAMAGED"
+    ]
+  },
+  "buddycards:buddycard_end5": {
+    "name": "Silver",
+    "cost": 1,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "silver_swarm",
+    "events": [
+      "DAMAGED"
+    ]
+  },
+  "buddycards:buddycard_end8": {
+    "name": "Webster",
+    "cost": 2,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "sticky_situation",
+    "events": [
+      "DAMAGED"
+    ]
+  },
+  "buddycards:buddycard_end9": {
+    "name": "Perl",
+    "cost": 2,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "bounce_and_swap",
+    "events": [
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_end10": {
+    "name": "Frooty",
+    "cost": 3,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "tasty_teleportation",
+    "events": [
+      "DEATH"
+    ]
+  },
+  "buddycards:buddycard_end11": {
+    "name": "Rod",
+    "cost": 2,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "mystical_glow",
+    "events": [
+      "DEATH"
+    ]
+  },
+  "buddycards:buddycard_end13": {
+    "name": "Wally",
+    "cost": 8,
+    "power": 6,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "returned_home",
+    "events": [
+      "OBSERVE_DEATH"
+    ]
+  },
+  "buddycards:buddycard_end14": {
+    "name": "Flouer",
+    "cost": 2,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "chorus_bloom",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_end16": {
+    "name": "Chorus",
+    "cost": 2,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "chorus_harmony",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_end17": {
+    "name": "Shulk",
+    "cost": 4,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "shulking",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_end18": {
+    "name": "Menace",
+    "cost": 5,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "menacing",
+    "events": [
+      "PLAYED",
+      "FIGHT"
+    ]
+  },
+  "buddycards:buddycard_end20": {
+    "name": "Sleeper",
+    "cost": 5,
+    "power": 6,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "falls_asleep",
+    "events": [
+      "PLAYED",
+      "DEATH"
+    ]
+  },
+  "buddycards:buddycard_end22": {
+    "name": "Package",
+    "cost": 2,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "package_surprise",
+    "events": [
+      "DEATH"
+    ]
+  },
+  "buddycards:buddycard_end23": {
+    "name": "Brok",
+    "cost": 5,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "redirected_pain",
+    "events": [
+      "DAMAGED"
+    ]
+  },
+  "buddycards:buddycard_end24": {
+    "name": "Portz",
+    "cost": 8,
+    "power": 5,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "portal",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_end25": {
+    "name": "Crystal",
+    "cost": 3,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "crystal_power",
+    "events": [
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_end26": {
+    "name": "Glider",
+    "cost": 4,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "gliding",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_end27": {
+    "name": "Ender",
+    "cost": 10,
+    "power": 9,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "annihilation",
+    "events": [
+      "PLAYED",
+      "DEATH"
+    ]
+  },
+  "buddycards:buddycard_cave1": {
+    "name": "Pikax",
+    "cost": 1,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "diggy_diggy_hole",
+    "events": [
+      "FIGHT",
+      "DAMAGED"
+    ]
+  },
+  "buddycards:buddycard_cave2": {
+    "name": "Expire",
+    "cost": 1,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "what_doesnt_grow_dies",
+    "events": [
+      "OBSERVE_ENEMY"
+    ]
+  },
+  "buddycards:buddycard_cave3": {
+    "name": "Bumblina",
+    "cost": 2,
+    "power": 4,
+    "maturePower": null,
+    "animal": true,
+    "nativeAbility": "shes_a_bumblebee",
+    "events": [
+      "FIGHT"
+    ]
+  },
+  "buddycards:buddycard_cave4": {
+    "name": "Potter",
+    "cost": 4,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "yer_a_relic",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_cave5": {
+    "name": "Shard",
+    "cost": 2,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "tricolored",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_cave6": {
+    "name": "Zombert",
+    "cost": 3,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "dont_dead",
+    "events": [
+      "DEATH"
+    ]
+  },
+  "buddycards:buddycard_cave7": {
+    "name": "Meddi Pot",
+    "cost": 3,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "just_a_sip",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_cave8": {
+    "name": "Hurm",
+    "cost": 3,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "knowledge",
+    "events": [
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_cave10": {
+    "name": "Flicker",
+    "cost": 2,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "light_up_my_world",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_cave11": {
+    "name": "Sord",
+    "cost": 2,
+    "power": 1,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "so_sord",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_cave13": {
+    "name": "Butin",
+    "cost": 2,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "treasure_hunt",
+    "events": [
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_cave14": {
+    "name": "Trumpet",
+    "cost": 6,
+    "power": 4,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "musical_talent",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_cave15": {
+    "name": "Shush",
+    "cost": 4,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "be_quiet",
+    "events": [
+      "OBSERVE_ENEMY"
+    ]
+  },
+  "buddycards:buddycard_cave16": {
+    "name": "Creep",
+    "cost": 6,
+    "power": 4,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "nice_everything",
+    "events": [
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_cave18": {
+    "name": "Vinder",
+    "cost": 7,
+    "power": 5,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "axe_you_a_question",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_cave19": {
+    "name": "Flag",
+    "cost": 4,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "already_surrendering",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_cave20": {
+    "name": "Blinky",
+    "cost": 3,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "inverting_and_powering",
+    "events": [
+      "TURN"
+    ]
+  },
+  "buddycards:buddycard_cave21": {
+    "name": "Watcher",
+    "cost": 5,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "eyes_on_the_prize",
+    "events": [
+      "OBSERVE_ENEMY",
+      "POWERED"
+    ]
+  },
+  "buddycards:buddycard_cave22": {
+    "name": "Veks",
+    "cost": 4,
+    "power": 2,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "super_hostile",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_cave23": {
+    "name": "Ally",
+    "cost": 5,
+    "power": 4,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "supportive",
+    "events": [
+      "PLAYED"
+    ]
+  },
+  "buddycards:buddycard_cave24": {
+    "name": "Lern",
+    "cost": 5,
+    "power": 3,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "take_a_look",
+    "events": [
+      "TURN",
+      "ACTIVATED"
+    ]
+  },
+  "buddycards:buddycard_cave25": {
+    "name": "Booms-To-Go",
+    "cost": 5,
+    "power": 4,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "just_a_ride",
+    "events": [
+      "TURN",
+      "POWERED"
+    ]
+  },
+  "buddycards:buddycard_cave26": {
+    "name": "Screamer",
+    "cost": 9,
+    "power": 6,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "constantly_screaming",
+    "events": [
+      "OBSERVE_ENEMY",
+      "OBSERVE_ALLY"
+    ]
+  },
+  "buddycards:buddycard_cave27": {
+    "name": "Spamsy",
+    "cost": 7,
+    "power": 4,
+    "maturePower": null,
+    "animal": false,
+    "nativeAbility": "spitting_shots",
+    "events": [
+      "POWERED",
+      "ACTIVATED"
+    ]
+  }
+}

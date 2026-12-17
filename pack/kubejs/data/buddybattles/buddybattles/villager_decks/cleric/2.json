@@ -1,0 +1,25 @@
+{
+  "decks": ["cleric_2", "default_2"],
+  "loot": [
+    {"numismatics:spur": 2, "minecraft:redstone": 4},
+    {"numismatics:spur": 2, "minecraft:redstone": 4},
+    {"numismatics:spur": 2, "minecraft:redstone": 4},
+    {"numismatics:spur": 2, "minecraft:redstone": 4},
+    {"numismatics:spur": 2, "minecraft:redstone": 4},
+    {"numismatics:spur": 2, "minecraft:redstone": 4},
+    {"numismatics:spur": 2, "minecraft:redstone": 4},
+    {"numismatics:spur": 2, "minecraft:redstone": 4},
+    {"numismatics:spur": 2, "minecraft:redstone": 4},
+    {"numismatics:spur": 2, "minecraft:redstone": 4},
+    {"numismatics:spur": 2, "minecraft:redstone": 4},
+    {"numismatics:spur": 2, "minecraft:redstone": 4},
+    {"numismatics:spur": 2, "minecraft:redstone": 4},
+    {"numismatics:spur": 2, "minecraft:redstone": 4, "buddycards:buddycard_pack_base": 1},
+    {"numismatics:spur": 2, "minecraft:redstone": 4, "buddycards:buddycard_pack_base": 1},
+    {"numismatics:spur": 2, "minecraft:redstone": 4, "buddycards:buddycard_pack_base": 1},
+    {"numismatics:spur": 2, "minecraft:redstone": 4, "buddycards:buddycard_pack_base": 1},
+    {"numismatics:spur": 2, "minecraft:redstone": 4, "buddycards:buddycard_pack_cave": 1},
+    {"numismatics:spur": 2, "minecraft:redstone": 4, "buddycards:buddycard_pack_cave": 1},
+    {"numismatics:spur": 2, "minecraft:redstone": 4, "buddycards:buddycard_pack_cave": 1}
+  ]
+}

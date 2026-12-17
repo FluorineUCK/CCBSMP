@@ -1,0 +1,10 @@
+{
+  "decks": ["default_1"],
+  "loot": [
+    {"numismatics:spur": 1, "minecraft:stick": 4},
+    {"numismatics:spur": 1, "minecraft:stick": 4},
+    {"numismatics:spur": 1, "minecraft:stick": 4},
+    {"numismatics:spur": 1, "minecraft:stick": 4},
+    {"numismatics:spur": 1, "minecraft:stick": 4, "buddycards:buddycard_pack_base": 1}
+  ]
+}

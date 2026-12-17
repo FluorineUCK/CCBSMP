@@ -1,0 +1,11 @@
+{
+  "decks": ["fisherman_3", "default_3"],
+  "loot": [
+    {"numismatics:spur": 3, "minecraft:salmon": 8},
+    {"numismatics:spur": 3, "minecraft:salmon": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 3, "minecraft:cod": 8},
+    {"numismatics:spur": 3, "minecraft:cod": 8, "delightfulbuddycards:buddycard_pack_delightful": 1},
+    {"numismatics:spur": 3, "minecraft:string": 8},
+    {"numismatics:spur": 3, "minecraft:string": 8, "delightfulbuddycards:buddycard_pack_delightful": 1}
+  ]
+}

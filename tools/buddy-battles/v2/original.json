@@ -1,0 +1,313 @@
+{
+  "buddycards:buddycard_base11": {
+    "name": "Weet",
+    "cost": 3,
+    "power": 1,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "死亡：所有己方动物各获得2力量。",
+    "animal": false,
+    "tags": [
+      "food"
+    ],
+    "nativeAbility": "fresh_harvest"
+  },
+  "buddycards:buddycard_base12": {
+    "name": "Grassling",
+    "cost": 2,
+    "power": 2,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "登场：所有己方动物各获得1力量。",
+    "animal": false,
+    "tags": [],
+    "nativeAbility": "feeding_time"
+  },
+  "buddycards:buddycard_base13": {
+    "name": "Angsty Saps",
+    "cost": 3,
+    "power": 3,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "己方回合开始：若所有相邻友方槽均有牌，自身获得2力量。",
+    "animal": true,
+    "tags": [
+      "animal"
+    ],
+    "nativeAbility": "thick_thicket"
+  },
+  "buddycards:buddycard_base15": {
+    "name": "Aimy",
+    "cost": 1,
+    "power": 1,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "死亡：所有其他友军各获得1力量。",
+    "animal": false,
+    "tags": [
+      "enchantable",
+      "metal"
+    ],
+    "nativeAbility": "courage_chime"
+  },
+  "buddycards:buddycard_base16": {
+    "name": "Dropper",
+    "cost": 2,
+    "power": 3,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "己方回合开始：若手牌有空位，自身回到手牌。",
+    "animal": false,
+    "tags": [],
+    "nativeAbility": "drip_drop"
+  },
+  "buddycards:buddycard_base17": {
+    "name": "Yang",
+    "cost": 4,
+    "power": 3,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "击杀：己方抽1张牌。",
+    "animal": false,
+    "tags": [
+      "enchantable"
+    ],
+    "nativeAbility": "play_fetch"
+  },
+  "buddycards:buddycard_base20": {
+    "name": "Emerelda",
+    "cost": 3,
+    "power": 1,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "登场：持续抽牌，直到手牌已满或牌库已空。",
+    "animal": false,
+    "tags": [
+      "food"
+    ],
+    "nativeAbility": "rich_trade"
+  },
+  "buddycards:buddycard_base22": {
+    "name": "Treatsy",
+    "cost": 4,
+    "power": 3,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "死亡：己方玩家恢复3生命。",
+    "animal": false,
+    "tags": [],
+    "nativeAbility": "delicious_desert"
+  },
+  "buddycards:buddycard_nether1": {
+    "name": "Brik",
+    "cost": 4,
+    "power": 2,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "登场：对本路敌军造成2点伤害；空路则对敌方玩家造成2点伤害。",
+    "animal": false,
+    "tags": [],
+    "nativeAbility": "brick_toss"
+  },
+  "buddycards:buddycard_nether2": {
+    "name": "Obby",
+    "cost": 5,
+    "power": 3,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "己方回合开始：若自身力量不足3，恢复至3。",
+    "animal": false,
+    "tags": [],
+    "nativeAbility": "tough_stuff"
+  },
+  "buddycards:buddycard_nether4": {
+    "name": "Slinky",
+    "cost": 3,
+    "power": 2,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "死亡：若手牌有空位，以初始状态回到己方手牌。",
+    "animal": false,
+    "tags": [],
+    "nativeAbility": "bounce_back"
+  },
+  "buddycards:buddycard_nether6": {
+    "name": "Sol",
+    "cost": 3,
+    "power": 3,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "击杀：己方玩家恢复1生命。",
+    "animal": false,
+    "tags": [],
+    "nativeAbility": "soul_steal"
+  },
+  "buddycards:buddycard_end1": {
+    "name": "Enrok",
+    "cost": 3,
+    "power": 3,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "登场：有一半概率对本路敌军造成1点伤害；空路则伤害敌方玩家。",
+    "animal": false,
+    "tags": [],
+    "nativeAbility": "cheese_toss"
+  },
+  "buddycards:buddycard_end6": {
+    "name": "Libraria",
+    "cost": 6,
+    "power": 4,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "己方回合开始：额外抽1张牌。",
+    "animal": false,
+    "tags": [],
+    "nativeAbility": "endless_knowledge"
+  },
+  "buddycards:buddycard_end15": {
+    "name": "Lingerer",
+    "cost": 2,
+    "power": 1,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "死亡：若手牌有空位，以初始状态回到己方手牌。",
+    "animal": false,
+    "tags": [
+      "food"
+    ],
+    "nativeAbility": "lingering"
+  },
+  "buddycards:buddycard_end19": {
+    "name": "Visionary",
+    "cost": 5,
+    "power": 4,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "登场：抽1张牌。",
+    "animal": false,
+    "tags": [
+      "monster"
+    ],
+    "nativeAbility": "foresight"
+  },
+  "buddycards:buddycard_end21": {
+    "name": "Spectre",
+    "cost": 8,
+    "power": 5,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "登场：消灭按槽位顺序遇到的第一张其他友军，然后自身获得5力量；没有其他友军则不发动。",
+    "animal": false,
+    "tags": [
+      "monster"
+    ],
+    "nativeAbility": "haunting"
+  },
+  "buddycards:buddycard_cave9": {
+    "name": "Skelly",
+    "cost": 2,
+    "power": 2,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "死亡：对敌方玩家造成1点伤害。",
+    "animal": false,
+    "tags": [
+      "monster"
+    ],
+    "nativeAbility": "bowmanship"
+  },
+  "buddycards:buddycard_cave17": {
+    "name": "Booms",
+    "cost": 2,
+    "power": 1,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "死亡：对场上所有其他单位各造成1点伤害，再对敌方玩家造成1点伤害。",
+    "animal": false,
+    "tags": [
+      "redstone"
+    ],
+    "nativeAbility": "splode"
+  },
+  "buddycards:buddycard_base28": {
+    "name": "Whare",
+    "cost": 4,
+    "power": 1,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "登场：场上每有一张牌（包括自己），自身力量 +1。",
+    "animal": false,
+    "tags": [],
+    "nativeAbility": "travel_game"
+  },
+  "buddycards:buddycard_end7": {
+    "name": "Airow",
+    "cost": 1,
+    "power": 1,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "主动：对本路敌军造成 1 点伤害；空路改为伤害敌方玩家。然后将本牌洗回牌库。",
+    "animal": false,
+    "tags": [],
+    "nativeAbility": "fire_away"
+  },
+  "buddycards:buddycard_end12": {
+    "name": "Rokit",
+    "cost": 2,
+    "power": 2,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "主动：场上其他每张牌各失去 1 力量，然后将本牌洗回牌库。",
+    "animal": false,
+    "tags": [],
+    "nativeAbility": "big_bang"
+  },
+  "buddycards:buddycard_base7": {
+    "name": "Betsy",
+    "cost": 4,
+    "power": 2,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "主动：清除我方场上所有牌的状态。",
+    "animal": true,
+    "tags": [
+      "animal"
+    ],
+    "nativeAbility": "milk_maid"
+  },
+  "buddycards:buddycard_base9": {
+    "name": "Aqua",
+    "cost": 1,
+    "power": 1,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "登场：所有火系单位失去 1 力量；清除全场单位的着火状态。",
+    "animal": false,
+    "tags": [],
+    "nativeAbility": "wash_out"
+  },
+  "buddycards:buddycard_base29": {
+    "name": "Knall-Edgey",
+    "cost": 8,
+    "power": 4,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "登场：我方所有可附魔单位各 +2 力量。交战击杀后：我方所有可附魔单位各 +1 力量。",
+    "animal": false,
+    "tags": [
+      "metal"
+    ],
+    "nativeAbility": "premium_enchant+xp_farm"
+  },
+  "buddycards:buddycard_base30": {
+    "name": "Caster",
+    "cost": 9,
+    "power": 5,
+    "maturePower": null,
+    "rarity": "原生联动",
+    "text": "登场：对本路敌军造成 4 点伤害，空路不伤玩家。己方回合开始：相邻的己方金属单位各 +1 力量。",
+    "animal": false,
+    "tags": [],
+    "nativeAbility": "anvil_drop+reforge"
+  }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "matchItems": [
+      "farmersdelight:rice"
+    ],
+    "resultItems": "kaleidoscope_cookery:rice",
+    "rules": {
+      "data": {
+        "recipe": "replace"
+      }
+    }
+  }
+]

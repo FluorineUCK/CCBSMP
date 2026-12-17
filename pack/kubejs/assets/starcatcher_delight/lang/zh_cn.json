@@ -1,0 +1,10 @@
+{
+  "effect.starcatcher_delight.blossoming": "繁花绽放",
+  "effect.starcatcher_delight.prickly": "荆棘护体",
+  "effect.starcatcher_delight.iron_gut": "钢铁肠胃",
+  "effect.starcatcher_delight.mycelial": "菌丝蔓延",
+  "effect.starcatcher_delight.blossoming.description": "飘落樱花花瓣，缓慢治疗附近的动物。",
+  "effect.starcatcher_delight.prickly.description": "攻击你的生物会受到刺伤。",
+  "effect.starcatcher_delight.iron_gut.description": "免疫中毒和饥饿效果。",
+  "effect.starcatcher_delight.mycelial.description": "周围的菌丝方块上会长出蘑菇。"
+}

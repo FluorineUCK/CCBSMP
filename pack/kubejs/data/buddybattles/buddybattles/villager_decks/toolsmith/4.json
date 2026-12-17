@@ -1,0 +1,15 @@
+{
+  "decks": ["toolsmith_4", "default_4"],
+  "loot": [
+    {"numismatics:spur": 5, "minecraft:copper_ingot": 2},
+    {"numismatics:spur": 5, "minecraft:copper_ingot": 2},
+    {"numismatics:spur": 5, "minecraft:copper_ingot": 2},
+    {"numismatics:spur": 5, "minecraft:copper_ingot": 2, "createbuddycards:buddycard_pack_create": 1},
+    {"numismatics:spur": 5, "minecraft:copper_ingot": 2, "createbuddycards:buddycard_pack_create": 1},
+    {"numismatics:spur": 5, "minecraft:copper_ingot": 2, "createbuddycards:buddycard_pack_create": 1},
+    {"numismatics:spur": 5, "minecraft:copper_ingot": 2, "createbuddycards:buddycard_pack_create": 1},
+    {"numismatics:spur": 5, "minecraft:copper_ingot": 2, "createbuddycards:buddycard_pack_create": 1},
+    {"numismatics:spur": 5, "minecraft:copper_ingot": 2, "createbuddycards:buddycard_pack_create": 1},
+    {"numismatics:spur": 5, "minecraft:copper_ingot": 2, "createbuddycards:buddycard_pack_create": 1, "buddycards:buddycard_pack_base": 1}
+  ]
+}
