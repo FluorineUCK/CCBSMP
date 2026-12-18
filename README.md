@@ -8,6 +8,77 @@
 
 默认分支 `season-2` 归档 **CCBSMP v2.2**（Minecraft 1.21.1 / NeoForge 21.1.265）正在使用的脚本、资源和补丁。一周目留在 `season-1`。这是在现有整合包上维护的文件，不是完整的可启动客户端，不包含模组 JAR、玩家数据或连接凭据。欢迎通过 PR 投稿配方与兼容修复。
 
+## 项目结构
+
+```text
+pack/                           # packwiz 整合包目录
+  pack.toml                     # 游戏、加载器及整合包版本，索引哈希
+  index.toml                    # 运行文件和下载引用的 SHA-256
+  .packwizignore                # 排除目录占位文件
+  mods/                         # 模组下载引用（*.pw.toml，按 side 安装）
+  resourcepacks/                # 资源包下载引用
+  shaderpacks/                  # 光影下载引用
+  config/                       # 整合包配置预留目录
+  defaultconfigs/               # 新世界默认配置预留目录
+  kubejs/
+    assets/                     # 语言文件和客户端资源
+    data/                       # 数据包、标签和 OEI 规则
+    config/                     # KubeJS 配置
+    client_scripts/             # 客户端脚本
+    startup_scripts/            # 启动脚本
+    server_scripts/             # 服务端脚本
+      recpies/                  # 配方，按 <主题>/<产物>.js 拆分
+  ldlib2/assets/viscript_shop/shop/  # 工业补给、货币置换
+  hotai/                        # 双端及仅客户端差分，见下方
+deploy/                         # 不进入 packwiz 索引
+  server/hotai/                 # 仅专服差分
+  production-mods.lock.json     # 正式服模组文件名和哈希
+  templates/                    # 无凭据配置模板
+  README.md                     # 部署与回滚说明
+tools/
+  hotai/                        # 补丁清单和构建说明
+  test-mods.lock.json           # Test 和专服模组并集
+  resources.lock.json           # 资源包和光影清单
+  catalog.py                    # 生成下载引用及可读列表
+  verify_pack.py                # 校验文件、补丁和索引
+docs/
+  catalog.md                    # 模组、资源包和光影列表
+  management/                   # 维护资料和卡牌文案
+CHANGELOG.md
+README.md
+.gitignore
+.gitattributes
+```
+
+投稿配方时请优先复用已有物品和加工设备，在 [recpies](pack/kubejs/server_scripts/recpies) 下按主题归类，每个产物单独一个脚本。
+
+### Hotai 补丁结构
+
+差分文件按目标类的包路径存放，文件名为 `<类名>.badiff`。例如，专服的区块卸载修复位于 `deploy/server/hotai/net/minecraft/server/level/ChunkMap.badiff`。
+
+```text
+pack/hotai/                              # 11 个双端 + 4 个仅客户端
+  com/aelux/buddybattles/                # 对战会话、网络、牌桌和提示
+  com/forsteri/createliquidfuel/         # 燃烧室
+  com/ninni/species/                     # 绳圈、鱼叉、渲染和骨骼兼容
+  dev/ryanhcode/sable/                   # 物理关节
+  dev/terminalmc/clientsort/             # 容器整理
+  net/ty/createcraftedbeginning/         # 紫晶捕捉笼和物流仪表
+deploy/server/hotai/                     # 4 个仅专服
+  com/ninni/species/                     # Flaminco
+  me/cortex/voxy/                        # 可选联机、列车采样
+  net/minecraft/server/level/            # ChunkMap 卸载修复
+tools/
+  hotai/
+    patches.lock.json                    # 安装侧、目标 JAR、哈希和源码路径
+    README.md                            # 构建说明
+  species-rope-v2/                       # 绳圈与鱼叉补丁源码
+  unload-fix-s2/                         # 卸载修复源码
+  …                                      # 其他生成器见清单的 source 字段
+```
+
+安装时以 [补丁清单](tools/hotai/patches.lock.json) 的 `side` 为准，不能按 Java 包名判断。客户端使用 [pack/hotai](pack/hotai) 中的 `both` 和 `client`；专服只取其中的 `both`，再合并 [deploy/server/hotai](deploy/server/hotai) 中的 `server`。两端都保留从 `hotai/` 开始的相对路径。详见 [构建说明](tools/hotai/README.md) 和 [部署说明](deploy/README.md)。
+
 ## [模组、资源包和光影列表](docs/catalog.md)
 
 v2.2 客户端 216 个 JAR，正式服 184 个，其中 182 个相同。按文件计数，不拆分 HexBundle 等合并包。安装侧来自发布包与正式服基线的交叉核对，不是单纯照搬客户端 mrpack 的环境标记。VSS（`lss`）在双端，Voxy 本体和 DirectAuth 仅在专服。
@@ -15,15 +86,6 @@ v2.2 客户端 216 个 JAR，正式服 184 个，其中 182 个相同。按文�
 - [模组清单](tools/test-mods.lock.json)记录 Test 与专服的并集；[正式服基线](deploy/production-mods.lock.json)按文件名和 SHA-256 校验专服子集。禁用文件不计入。
 - [资源与光影清单](tools/resources.lock.json)含 4 个外部资源包和 3 款光影。默认使用 Complementary Reimagined；Photon 是 Test 新增的可选项，默认不下载。Helian 本地编辑版只记录指纹。
 - [mods](pack/mods)、[resourcepacks](pack/resourcepacks)、[shaderpacks](pack/shaderpacks) 只存有来源的 packwiz 下载引用，不存本体。没有匹配直链的文件不生成引用：[交易模组](tools/villager-currency)需自行构建，Voxy 需提供与专服锁定哈希一致的版本，汉化资源包由 I18nUpdateMod 生成，Helian 不分发。自动更新后的汉化包可能与本次快照不同。
-
-## 项目结构
-
-- [pack/kubejs](pack/kubejs)：客户端、启动和服务端脚本，语言资源、数据包及受控配置。配方按 `server_scripts/recpies/<主题>/<产物>.js` 拆分；尽量使用已有物品。
-- [pack/ldlib2](pack/ldlib2)：工业补给和货币置换两个商店。
-- [pack/hotai](pack/hotai)：双端和客户端差分。**专服不能整目录复制**，按 [补丁清单](tools/hotai/patches.lock.json) 的 `side` 选择。
-- [deploy/server](deploy/server)：专服独有的 Hotai 差分，不进入客户端索引。切换前先看 [部署说明](deploy/README.md)。
-- [tools](tools)：补丁生成、卡牌和清理脚本源文件、维护工具。与 [docs](docs) 一样不进入 packwiz。
-- [pack/index.toml](pack/index.toml)：记录 pack 下运行文件的 SHA-256；`pack.toml` 记录索引本身的哈希。
 
 ## 本地校验
 
