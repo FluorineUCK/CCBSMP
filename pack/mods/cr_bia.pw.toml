@@ -1,0 +1,13 @@
+# Imported version: 2.0.0
+name = "Create: Break It All"
+filename = "create_break_it_all_2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3FM50h3n/versions/MOrXnGs2/create_break_it_all_2.0.0.jar"
+hash-format = "sha256"
+hash = "6e0a4c2e1c2123a2c841db0bfbf6d2f1b432f209857e45c29a22d7918ae3497d"
+
+[update.modrinth]
+mod-id = "3FM50h3n"
+version = "MOrXnGs2"

@@ -1,0 +1,13 @@
+# Imported version: 0.24.0
+name = "Voxy Server Side"
+filename = "voxy-server-side-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/84zcagOb/versions/fXhtq52H/voxy-server-side-neoforge.jar"
+hash-format = "sha256"
+hash = "6d1b2822f8825df869f244b336a5a4b68f8aae5f0f6e6f006d1412405a71b197"
+
+[update.modrinth]
+mod-id = "84zcagOb"
+version = "fXhtq52H"

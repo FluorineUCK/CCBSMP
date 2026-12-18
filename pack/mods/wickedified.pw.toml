@@ -1,0 +1,9 @@
+# Imported version: 1.21-3.3
+name = "Wickedified"
+filename = "wickedified-1.21-3.3.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9916/713/wickedified-1.21-3.3.jar"
+hash-format = "sha256"
+hash = "f6e3f9b35b1f6e9ebaaf0d9330e5876cee1db85f1684e4864e401bd804b83df7"

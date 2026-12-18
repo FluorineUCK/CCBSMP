@@ -1,0 +1,13 @@
+# Imported version: 6.2.1-NEOFORGE-1.21.1
+name = "Fancy Tab Sections"
+filename = "fancytabsections-6.2.1-NEOFORGE-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/K0NYarUG/versions/Nfh3zmbE/fancytabsections-6.2.1-NEOFORGE-1.21.1.jar"
+hash-format = "sha256"
+hash = "efd2484970f83a5cdc20365fc5e0a1ac7b779b8734b108519a9dec3a5f3193b2"
+
+[update.modrinth]
+mod-id = "K0NYarUG"
+version = "Nfh3zmbE"

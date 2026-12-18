@@ -1,0 +1,13 @@
+# Imported version: 1.3.0
+name = "Creature Feature"
+filename = "creaturefeature-1.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7nEkcq0F/versions/WSnoKdtT/creaturefeature-1.3.0.jar"
+hash-format = "sha256"
+hash = "7adde6ed3955a2c2e9f5fabe64b518d62c568bfb2670222b7bdb49c93475393d"
+
+[update.modrinth]
+mod-id = "7nEkcq0F"
+version = "WSnoKdtT"

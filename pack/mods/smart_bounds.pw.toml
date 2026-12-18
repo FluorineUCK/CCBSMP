@@ -1,0 +1,13 @@
+# Imported version: 1.1.0
+name = "Create: Smart Bounds"
+filename = "smart_bounds-1.1.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kSok4DxT/versions/7hxjQATG/smart_bounds-1.1.0.jar"
+hash-format = "sha256"
+hash = "506ef97305ceda8d82d65621d72096ac9a20decfc58cabafe55fa3a771cd646b"
+
+[update.modrinth]
+mod-id = "kSok4DxT"
+version = "7hxjQATG"

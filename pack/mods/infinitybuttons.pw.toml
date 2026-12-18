@@ -1,0 +1,9 @@
+# Imported version: 5.0.3-1.21.1
+name = "Infinity Buttons"
+filename = "infinitybuttons-5.0.3-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8838/904/infinitybuttons-5.0.3-1.21.1.jar"
+hash-format = "sha256"
+hash = "fbcfbb102f9b445984fc20cd60f9bf61d41754cac7e08de77a585fbce753cc94"

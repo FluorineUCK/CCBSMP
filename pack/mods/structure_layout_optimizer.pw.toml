@@ -1,0 +1,13 @@
+# Imported version: 1.0.13
+name = "Structure Layout Optimizer"
+filename = "structure_layout_optimizer-neoforge-1.0.13.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ayPU0OHc/versions/cn0D1llp/structure_layout_optimizer-neoforge-1.0.13.jar"
+hash-format = "sha256"
+hash = "6901b4ea78ac7ae91b9ae244b031c897731a32db03f436d22eb00a2ce83f35cf"
+
+[update.modrinth]
+mod-id = "ayPU0OHc"
+version = "cn0D1llp"

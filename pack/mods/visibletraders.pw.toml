@@ -1,0 +1,13 @@
+# Imported version: 0.0.7.1
+name = "Visible Traders"
+filename = "visibletraders-0.0.7.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/AhllI99f/versions/OXoi6R1p/visibletraders-0.0.7.1.jar"
+hash-format = "sha256"
+hash = "9d42f1dd04d668355ef40559ef8f5cd61c9ba5c0749acead2f492d3de060ed94"
+
+[update.modrinth]
+mod-id = "AhllI99f"
+version = "OXoi6R1p"

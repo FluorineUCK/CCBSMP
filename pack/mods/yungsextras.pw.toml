@@ -1,0 +1,13 @@
+# Imported version: 1.21.1-NeoForge-5.1.1
+name = "YUNG's Extras"
+filename = "YungsExtras-1.21.1-NeoForge-5.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZYgyPyfq/versions/N2EpMhR7/YungsExtras-1.21.1-NeoForge-5.1.1.jar"
+hash-format = "sha256"
+hash = "0cd26474e514f5dc3114aaf5ec7e049bcd285f0c5db191bb45223193f35df70d"
+
+[update.modrinth]
+mod-id = "ZYgyPyfq"
+version = "N2EpMhR7"

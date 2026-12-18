@@ -1,0 +1,9 @@
+# Imported version: 2101.1.41
+name = "FTB Quests"
+filename = "[FTB 任务] ftb-quests-neoforge-2101.1.41.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10134/835/ftb-quests-neoforge-2101.1.41.jar"
+hash-format = "sha256"
+hash = "40f4f1de3e8006efeeaf56af68b03dc73ba41dcbcddada899126f7935c7b7239"

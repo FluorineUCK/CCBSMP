@@ -1,0 +1,9 @@
+# Imported version: 0.6.1
+name = "Create: Copper Dynamics"
+filename = "CCD-Create-Copper-Dynamics-1.21.1-0.6.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10196/200/CCD-Create-Copper-Dynamics-1.21.1-0.6.1.jar"
+hash-format = "sha256"
+hash = "a0e5e97bb78be91275c8198357158651e2c25b36a45cd4f323dd3881f9061153"

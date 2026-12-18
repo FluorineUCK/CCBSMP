@@ -1,0 +1,9 @@
+# Imported version: 3.26.26
+name = "Sophisticated Backpacks"
+filename = "[精妙背包] sophisticatedbackpacks-1.21.1-3.26.26.2281.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10158/223/sophisticatedbackpacks-1.21.1-3.26.26.2281.jar"
+hash-format = "sha256"
+hash = "07ce6187be8b248b979f95c4ca00c8b64b7af15be515ac3890efa893ee2b9fd1"

@@ -1,0 +1,97 @@
+[
+  {
+    "path": "resourcepacks/Minecraft-Mod-Language-Modpack-Converted-1.21.1.zip",
+    "filename": "Minecraft-Mod-Language-Modpack-Converted-1.21.1.zip",
+    "sha256": "10a346e2dcc90d1cde6aa0589e4eb9f1cfb63f0560874fe238b5a4728a96db8f",
+    "sha512": "b0261eaaebf15bfe1f8678cdca090e141de5a0b5d479885fd0b2222cc6e6ec42c18205944f64ec18e9302becc209687110ce50ecf1b035dde42f002afec07e86",
+    "size": 895918,
+    "url": null,
+    "side": "client",
+    "slug": "i18n-converted",
+    "name": "Minecraft Mod Language Modpack (Converted)",
+    "version": "1.21.1",
+    "source": "generated"
+  },
+  {
+    "path": "resourcepacks/CreateSophBackpacks.zip",
+    "filename": "CreateSophBackpacks.zip",
+    "sha256": "cb63a5a33c142ce588f1df020c7d4615f57f0e312064e03d4e7901060803905d",
+    "sha512": "766e3c68aff4bec310daa52f0b0800923c8171b7960f509c7f3fe8dbf8de0375e73bd4a4e5ea2b4ba9cdc77279f4d5ccbc6d3163218aa329052d42e92f0a025c",
+    "size": 557473,
+    "url": "https://cdn.modrinth.com/data/srJbhHkf/versions/3WMwR0Mh/CreateSophBackpacks.zip",
+    "side": "client",
+    "slug": "create-soph-backpacks",
+    "name": "Create: Sophisticated Backpacks",
+    "version": "3WMwR0Mh",
+    "source": "release"
+  },
+  {
+    "path": "resourcepacks/CreateSophiStorage.zip",
+    "filename": "CreateSophiStorage.zip",
+    "sha256": "cea881b7e94723237391ef5075afc68e15bad74d124bb98220804fed1d48e580",
+    "sha512": "cd102dc4cebe92e7a2b93e3ad1a6133feb718f25d441be62304342a7aa276aeb3619efa2211a6194a7d58f503bf3ff3f2362effee9feddaa684433e5d1f76e60",
+    "size": 611818,
+    "url": "https://mediafilez.forgecdn.net/files/7707/570/CreateSophiStorage.zip",
+    "side": "client",
+    "slug": "create-soph-storage",
+    "name": "Create: Sophisticated Storage",
+    "version": "CF 7707570",
+    "source": "release"
+  },
+  {
+    "path": "resourcepacks/create_mcGUI_v2.14.0.zip",
+    "filename": "create_mcGUI_v2.14.0.zip",
+    "sha256": "2926f75c23a115272c2934c112f913d41487254d9e0d8d69d217f65bb2459c95",
+    "sha512": "e0a31901e6fec23f489c4c08ea554c9941a28c13239eaff209f98724c157d93dc3fda1298520f59692e97698695f6e4690947188d25526efba590473020e5407",
+    "size": 1817591,
+    "url": "https://mediafilez.forgecdn.net/files/10172/87/create_mcGUI_v2.14.0.zip",
+    "curseforge": {
+      "project-id": 1674897,
+      "file-id": 10172087
+    },
+    "side": "client",
+    "slug": "create-mcgui",
+    "name": "Create mcGUI",
+    "version": "2.14.0",
+    "source": "release"
+  },
+  {
+    "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+    "filename": "ComplementaryReimagined_r5.10.1.zip",
+    "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928",
+    "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e",
+    "size": 567666,
+    "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+    "side": "client",
+    "slug": "complementary-reimagined",
+    "name": "Complementary Reimagined",
+    "version": "r5.10.1",
+    "source": "release"
+  },
+  {
+    "path": "shaderpacks/photon_v1.4.zip",
+    "filename": "photon_v1.4.zip",
+    "sha256": "da0929b38f5fd99befaaa8cd141cbf60e1fad05b92d916d0eeeee7c79f86c0fd",
+    "sha512": "2dec87084dccf91a72a06235ecbfb3627f066699b5f70583f06077cba61433aedbfa6af28eb68bf1cdc726149cc3d9a587517cfab59e6a24e9d6a40b6874d655",
+    "size": 3857333,
+    "url": "https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip",
+    "side": "client",
+    "slug": "photon",
+    "name": "Photon",
+    "version": "1.4",
+    "source": "optional"
+  },
+  {
+    "path": "shaderpacks/Helian-MMCO-v1.4.0-Sundial-Lite-edit.zip",
+    "filename": "Helian-MMCO-v1.4.0-Sundial-Lite-edit.zip",
+    "sha256": "3e1fa4a115749ffd8eb99182c3221e3f2af919235ea9703d8e7e4bd6fab9bb4c",
+    "sha512": "d5eaac4974c87b3410a33d6fb56fe8f6aaf70f44a5cd19f6ef6fec2875b60d206d3d1c504cc442908f4a81fe0bf8beb698d607fb438b86cb1fd869e55e61ebc9",
+    "size": 1409875,
+    "url": null,
+    "side": "client",
+    "slug": "helian-local",
+    "name": "Helian MMCO · Sundial Lite edit",
+    "version": "1.4.0",
+    "source": "local"
+  }
+]

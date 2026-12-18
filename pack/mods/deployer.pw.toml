@@ -1,0 +1,13 @@
+# Imported version: 1.1.1
+name = "Deployer"
+filename = "deployer-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OZhUIuou/versions/RJrIe3Di/deployer-1.1.1.jar"
+hash-format = "sha256"
+hash = "a9a229d5d7437aa3f97a23de456d0473abee7f36423b574c98fb8aec4df34663"
+
+[update.modrinth]
+mod-id = "OZhUIuou"
+version = "RJrIe3Di"

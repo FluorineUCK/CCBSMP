@@ -1,0 +1,9 @@
+# Imported version: 1.21.1-0.1.0
+name = "Buddy Battles"
+filename = "buddybattles-1.21.1-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9044/414/buddybattles-1.21.1-0.1.0.jar"
+hash-format = "sha256"
+hash = "4132124afa82e49e859f2c99bc5a19c25f93b3ad0ec6ffca5a69291fcfb8f50b"

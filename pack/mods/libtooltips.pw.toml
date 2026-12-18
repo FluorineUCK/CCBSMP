@@ -1,0 +1,13 @@
+# Imported version: 4.0-NEOFORGE-1.21.1
+name = "wd's Tooltips Library"
+filename = "libtooltips-4.0-NEOFORGE-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/L95W3cqk/versions/I0DS6GN6/libtooltips-4.0-NEOFORGE-1.21.1.jar"
+hash-format = "sha256"
+hash = "a0d886e75f3ca1bb4160a86c38daf04f66cafef70187d768f542c182e9d99bad"
+
+[update.modrinth]
+mod-id = "L95W3cqk"
+version = "I0DS6GN6"

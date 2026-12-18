@@ -1,0 +1,13 @@
+# Imported version: 1.4.1
+name = "Hands-On Vanilla"
+filename = "handson_vanilla-neoforge-1.21.1-1.4.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vXV0SE04/versions/WMui3nkn/handson_vanilla-neoforge-1.21.1-1.4.1.jar"
+hash-format = "sha256"
+hash = "097e6b23e1654a4fb38e4b75b0aea353f1118d98db2256d61c5095dc00e1c765"
+
+[update.modrinth]
+mod-id = "vXV0SE04"
+version = "WMui3nkn"

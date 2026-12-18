@@ -1,0 +1,13 @@
+# Imported version: 1.2.5
+name = "ViScriptShop"
+filename = "ViScriptShop-neoforge-1.21.1-1.2.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/C2dHntbs/versions/bNvtjLJs/ViScriptShop-neoforge-1.21.1-1.2.5.jar"
+hash-format = "sha256"
+hash = "06fbfdd94238a3bb9d27b19cb6073c241635a3046bb0c21255158f043c1d5c34"
+
+[update.modrinth]
+mod-id = "C2dHntbs"
+version = "bNvtjLJs"

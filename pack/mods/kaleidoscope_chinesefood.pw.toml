@@ -1,0 +1,13 @@
+# Imported version: 1.2.1-neoforge+1.21.1
+name = "Kaleidoscope ChineseFood"
+filename = "[森罗物语：国味] kaleidoscope_chinesefood-1.2.1-neoforge+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cuIIkdlx/versions/KLD8lOTr/kaleidoscope_chinesefood-1.2.1-neoforge%2B1.21.1.jar"
+hash-format = "sha256"
+hash = "77b84d42680d0c35f04543ddaa09e13be61cbc0b86f9e9190c291c70201a490e"
+
+[update.modrinth]
+mod-id = "cuIIkdlx"
+version = "KLD8lOTr"

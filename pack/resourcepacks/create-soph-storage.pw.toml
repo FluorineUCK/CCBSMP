@@ -1,0 +1,9 @@
+# Imported version: CF 7707570
+name = "Create: Sophisticated Storage"
+filename = "CreateSophiStorage.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7707/570/CreateSophiStorage.zip"
+hash-format = "sha256"
+hash = "cea881b7e94723237391ef5075afc68e15bad74d124bb98220804fed1d48e580"

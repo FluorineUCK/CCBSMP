@@ -1,0 +1,9 @@
+# Imported version: 2.0.2+1.21.1-neoforge-pre68
+name = "HexxySable"
+filename = "hexxysable-neoforge-2.0.2+1.21.1-neoforge-pre68.jar"
+side = "both"
+
+[download]
+url = "https://github.com/FluorineUCK/HexxySable-NeoForge-1.21.1/releases/download/neoforge-1.21.1-hexcasting-pre68/hexxysable-neoforge-2.0.2%2B1.21.1-neoforge-pre68.jar"
+hash-format = "sha256"
+hash = "d52874b8f966d8f9a18bc2cafa2bf5a430e776a82f9e368ed812169294ff0b91"

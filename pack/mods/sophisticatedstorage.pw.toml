@@ -1,0 +1,13 @@
+# Imported version: 1.6.27
+name = "Sophisticated Storage"
+filename = "sophisticatedstorage-1.21.1-1.6.27.2261.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hMlaZH8f/versions/FX2sZ99G/sophisticatedstorage-1.21.1-1.6.27.2261.jar"
+hash-format = "sha256"
+hash = "031c12738337da967d477d224cef54058f88d7c037a3c7890045652886b660a7"
+
+[update.modrinth]
+mod-id = "hMlaZH8f"
+version = "FX2sZ99G"

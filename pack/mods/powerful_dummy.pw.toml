@@ -1,0 +1,9 @@
+# Imported version: 21-0.0.10
+name = "Powerful Dummy"
+filename = "powerful_dummy-21-0.0.10.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8876/872/powerful_dummy-21-0.0.10.jar"
+hash-format = "sha256"
+hash = "c77daaa6cfe65c221e3bcb5ebfa78a606cb5a4f647a1de30a4f6ab5302702e10"

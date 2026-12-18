@@ -1,0 +1,13 @@
+# Imported version: 3.0.16
+name = "Create: Trading Floor"
+filename = "trading_floor-3.0.16.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WROfLLvn/versions/K3nIvcWT/trading_floor-3.0.16.jar"
+hash-format = "sha256"
+hash = "f0aacddb1f8f191f13b79c603e52bd49a6d1cb918078d8a3bdcb2621c88b8d40"
+
+[update.modrinth]
+mod-id = "WROfLLvn"
+version = "K3nIvcWT"

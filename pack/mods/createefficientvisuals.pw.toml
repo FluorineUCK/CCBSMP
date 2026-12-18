@@ -1,0 +1,13 @@
+# Imported version: 0.2.0
+name = "Create Efficient Visuals"
+filename = "createefficientvisuals-1.21.1-0.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/iNk9ocsT/versions/7Q4JH5yN/createefficientvisuals-1.21.1-0.2.0.jar"
+hash-format = "sha256"
+hash = "60c9e6fa54ccf8bbea71887f1e6a0d0a2d26fcbc81a8274a4fa8820a2c57f9b4"
+
+[update.modrinth]
+mod-id = "iNk9ocsT"
+version = "7Q4JH5yN"

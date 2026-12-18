@@ -1,0 +1,13 @@
+# Imported version: 0.3.1
+name = "Create: Infinite Railways"
+filename = "create-infinite-railways-0.3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vxjWPILz/versions/ydCa8OFZ/create-infinite-railways-0.3.1.jar"
+hash-format = "sha256"
+hash = "6dfb2f46e7f7a7561a1abfc10392dce93a0d62efab964c3f0ad9832f8fd2b93d"
+
+[update.modrinth]
+mod-id = "vxjWPILz"
+version = "ydCa8OFZ"

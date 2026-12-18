@@ -1,0 +1,13 @@
+# Imported version: 4.0-NEOFORGE-1.21.1
+name = "Starcatcher's Delight"
+filename = "starcatcher_delight-4.0-NEOFORGE-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NCXwQVxD/versions/OZ6csWct/starcatcher_delight-4.0-NEOFORGE-1.21.1.jar"
+hash-format = "sha256"
+hash = "48823f1a80390d02b0dd05fc97459c430b08d82e705d96a028f24bb15ed05879"
+
+[update.modrinth]
+mod-id = "NCXwQVxD"
+version = "OZ6csWct"

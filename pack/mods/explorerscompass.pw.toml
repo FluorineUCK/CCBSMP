@@ -1,0 +1,9 @@
+# Imported version: 1.21.1-3.0.4-neoforge
+name = "Explorer's Compass Edited"
+filename = "[探险者指南针 修改] explorerscompass-edited-1.21.1-3.0.4-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8234/657/explorerscompass-edited-1.21.1-3.0.4-neoforge.jar"
+hash-format = "sha256"
+hash = "48d2850a0203ed57eca871179bcaa817f8aaac6273cf02db73e9ba20bcc5a961"

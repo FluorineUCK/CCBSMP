@@ -1,0 +1,13 @@
+# Imported version: 1.2.0-neoforge+1.21.1-fix
+name = "Kaleidoscope world liquor"
+filename = "[森罗酒馆：世界名酒] kaleidoscope_world_liquor-1.2.0-neoforge+1.21.1-fix.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ePVLCraM/versions/aUPIRrev/kaleidoscope_world_liquor-1.2.0-neoforge%2B1.21.1-fix.jar"
+hash-format = "sha256"
+hash = "fcf447b21c3633b44266f68e9b8dff23155d769653673a3453c792421b4d32d8"
+
+[update.modrinth]
+mod-id = "ePVLCraM"
+version = "aUPIRrev"

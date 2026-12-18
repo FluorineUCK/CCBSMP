@@ -1,0 +1,13 @@
+# Imported version: 0.1.4
+name = "Ponderer Lib"
+filename = "pondererlib-1.21.1-neoforge-0.1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eAIbOexg/versions/Jo5plsee/pondererlib-1.21.1-neoforge-0.1.4.jar"
+hash-format = "sha256"
+hash = "cd24b3b646a8188de4658b3383e16b7e559217bbc23d8b77b12feb7da2306277"
+
+[update.modrinth]
+mod-id = "eAIbOexg"
+version = "Jo5plsee"

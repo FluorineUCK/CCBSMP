@@ -1,0 +1,13 @@
+# Imported version: 1.10.0
+name = "Hands-On Delight"
+filename = "handson_delight-neoforge-1.21.1-1.10.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/akw8BJFr/versions/mpTc6u7q/handson_delight-neoforge-1.21.1-1.10.0.jar"
+hash-format = "sha256"
+hash = "3ce4994aa5fdd5c0e1dc1aa99b08ba4a6753b6b2708b2da9c87e6e51d4b1dcc8"
+
+[update.modrinth]
+mod-id = "akw8BJFr"
+version = "mpTc6u7q"

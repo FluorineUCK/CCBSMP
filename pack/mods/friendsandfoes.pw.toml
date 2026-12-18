@@ -1,0 +1,13 @@
+# Imported version: 5.0.8
+name = "Friends&Foes"
+filename = "[同伴与对手] friendsandfoes-neoforge-5.0.7-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BOCJKD49/versions/bWRbidVc/friendsandfoes-neoforge-5.0.8%2Bmc1.21.1.jar"
+hash-format = "sha256"
+hash = "b7bcbe77c02e6458e458ff6b767d8069bff3cea9fbe56dfdb3f9ec04c99bbe3b"
+
+[update.modrinth]
+mod-id = "BOCJKD49"
+version = "bWRbidVc"

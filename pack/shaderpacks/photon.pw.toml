@@ -1,0 +1,17 @@
+# Imported version: 1.4
+name = "Photon"
+filename = "photon_v1.4.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip"
+hash-format = "sha256"
+hash = "da0929b38f5fd99befaaa8cd141cbf60e1fad05b92d916d0eeeee7c79f86c0fd"
+
+[option]
+optional = true
+default = false
+
+[update.modrinth]
+mod-id = "lLqFfGNs"
+version = "BnGklH5y"

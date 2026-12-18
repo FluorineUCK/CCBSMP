@@ -1,0 +1,9 @@
+# Imported version: 0.20.4-dev+1.21.1-pre68
+name = "HexBundle"
+filename = "hexbundle-0.20.4-dev+1.21.1-pre68.jar"
+side = "both"
+
+[download]
+url = "https://github.com/FluorineUCK/Hex-Casting-NeoForge-1.21.1-Ports/releases/download/neoforge-1.21.1-hexcasting-pre68-bundle-0.20.4/hexbundle-0.20.4-dev%2B1.21.1-pre68.jar"
+hash-format = "sha256"
+hash = "99f1d33e03ce9807f22b9210a95dc8b4484018eb4bca330155d1e3418a8c9a17"

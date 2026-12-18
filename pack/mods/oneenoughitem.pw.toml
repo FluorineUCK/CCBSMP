@@ -1,0 +1,13 @@
+# Imported version: 1.0.10
+name = "OneEnoughItem"
+filename = "OneEnoughItem-neoforge-1.21.1-1.0.10.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9405/255/OneEnoughItem-neoforge-1.21.1-1.0.10.jar"
+hash-format = "sha256"
+hash = "e0597fa6a84ac8aa906904c6d32adcc794e290dc129f829d718120d36becb9e0"
+
+[update.curseforge]
+project-id = 1312660
+file-id = 9405255

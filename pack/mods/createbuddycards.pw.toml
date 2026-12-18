@@ -1,0 +1,13 @@
+# Imported version: 1.21.1-2.0.4
+name = "Create Buddycards"
+filename = "createbuddycards-1.21.1-2.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/58ve0ztE/versions/E0LOl5AQ/createbuddycards-1.21.1-2.0.4.jar"
+hash-format = "sha256"
+hash = "50a2ca8be6d5f289a1a833f822a3824457d4287b60368ac26e7aed9ab36516ff"
+
+[update.modrinth]
+mod-id = "58ve0ztE"
+version = "E0LOl5AQ"

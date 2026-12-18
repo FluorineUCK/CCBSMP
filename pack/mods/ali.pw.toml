@@ -1,0 +1,13 @@
+# Imported version: 2.6.0
+name = "AdvancedLootInfo"
+filename = "[高级战利品信息显示] AdvancedLootInfo-neoforge-1.21.1-2.6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PEPVViac/versions/Lg9nr5Un/AdvancedLootInfo-neoforge-1.21.1-2.6.0.jar"
+hash-format = "sha256"
+hash = "d296d55dc3f206ad841c1da0e0364516a1498a51e089a5aaed2372f5b96bf88e"
+
+[update.modrinth]
+mod-id = "PEPVViac"
+version = "Lg9nr5Un"

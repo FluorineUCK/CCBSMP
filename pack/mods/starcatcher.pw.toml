@@ -1,0 +1,13 @@
+# Imported version: 5.1-NEOFORGE-1.21.1
+name = "Starcatcher"
+filename = "[捕星者] starcatcher-5.1-NEOFORGE-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/h2jXvxNR/versions/ClTMLlSK/starcatcher-5.1-NEOFORGE-1.21.1.jar"
+hash-format = "sha256"
+hash = "88446aedbd952d869c17c17c1f0f66850897404d910aa1d953d768b44db4a2c4"
+
+[update.modrinth]
+mod-id = "h2jXvxNR"
+version = "ClTMLlSK"

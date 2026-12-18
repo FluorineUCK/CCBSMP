@@ -1,0 +1,9 @@
+# Imported version: 0.3.1-release
+name = "Create: Powertrain"
+filename = "createpowertrain-0.3.1-release.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10143/346/createpowertrain-0.3.1-release.jar"
+hash-format = "sha256"
+hash = "e34169069234938b8d0423d7e3425ebf5113999f0354c3e35b72d4dcbdffa80c"

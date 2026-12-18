@@ -1,0 +1,13 @@
+# Imported version: 1.1.2-1.21.1
+name = "JEI++"
+filename = "jei_plus_plus-1.1.2-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/rWvilYPW/versions/oilhQLQJ/jei_plus_plus-1.1.2-1.21.1.jar"
+hash-format = "sha256"
+hash = "600a1c4e6e8841ee28b2fb6a142f3a9b7da6d47fe5a27bc525eacbf0b11d8683"
+
+[update.modrinth]
+mod-id = "rWvilYPW"
+version = "oilhQLQJ"

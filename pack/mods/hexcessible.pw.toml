@@ -1,0 +1,9 @@
+# Imported version: 0.3.2+1.21.1-neoforge-pre68
+name = "Hexcessible"
+filename = "hexcessible-0.3.2+1.21.1-neoforge-pre68.jar"
+side = "client"
+
+[download]
+url = "https://github.com/FluorineUCK/Hexcessible-NeoForge-1.21.1/releases/download/neoforge-1.21.1-hexcasting-pre68/hexcessible-0.3.2%2B1.21.1-neoforge-pre68.jar"
+hash-format = "sha256"
+hash = "2da0d2d0cf26fe2ec73800e8fbf62709a01fc0d2ef8758261367a48a0869b4c3"

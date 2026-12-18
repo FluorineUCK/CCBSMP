@@ -1,0 +1,13 @@
+# Imported version: 1.21.1-2.1.0
+name = "Delightful Buddycards"
+filename = "delightfulbuddycards-1.21.1-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/F9iAh283/versions/RpJkFnsN/delightfulbuddycards-1.21.1-2.1.0.jar"
+hash-format = "sha256"
+hash = "f6ca1383420fd6ba106c92a9506be21b830e9e22b1d49b48165a8e2f388d26c2"
+
+[update.modrinth]
+mod-id = "F9iAh283"
+version = "RpJkFnsN"

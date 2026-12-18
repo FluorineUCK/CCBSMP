@@ -1,0 +1,13 @@
+# Imported version: 0.3.0
+name = "Create: Transit"
+filename = "create-transit-mc1.21.1-0.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TiQAYxVn/versions/bblYDGb4/create-transit-mc1.21.1-0.3.0.jar"
+hash-format = "sha256"
+hash = "5658b71204f9fb2754fdd1e0b144e24e2c2fcab6b49430061dad0c7c49c8f92c"
+
+[update.modrinth]
+mod-id = "TiQAYxVn"
+version = "bblYDGb4"

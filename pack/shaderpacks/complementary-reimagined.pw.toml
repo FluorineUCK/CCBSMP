@@ -1,0 +1,13 @@
+# Imported version: r5.10.1
+name = "Complementary Reimagined"
+filename = "ComplementaryReimagined_r5.10.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip"
+hash-format = "sha256"
+hash = "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928"
+
+[update.modrinth]
+mod-id = "HVnmMxH1"
+version = "fokAwHpM"

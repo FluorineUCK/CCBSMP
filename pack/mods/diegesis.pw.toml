@@ -1,0 +1,13 @@
+# Imported version: 1.0.0-beta.27
+name = "Diegesis"
+filename = "diegesis-neoforge-1.21.1-1.0.0-beta.27.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pyljrXOa/versions/vVPVsSLy/diegesis-neoforge-1.21.1-1.0.0-beta.27.jar"
+hash-format = "sha256"
+hash = "157713eab27c50b8d4b3f556a766165b71551c824dddda9ac8ca8defb41e7556"
+
+[update.modrinth]
+mod-id = "pyljrXOa"
+version = "vVPVsSLy"

@@ -1,0 +1,13 @@
+# Imported version: 1.21.1-1.2.2
+name = "Inline"
+filename = "inline-neoforge-1.21.1-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fin1PX4m/versions/FhE1RJsR/inline-neoforge-1.21.1-1.2.2.jar"
+hash-format = "sha256"
+hash = "694ead6f595f106c5b82fbd8de30816f9f72e9ec5bc4a6c8b754e514bee7be2d"
+
+[update.modrinth]
+mod-id = "fin1PX4m"
+version = "FhE1RJsR"

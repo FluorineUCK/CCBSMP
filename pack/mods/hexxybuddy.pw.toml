@@ -1,0 +1,9 @@
+# Imported version: 1.1.1
+name = "Hexxybuddy"
+filename = "hexxybuddy-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/FluorineUCK/Hexxybuddy/releases/download/v1.1.1/hexxybuddy-1.1.1.jar"
+hash-format = "sha256"
+hash = "9890404f83f555c24bcb83ed7b9858a443c3a55fe5dc1c6544401598a19a9723"

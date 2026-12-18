@@ -1,0 +1,13 @@
+# Imported version: 1.1.5
+name = "OneEnoughBlock"
+filename = "OneEnoughBlock-neoforge-1.21.1-1.1.5.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9405/256/OneEnoughBlock-neoforge-1.21.1-1.1.5.jar"
+hash-format = "sha256"
+hash = "e9154385d8f122721fad3751c15ccbce2791ae27e85b22f8e33d8be01089ae81"
+
+[update.curseforge]
+project-id = 1356867
+file-id = 9405256

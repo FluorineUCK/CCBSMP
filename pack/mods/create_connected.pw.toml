@@ -1,0 +1,13 @@
+# Imported version: 1.3.4-mc1.21.1
+name = "Create: Connected"
+filename = "[机械动力：创意传动] create_connected-1.3.4-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Vg5TIO6d/versions/nu0SRAzo/create_connected-1.3.4-mc1.21.1.jar"
+hash-format = "sha256"
+hash = "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe"
+
+[update.modrinth]
+mod-id = "Vg5TIO6d"
+version = "nu0SRAzo"

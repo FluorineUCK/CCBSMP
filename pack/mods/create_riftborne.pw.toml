@@ -1,0 +1,9 @@
+# Imported version: 1.0.0-beta.6
+name = "Create Riftborne"
+filename = "create-riftborne-1.21.1-1.0.0-beta.6.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9707/396/create-riftborne-1.21.1-1.0.0-beta.6.jar"
+hash-format = "sha256"
+hash = "5c441671aa09479f6de30136557c9b1b4d838245a05b8e5f9a3bf0c4c44f3232"

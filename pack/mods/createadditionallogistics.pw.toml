@@ -1,0 +1,13 @@
+# Imported version: 1.4.5
+name = "Create: Additional Logistics"
+filename = "[机械动力：物流附加] createadditionallogistics-1.21.1-1.4.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CZaz7aje/versions/soesZiME/createadditionallogistics-1.21.1-1.4.5.jar"
+hash-format = "sha256"
+hash = "f7bf95504c3bf293464b883c989354dd643d559de5bfcad4a23fed4144592d6a"
+
+[update.modrinth]
+mod-id = "CZaz7aje"
+version = "soesZiME"

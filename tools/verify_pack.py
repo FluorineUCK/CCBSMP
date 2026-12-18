@@ -7,6 +7,8 @@ import re
 import tomllib
 from pathlib import Path
 
+from catalog import catalog
+
 ROOT = Path(__file__).resolve().parents[1]
 PACK = ROOT / "pack"
 SERVER = ROOT / "deploy/server"
@@ -70,6 +72,7 @@ def main():
     parser.add_argument("--refresh", action="store_true", help="rebuild the two packwiz hashes/index files")
     args = parser.parse_args()
     count = patches()
+    downloads = catalog()
     files = inventory()
     index, pack = PACK / "index.toml", PACK / "pack.toml"
     if args.refresh:
@@ -87,7 +90,8 @@ def main():
     data = tomllib.loads(index.read_text("utf8"))
     check(data["hash-format"] == "sha256" and sorted(data["files"], key=lambda r:r["file"])
           == sorted(files, key=lambda r:r["file"]), "index.toml: missing, changed or stale files")
-    print(f"Verified {len(files)} indexed files and {count} Hotai patches across both sides")
+    print(f"Verified {len(files)} indexed files, {downloads} download references "
+          f"and {count} Hotai patches across both sides")
 
 
 if __name__ == "__main__":

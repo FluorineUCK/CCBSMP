@@ -1,0 +1,13 @@
+# Imported version: 4.1
+name = "Species"
+filename = "species-4.1_1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/s5d4P01r/versions/pNcMJgD7/species-4.1_1.21.1.jar"
+hash-format = "sha256"
+hash = "a1e8264a9f6a428241c7c5bf8bd368233217101f13d6d4b24a8be15585960a2c"
+
+[update.modrinth]
+mod-id = "s5d4P01r"
+version = "pNcMJgD7"

@@ -1,0 +1,13 @@
+# Imported version: 0.7.3
+name = "MezzConfig"
+filename = "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/20M07wi0/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar"
+hash-format = "sha256"
+hash = "8bf3d278444d1ebaec4891a88c05fac96c3b87dad15b118feaa62a45b924ca21"
+
+[update.modrinth]
+mod-id = "7tEfOcA7"
+version = "20M07wi0"

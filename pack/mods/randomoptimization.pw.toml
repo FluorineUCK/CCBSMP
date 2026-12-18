@@ -1,0 +1,13 @@
+# Imported version: 1.8.0
+name = "Random Optimization"
+filename = "randomoptimization-1.8.0-all-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Mjoo9rPv/versions/aRPtsQMt/randomoptimization-1.8.0-all-1.21.1.jar"
+hash-format = "sha256"
+hash = "eef1853c3194fc7724a4b734d85f334b65a47d77448e8bedff5867f2377c0901"
+
+[update.modrinth]
+mod-id = "Mjoo9rPv"
+version = "aRPtsQMt"

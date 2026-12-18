@@ -1,0 +1,13 @@
+# Imported version: 1.21.1-1.0.23
+name = "Trade Cycling"
+filename = "trade-cycling-neoforge-1.21.1-1.0.23.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qpPoAL6m/versions/9dxmi65z/trade-cycling-neoforge-1.21.1-1.0.23.jar"
+hash-format = "sha256"
+hash = "c2a407326ccfeaa06f1f6424a48e1bca391754edc77dc76a0ba2c8ace5158c93"
+
+[update.modrinth]
+mod-id = "qpPoAL6m"
+version = "9dxmi65z"

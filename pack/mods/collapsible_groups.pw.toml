@@ -1,0 +1,9 @@
+# Imported version: 2.0.0-beta6
+name = "Collapsible Groups"
+filename = "collapsible_groups-neoforge-1.21.1-2.0.0-beta6.jar"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9409/182/collapsible_groups-neoforge-1.21.1-2.0.0-beta6.jar"
+hash-format = "sha256"
+hash = "6f6b4a1eed7874b46cfa01dd8185b63ba1f6909e2ac72d1e4346721d2f7ccc2e"

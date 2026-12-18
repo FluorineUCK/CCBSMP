@@ -1,0 +1,9 @@
+# Imported version: 0.9.0-pre68
+name = "HexDebug"
+filename = "hexdebug-neoforge-0.9.0-pre68+1.21.1-SNAPSHOT.jar"
+side = "both"
+
+[download]
+url = "https://github.com/FluorineUCK/HexDebug-NeoForge-1.21.1/releases/download/neoforge-1.21.1-hexcasting-pre68/hexdebug-neoforge-0.9.0-pre68%2B1.21.1-SNAPSHOT.jar"
+hash-format = "sha256"
+hash = "ff153e6bd02750e961d46bf482adb29c6acbb9f1d19c527622871b46ba2c6757"

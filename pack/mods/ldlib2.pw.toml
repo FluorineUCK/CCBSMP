@@ -1,0 +1,13 @@
+# Imported version: 2.2.50
+name = "LowDragLib2"
+filename = "ldlib2-neoforge-1.21.1-2.2.50-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/B1CBVXHX/versions/5LOsppvC/ldlib2-neoforge-1.21.1-2.2.50-all.jar"
+hash-format = "sha256"
+hash = "dd1e4a101958eb92e6911b89d3277715e6f5c73bf02a08a50d9cda5f6a6ac1a2"
+
+[update.modrinth]
+mod-id = "B1CBVXHX"
+version = "5LOsppvC"

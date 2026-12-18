@@ -1,0 +1,13 @@
+# Imported version: 2.1.1
+name = "Chimes"
+filename = "Chimes-v2.1.1-1.21.1-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mjGOuygR/versions/KIYfGvje/Chimes-v2.1.1-1.21.1-NeoForge.jar"
+hash-format = "sha256"
+hash = "83b83b60bb40f34b2422d785ca40e287eacb31a1fc3a4f9564ee9e7c3dcc283b"
+
+[update.modrinth]
+mod-id = "mjGOuygR"
+version = "KIYfGvje"

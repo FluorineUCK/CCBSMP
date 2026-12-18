@@ -1,0 +1,13 @@
+# Imported version: 1.21.1-93-NEOFORGE
+name = "Patchouli"
+filename = "Patchouli-1.21.1-93-NEOFORGE.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nU0bVIaL/versions/BIogJv2D/Patchouli-1.21.1-93-NEOFORGE.jar"
+hash-format = "sha256"
+hash = "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993"
+
+[update.modrinth]
+mod-id = "nU0bVIaL"
+version = "BIogJv2D"

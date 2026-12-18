@@ -1,0 +1,13 @@
+# Imported version: 1.21.1-1.2.0
+name = "Iron's Arms 'n Artifice"
+filename = "irons_artifice-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yOy4oSzi/versions/ulTMIOdu/irons_artifice-1.21.1-1.2.0.jar"
+hash-format = "sha256"
+hash = "cb964bd83e283d5889a9f12ab93ed192104a35361997908764ca6f091a84f41a"
+
+[update.modrinth]
+mod-id = "yOy4oSzi"
+version = "ulTMIOdu"

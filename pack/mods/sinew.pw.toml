@@ -1,0 +1,13 @@
+# Imported version: 1.5.0
+name = "Sinew"
+filename = "Sinew-1.21.1-1.5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iBgzSrdT/versions/NZXl7ibT/Sinew-1.21.1-1.5.0.jar"
+hash-format = "sha256"
+hash = "638a7e8d40ce82764b055f167c8e1a4a95713c77c3eccedecf0f2c7982e77ea6"
+
+[update.modrinth]
+mod-id = "iBgzSrdT"
+version = "NZXl7ibT"

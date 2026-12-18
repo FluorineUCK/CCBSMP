@@ -1,0 +1,9 @@
+# Imported version: 1.1.0
+name = "CreateJS"
+filename = "createjs-1.21.1-neoforge-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10268/736/createjs-1.21.1-neoforge-1.1.0.jar"
+hash-format = "sha256"
+hash = "979e6d16eaa6fd004604d7f2150b72a0f9ba23ce87e0b0d077e31918674f33f1"

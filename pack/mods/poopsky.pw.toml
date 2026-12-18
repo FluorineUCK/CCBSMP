@@ -1,0 +1,13 @@
+# Imported version: 2.2+NeoForge1.21.1-Hotfix2
+name = "PoopSky"
+filename = "[空中厕所] poopsky-2.2+NeoForge1.21.1-Hotfix2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/78EYx2mh/versions/CEa86OFf/poopsky-2.2%2BNeoForge1.21.1-Hotfix2.jar"
+hash-format = "sha256"
+hash = "f80f7e0d9135cd9a1d309c6f5e8cd4687dcf14a89a60fe3358db66f34d930390"
+
+[update.modrinth]
+mod-id = "78EYx2mh"
+version = "CEa86OFf"

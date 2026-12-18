@@ -1,0 +1,13 @@
+# Imported version: 1.2.0
+name = "Always Shield"
+filename = "AlwaysShield-1.2.0+mc1.21.1-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/f5J5N4a3/versions/RlBJJ9Gf/AlwaysShield-1.2.0%2Bmc1.21.1-NeoForge.jar"
+hash-format = "sha256"
+hash = "6a2987ad8d8f52fd2baccfd0e69266116ce456157b9f9382b77aa1f20d3341b4"
+
+[update.modrinth]
+mod-id = "f5J5N4a3"
+version = "RlBJJ9Gf"

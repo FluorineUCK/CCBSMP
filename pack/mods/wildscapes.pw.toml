@@ -1,0 +1,9 @@
+# Imported version: 1.0.3
+name = "Wildscapes"
+filename = "wildscapes-neoforge-1.21.1-1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9732/722/wildscapes-neoforge-1.21.1-1.0.3.jar"
+hash-format = "sha256"
+hash = "837e557c6d5e8d0728b1b4b104747cf770c9bdcaae5651d2010e5aed4ed9010d"

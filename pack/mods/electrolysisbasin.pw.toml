@@ -1,0 +1,9 @@
+# Imported version: 0.3.3
+name = "Create Electrolysis Basin"
+filename = "electrolysisbasin-0.3.3.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10298/525/electrolysisbasin-0.3.3.jar"
+hash-format = "sha256"
+hash = "73584a167bd162887945752bc8c43715f23ceb2b08b8b50790493d875c6cfb81"

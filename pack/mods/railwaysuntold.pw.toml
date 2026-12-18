@@ -1,0 +1,9 @@
+# Imported version: 1.2.2
+name = "Railways Untold"
+filename = "railwaysuntold-1.21.1-neoforge-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8755/353/railwaysuntold-1.21.1-neoforge-1.2.2.jar"
+hash-format = "sha256"
+hash = "91ed2c9c3c120e341be9b39cd9665ac3dc8ea1521d609f4e4f3c5632e884e82a"

@@ -1,0 +1,13 @@
+# Imported version: 1.3.2
+name = "DirectAuth"
+filename = "directauth-neoforge-1.21.1-1.3.2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/JpIrtAMW/versions/XGoM3tuK/directauth-neoforge-1.21.1-1.3.2.jar"
+hash-format = "sha256"
+hash = "6a8dcb29a2ee96720d1510e00bf4077c528e7e3011de0fd5c27b6be5d52cda2f"
+
+[update.modrinth]
+mod-id = "JpIrtAMW"
+version = "XGoM3tuK"

@@ -1,0 +1,13 @@
+# Imported version: 0.0.1-alpha
+name = "SophisticatedFix"
+filename = "sophisticatedfix-0.0.1-alpha.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/X62RCnlU/versions/G87TVBVo/sophisticatedfix-0.0.1-alpha.jar"
+hash-format = "sha256"
+hash = "9fb40972f6f16bddf39e8bbe965b4db85915bbc675eb0755c7f432a358e4442e"
+
+[update.modrinth]
+mod-id = "X62RCnlU"
+version = "G87TVBVo"

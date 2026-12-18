@@ -1,0 +1,13 @@
+# Imported version: 5.0.0
+name = "Just Enough Characters"
+filename = "[通用拼音搜索] jecharacters-1.21.1-neoforge-5.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/I7k4B65h/versions/o2H7iu8M/jecharacters-1.21.1-neoforge-5.0.0.jar"
+hash-format = "sha256"
+hash = "d9185732eef8b7ca56cd6dc1f022a6ad153b1ae1874abd63162e698c9e99dc9e"
+
+[update.modrinth]
+mod-id = "I7k4B65h"
+version = "o2H7iu8M"

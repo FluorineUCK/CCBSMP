@@ -1,0 +1,13 @@
+# Imported version: 3WMwR0Mh
+name = "Create: Sophisticated Backpacks"
+filename = "CreateSophBackpacks.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/srJbhHkf/versions/3WMwR0Mh/CreateSophBackpacks.zip"
+hash-format = "sha256"
+hash = "cb63a5a33c142ce588f1df020c7d4615f57f0e312064e03d4e7901060803905d"
+
+[update.modrinth]
+mod-id = "srJbhHkf"
+version = "3WMwR0Mh"

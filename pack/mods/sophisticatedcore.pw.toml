@@ -1,0 +1,13 @@
+# Imported version: 1.5.49
+name = "Sophisticated Core"
+filename = "sophisticatedcore-1.21.1-1.5.49.2524.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nmoqTijg/versions/SK3rLYCp/sophisticatedcore-1.21.1-1.5.49.2524.jar"
+hash-format = "sha256"
+hash = "cdaa3d6e62ed490c3ae8ec517cb4f1cd194d2d5b2bdb0e1cfc9c7ae69a027688"
+
+[update.modrinth]
+mod-id = "nmoqTijg"
+version = "SK3rLYCp"

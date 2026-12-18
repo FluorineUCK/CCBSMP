@@ -1,0 +1,13 @@
+# Imported version: 1.0.1
+name = "Always Eat"
+filename = "always_eat-neoforge-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yasvseig/versions/eDTmxuzw/always_eat-neoforge-1.0.1.jar"
+hash-format = "sha256"
+hash = "a56085dfaa965beed3a3ae8c5eeebdd03a38bad8fa9e97c8b5b5c05a917f89c6"
+
+[update.modrinth]
+mod-id = "yasvseig"
+version = "eDTmxuzw"

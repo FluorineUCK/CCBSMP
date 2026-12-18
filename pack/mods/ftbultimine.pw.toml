@@ -1,0 +1,9 @@
+# Imported version: 2101.1.16
+name = "FTB Ultimine"
+filename = "[连锁破坏] ftb-ultimine-neoforge-2101.1.16.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10133/110/ftb-ultimine-neoforge-2101.1.16.jar"
+hash-format = "sha256"
+hash = "efb0a8cd90f09fa7b6681d85ef700106643fd195247bd89708370167d464aef4"

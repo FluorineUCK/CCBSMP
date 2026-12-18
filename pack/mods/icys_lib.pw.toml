@@ -1,0 +1,9 @@
+# Imported version: 1.1.0
+name = "Icy's Lib"
+filename = "icys_lib-neoforge-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9509/844/icys_lib-neoforge-1.21.1-1.1.0.jar"
+hash-format = "sha256"
+hash = "927e156355798e9dc5ad6cd5545b3503cb03fc5e767b8847249c3dd2b83d6f9c"

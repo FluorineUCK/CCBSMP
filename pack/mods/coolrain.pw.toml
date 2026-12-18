@@ -1,0 +1,9 @@
+# Imported version: 1.1.0
+name = "Cool Rain"
+filename = "coolrain-1.1.0-1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6196/244/coolrain-1.1.0-1.21.1-neoforge.jar"
+hash-format = "sha256"
+hash = "b2b522c98e24630c069602d8650c1eb74a78c043da5ffa77b46594b208d64799"

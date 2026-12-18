@@ -1,0 +1,13 @@
+# Imported version: 1.0.4
+name = "Create Phantom"
+filename = "[机械动力：幻翼物流] createphantom-1.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/T3CecRuS/versions/OHDKzGaf/createphantom-1.0.4.jar"
+hash-format = "sha256"
+hash = "6c2f0513709102a35aaad8399ae06fc7ccb595e2f204ce7d3764360df84f231d"
+
+[update.modrinth]
+mod-id = "T3CecRuS"
+version = "OHDKzGaf"

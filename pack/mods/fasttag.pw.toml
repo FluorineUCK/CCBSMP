@@ -1,0 +1,9 @@
+# Imported version: 1.21.1-26.1-neoforge
+name = "Fast Tag"
+filename = "fasttag-1.21.1-26.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8097/517/fasttag-1.21.1-26.1-neoforge.jar"
+hash-format = "sha256"
+hash = "25c5ccb26f7666441a0d60b33ab88a97bfc7d0c5d858d951774308f0d44f706f"

@@ -1,0 +1,13 @@
+# Imported version: 1.0.2
+name = "Efficient Hashing"
+filename = "efficient_hashing-neoforge-1.0.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zEcqovh2/versions/mTdcE3NX/efficient_hashing-neoforge-1.0.2%2B1.21.1.jar"
+hash-format = "sha256"
+hash = "910c47be7762405772f830ff183fcae6f43d87f582b8f96f56767d2db63284b2"
+
+[update.modrinth]
+mod-id = "zEcqovh2"
+version = "mTdcE3NX"

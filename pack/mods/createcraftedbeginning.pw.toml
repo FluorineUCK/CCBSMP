@@ -1,0 +1,9 @@
+# Imported version: 0.2.1
+name = "Create Crafted Beginning"
+filename = "createcraftedbeginning-0.2.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10323/197/createcraftedbeginning-0.2.1.jar"
+hash-format = "sha256"
+hash = "93a0720cc05c894ee2d74d21314db9716741407faee0e53ce66068c77d9f09f8"
