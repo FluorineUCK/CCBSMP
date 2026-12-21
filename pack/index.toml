@@ -2213,8 +2213,9 @@ hash = "4c369cbe83f8c149b827e93419a168ab2a06ed1c3e428367c4d0adfbc4fcbd36"
 metafile = true
 
 [[files]]
-file = "mods/vanillin-neoforge-1.21.1-1.1.3-local.jar"
-hash = "88eadd068f6d81787721a0db3b6127ba28f9f60971dfbdde401f467c9c2c7905"
+file = "mods/vanillin.pw.toml"
+hash = "a4c8cd4eeede9c044670db999de6f59c591a247fbaa83dbf02e7cb9310ce7b52"
+metafile = true
 
 [[files]]
 file = "mods/villagesandpillages.pw.toml"
