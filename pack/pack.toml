@@ -1,11 +1,11 @@
 name = "CCBSMP · 二周目"
-version = "2.2.0"
+version = "2.2.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e5195802ab69a6fba66b0b3d5139f74a9c5a90d5e1ce4ac93c5a5d13568407dd"
+hash = "5c71ef14202739ef45717f29d73efdb662535de70a683328a122e4789cd30d36"
 
 [versions]
 minecraft = "1.21.1"

@@ -1,6 +1,31 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/modernfix-mixins.properties"
+hash = "d5cdbf28e513bee81e1c13db0000922dd0008778fa97021c2ed54de18b881545"
+metafile = false
+
+[[files]]
+file = "config/vanillin-client.toml"
+hash = "a33b0eb63bd35796a280fe33c915a03ea054fffcb351fb87a78f17bfba90c4c9"
+metafile = false
+
+[[files]]
+file = "configureddefaults/options.txt"
+hash = "68be915621cff77fef30b91a8acaa2378d4f4b90fde730867af371c680f35d58"
+metafile = false
+
+[[files]]
+file = "configureddefaults/README.md"
+hash = "7d856d3f9655abc661ac67b450a0c956bbf80323786b407301fbdca02d2c5b8b"
+metafile = false
+
+[[files]]
+file = "configureddefaults/servers.dat"
+hash = "2b95ffa963f2b461317c458daca9941129811a9186c3110c41a676aaf827e7e6"
+metafile = false
+
+[[files]]
 file = "hotai/com/aelux/buddybattles/client/BattleScreen.badiff"
 hash = "9f660d08c927dacb3fdb0964c51d803901a65463a763515e8fa74b4e879cd99f"
 metafile = false
@@ -1641,6 +1666,11 @@ hash = "759c407f86719f5c9fa57bc2f871688a10a2b73ca1140e2aaa694bba5b611c7f"
 metafile = true
 
 [[files]]
+file = "mods/configureddefaults.pw.toml"
+hash = "592e34906472b15d0d7113083705cf0d4fb68205574515bdf76975c2fab4c785"
+metafile = true
+
+[[files]]
 file = "mods/coolrain.pw.toml"
 hash = "15afdf22d38812a834d4ece73c0616da79e98a4d7596a8011089d0573a8e8e35"
 metafile = true
@@ -2008,6 +2038,11 @@ metafile = true
 [[files]]
 file = "mods/icys_lib.pw.toml"
 hash = "999b4278be62b4404b40d9a5c4c4e17ed1615519281fea0358355224e5871510"
+metafile = true
+
+[[files]]
+file = "mods/imblocker.pw.toml"
+hash = "d2c30718691057cae185636d82db77c9cc7c6154a4964fd5ff9bda6c0c594a4c"
 metafile = true
 
 [[files]]
@@ -2466,6 +2501,11 @@ hash = "4c369cbe83f8c149b827e93419a168ab2a06ed1c3e428367c4d0adfbc4fcbd36"
 metafile = true
 
 [[files]]
+file = "mods/vanillin.pw.toml"
+hash = "139b5a09cb20527f99758868c92491a5c25f513dffd16dba77032f7f9eeca4d5"
+metafile = true
+
+[[files]]
 file = "mods/villagesandpillages.pw.toml"
 hash = "ccbf031cd042141bd92cb7daac8e635374464521acfe6391105330cd3e1ba6a8"
 metafile = true
@@ -2478,6 +2518,11 @@ metafile = true
 [[files]]
 file = "mods/visibletraders.pw.toml"
 hash = "7586ab0f98eab9b7e0c9a009a7a2215714d4a035039bfb5b8fce1991c5560306"
+metafile = true
+
+[[files]]
+file = "mods/visual_keybinder.pw.toml"
+hash = "87fc7d589a2cb9a51bc425ed8d213ddacbc4e29e504d7d4956c43c5bd9c818bc"
 metafile = true
 
 [[files]]
