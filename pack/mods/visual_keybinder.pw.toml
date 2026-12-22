@@ -1,0 +1,13 @@
+# Imported version: 1.21.1 - 0.1.13-neoforge
+name = "Raw's Visual Keybinder"
+filename = "visual_keybinder-1.21.1-0.1.13-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8055/151/visual_keybinder-1.21.1-0.1.13-neoforge.jar"
+hash-format = "sha256"
+hash = "e6d5e7deb72c16fecb46e49d5fd03949ae58b4a0b34fa1279bd94b36fbf0c167"
+
+[update.curseforge]
+project-id = 1020759
+file-id = 8055151

@@ -21,7 +21,7 @@
 | [Photon](<https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip>) | `1.4` | `photon_v1.4.zip` | 可选，默认不装 |
 | Helian MMCO · Sundial Lite edit | `1.4.0` | `Helian-MMCO-v1.4.0-Sundial-Lite-edit.zip` | 本地修改，不分发 |
 
-## 双端模组（182）
+## 双端模组（183）
 
 | 名称 | 版本或文件标识 | 文件名 | 来源 |
 | --- | --- | --- | --- |
@@ -45,6 +45,7 @@
 | [ClientSort](<https://cdn.modrinth.com/data/K0AkAin6/versions/2c4hM8Ut/clientsort-neoforge-3.89.2%2B1.21.1.jar>) | `3.89.2` | `clientsort-neoforge-3.89.2+1.21.1.jar` | 原始直链 |
 | [Cloth Config v15 API](<https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar>) | `15.0.140` | `cloth-config-15.0.140-neoforge.jar` | 原始直链 |
 | [Clumps](<https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar>) | `19.0.0.1` | `Clumps-neoforge-1.21.1-19.0.0.1.jar` | 原始直链 |
+| [Configured Defaults](<https://cdn.modrinth.com/data/SISoSFPP/versions/HJxTPhTM/ConfiguredDefaults-v21.1.3-1.21.1-NeoForge.jar>) | `21.1.3` | `ConfiguredDefaults-v21.1.3-1.21.1-NeoForge.jar` | 原始直链 |
 | [Creat Aeronautics Structures](<https://cdn.modrinth.com/data/aX7eWKKb/versions/GgCMtS4V/cr_aero_structures.jar>) | `1.1.0-Beta-3.1` | `cr_aero_structures.jar` | 原始直链 |
 | [Create](<https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar>) | `6.0.10` | `create-1.21.1-6.0.10.jar` | 原始直链 |
 | [Create Aeronautics](<https://cdn.modrinth.com/data/oWaK0Q19/versions/demX2roU/create-aeronautics-bundled-1.21.1-1.3.3.jar>) | `1.3.3` | `create-aeronautics-bundled-1.21.1-1.3.3.jar` | 原始直链 |
@@ -208,7 +209,7 @@
 | [YUNG's Extras](<https://cdn.modrinth.com/data/ZYgyPyfq/versions/N2EpMhR7/YungsExtras-1.21.1-NeoForge-5.1.1.jar>) | `1.21.1-NeoForge-5.1.1` | `YungsExtras-1.21.1-NeoForge-5.1.1.jar` | 原始直链 |
 | [ZstdNet](<https://mediafilez.forgecdn.net/files/9044/611/zstdnet-1.21.1-neoforge-1.5.0.jar>) | `1.5.0` | `zstdnet-1.21.1-neoforge-1.5.0.jar` | 原始直链 |
 
-## 仅客户端模组（34）
+## 仅客户端模组（37）
 
 | 名称 | 版本或文件标识 | 文件名 | 来源 |
 | --- | --- | --- | --- |
@@ -230,6 +231,7 @@
 | [Hands-On Vanilla](<https://cdn.modrinth.com/data/vXV0SE04/versions/WMui3nkn/handson_vanilla-neoforge-1.21.1-1.4.1.jar>) | `1.4.1` | `handson_vanilla-neoforge-1.21.1-1.4.1.jar` | 原始直链 |
 | [Hexcessible](<https://github.com/FluorineUCK/Hexcessible-NeoForge-1.21.1/releases/download/neoforge-1.21.1-hexcasting-pre68/hexcessible-0.3.2%2B1.21.1-neoforge-pre68.jar>) | `0.3.2+1.21.1-neoforge-pre68` | `hexcessible-0.3.2+1.21.1-neoforge-pre68.jar` | 原始直链 |
 | [I18nUpdateMod](<https://cdn.modrinth.com/data/PWERr14M/versions/EsMILcyc/I18nUpdateMod-3.8.0-all.jar>) | `3.8.0` | `[自动汉化更新] I18nUpdateMod-3.8.0-all.jar` | 原始直链 |
+| [IMBlocker](<https://cdn.modrinth.com/data/WMDesFsZ/versions/8WsuiiAC/IMBlocker-5.6.3-neoforge%2B1.20.6-1.21.8.jar>) | `5.6.3` | `IMBlocker-5.6.3-neoforge+1.20.6-1.21.8.jar` | 原始直链 |
 | [ImmediatelyFast](<https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar>) | `1.6.15+1.21.1` | `ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar` | 原始直链 |
 | [Iris](<https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar>) | `1.8.14-beta.1+mc1.21.1` | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` | 原始直链 |
 | [JEI++](<https://cdn.modrinth.com/data/rWvilYPW/versions/oilhQLQJ/jei_plus_plus-1.1.2-1.21.1.jar>) | `1.1.2-1.21.1` | `jei_plus_plus-1.1.2-1.21.1.jar` | 原始直链 |
@@ -237,11 +239,13 @@
 | [More Culling](<https://cdn.modrinth.com/data/51shyZVL/versions/ucyxnpWe/moreculling-neoforge-1.21.1-1.0.11.jar>) | `1.0.11` | `moreculling-neoforge-1.21.1-1.0.11.jar` | 原始直链 |
 | [Mouse Tweaks](<https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar>) | `2.26.1` | `[鼠标手势] MouseTweaks-neoforge-mc1.21-2.26.1.jar` | 原始直链 |
 | [Obscure Tooltips](<https://cdn.modrinth.com/data/5vetjDBY/versions/Yo2oNdw1/obscure_tooltips-neoforge-1.21.1-4.2.5.jar>) | `4.2.5` | `obscure_tooltips-neoforge-1.21.1-4.2.5.jar` | 原始直链 |
+| [Raw's Visual Keybinder](<https://mediafilez.forgecdn.net/files/8055/151/visual_keybinder-1.21.1-0.1.13-neoforge.jar>) | `1.21.1 - 0.1.13-neoforge` | `visual_keybinder-1.21.1-0.1.13-neoforge.jar` | 原始直链 |
 | [Sable: Cool Rain](<https://cdn.modrinth.com/data/nUwwB5kx/versions/3KLMffqk/sable-cool-rain-1.0.1%2B1.21.1%2Bneoforge.jar>) | `1.0.1+1.21.1+neoforge` | `sable-cool-rain-1.0.1+1.21.1+neoforge.jar` | 原始直链 |
 | [SaveMyRecipeBook](<https://mediafilez.forgecdn.net/files/8164/806/smrb-1.0.0.jar>) | `1.0.0` | `[救救我的配方书] smrb-1.0.0.jar` | 原始直链 |
 | [Sodium](<https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar>) | `0.8.13+mc1.21.1` | `[钠] sodium-neoforge-0.8.13+mc1.21.1.jar` | 原始直链 |
 | [Sodium Extra](<https://cdn.modrinth.com/data/PtjYWJkn/versions/T819dLGI/sodium-extra-neoforge-0.9.5%2Bmc1.21.1.jar>) | `0.9.5+mc1.21.1` | `[钠 · 扩展] sodium-extra-neoforge-0.9.5+mc1.21.1.jar` | 原始直链 |
 | [Swaying Garden](<https://mediafilez.forgecdn.net/files/6936/17/swaying_garden-1.21.1-neoforge-1.1.2.1.jar>) | `1.1.2.1` | `swaying_garden-1.21.1-neoforge-1.1.2.1.jar` | 原始直链 |
+| [Vanillin](<https://github.com/milan-a11y/Flywheel/releases/download/mc1.21.1/v1.0.6/vanillin-neoforge-1.21.1-1.1.3-local.jar>) | `1.1.3` | `vanillin-neoforge-1.21.1-1.1.3-local.jar` | 原始直链 |
 | [Visible Traders](<https://cdn.modrinth.com/data/AhllI99f/versions/OXoi6R1p/visibletraders-0.0.7.1.jar>) | `0.0.7.1` | `visibletraders-0.0.7.1.jar` | 原始直链 |
 | [Xaero's Minimap](<https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar>) | `26.6.0` | `[Xaero的小地图] xaerominimap-neoforge-1.21.1-26.6.0.jar` | 原始直链 |
 | [Xaero's World Map](<https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar>) | `1.47.0` | `[Xaero的世界地图] xaeroworldmap-neoforge-1.21.1-1.47.0.jar` | 原始直链 |
