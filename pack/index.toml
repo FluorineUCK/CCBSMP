@@ -21,11 +21,6 @@ hash = "7d856d3f9655abc661ac67b450a0c956bbf80323786b407301fbdca02d2c5b8b"
 metafile = false
 
 [[files]]
-file = "configureddefaults/servers.dat"
-hash = "2b95ffa963f2b461317c458daca9941129811a9186c3110c41a676aaf827e7e6"
-metafile = false
-
-[[files]]
 file = "hotai/com/aelux/buddybattles/client/BattleScreen.badiff"
 hash = "9f660d08c927dacb3fdb0964c51d803901a65463a763515e8fa74b4e879cd99f"
 metafile = false
