@@ -41,8 +41,11 @@ tools/
   resources.lock.json           # 资源包和光影清单
   catalog.py                    # 生成下载引用及可读列表
   verify_pack.py                # 校验文件、补丁和索引
+  build_mrpack.py               # packwiz 项目 → mrpack
+  version_to_packwiz.py         # 本地实例 → packwiz / mrpack
 docs/
   catalog.md                    # 模组、资源包和光影列表
+  packaging.md                  # 打包命令、来源和校验规则
   management/                   # 维护资料和卡牌文案
 CHANGELOG.md
 README.md
@@ -85,6 +88,7 @@ v2.2 客户端 216 个 JAR，正式服 184 个，其中 182 个相同。按文�
 
 - [模组清单](tools/test-mods.lock.json)记录 Test 与专服的并集；[正式服基线](deploy/production-mods.lock.json)按文件名和 SHA-256 校验专服子集。禁用文件不计入。
 - [资源与光影清单](tools/resources.lock.json)含 4 个外部资源包和 3 款光影。默认使用 Complementary Reimagined；Photon 是 Test 新增的可选项，默认不下载。Helian 本地编辑版只记录指纹。
+- [打包与实例转换](docs/packaging.md)：两个入口均由 packwiz 导出 mrpack，不改写源项目或游戏实例。
 - [mods](pack/mods)、[resourcepacks](pack/resourcepacks)、[shaderpacks](pack/shaderpacks) 只存有来源的 packwiz 下载引用，不存本体。没有匹配直链的文件不生成引用：[交易模组](tools/villager-currency)需自行构建，Voxy 需提供与专服锁定哈希一致的版本，汉化资源包由 I18nUpdateMod 生成，Helian 不分发。自动更新后的汉化包可能与本次快照不同。
 
 ## 本地校验
