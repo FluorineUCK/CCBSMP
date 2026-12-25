@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["createrancher_joists","vanilla","generated/fragmentum_layer","mod_resources","file/Minecraft-Mod-Language-Modpack-Converted-1.21.1.zip","file/CreateSophBackpacks.zip","file/CreateSophiStorage.zip","file/create_mcGUI_v2.14.0.zip","obscure_tooltips/packs/vibrant_tooltips"]
+resourcePacks:["createrancher_joists","vanilla","generated/fragmentum_layer","mod_resources","file/Minecraft-Mod-Language-Modpack-Converted-1.21.1.zip","file/CreateSophBackpacks.zip","file/CreateSophiStorage.zip","file/create_mcGUI_v2.15.0.zip","obscure_tooltips/packs/vibrant_tooltips"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:zh_cn

@@ -11,7 +11,7 @@
 | Minecraft Mod Language Modpack (Converted) | `1.21.1` | `Minecraft-Mod-Language-Modpack-Converted-1.21.1.zip` | 自动汉化生成 |
 | [Create: Sophisticated Backpacks](<https://cdn.modrinth.com/data/srJbhHkf/versions/3WMwR0Mh/CreateSophBackpacks.zip>) | `3WMwR0Mh` | `CreateSophBackpacks.zip` | 原始直链 |
 | [Create: Sophisticated Storage](<https://mediafilez.forgecdn.net/files/7707/570/CreateSophiStorage.zip>) | `CF 7707570` | `CreateSophiStorage.zip` | 原始直链 |
-| [Create mcGUI](<https://mediafilez.forgecdn.net/files/10172/87/create_mcGUI_v2.14.0.zip>) | `2.14.0` | `create_mcGUI_v2.14.0.zip` | 原始直链 |
+| [Create mcGUI](<https://mediafilez.forgecdn.net/files/10479/685/create_mcGUI_v2.15.0.zip>) | `2.15.0` | `create_mcGUI_v2.15.0.zip` | 原始直链 |
 
 ## 光影（3）
 

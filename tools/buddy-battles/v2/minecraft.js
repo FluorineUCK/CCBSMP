@@ -78,7 +78,10 @@ var bb2SendView=function(p,v){p.sendData('ccbsmp_bb2_view',{json:JSON.stringify(
       if(!m.proxies[i].hexxybuddyProxyValid())return false
     return true
   }
-  ServerEvents.tick(function(){
+  ServerEvents.tick(function(e){
+    // /reload replaces network handlers but never fires ServerEvents.loaded.
+    // Wait for the live generation's first server tick, not script evaluation.
+    if(!battleServer)bind(e.server,true)
     // Native AI does not tick during a V2 human's turn either.
     Object.keys(guarded).forEach(function(id){
       var m=matches[id]
@@ -106,7 +109,7 @@ var bb2SendView=function(p,v){p.sendData('ccbsmp_bb2_view',{json:JSON.stringify(
     }
   })
   // Lock the opponent's tier at acceptance. Never use translated or custom names.
-  var battleServer
+  var battleServer,index
   function npcLevel(part){
     if(!part.isAI())return null
     if(typeof part.getVillager==='function'){
@@ -138,6 +141,7 @@ var bb2SendView=function(p,v){p.sendData('ccbsmp_bb2_view',{json:JSON.stringify(
   }
   function ended(session){
     var id=sid(session),m=matches[id];if(!m)return
+    index.forget(session)
     delete guarded[id]
     delete matches[id]
     if(m.state.winner==null)m.state.winner=-1
@@ -168,6 +172,7 @@ var bb2SendView=function(p,v){p.sendData('ccbsmp_bb2_view',{json:JSON.stringify(
         [String(session.p1.getDisplayName().getString()),String(session.p2.getDisplayName().getString())])}
       people.forEach(function(p,i){if(p)bb2NativeAdopt(p,i,session)})
       matches[sid(session)]=m
+      index.track(session)
       if(headless){
         queue.push(sid(session))
       }else{
@@ -177,17 +182,31 @@ var bb2SendView=function(p,v){p.sendData('ccbsmp_bb2_view',{json:JSON.stringify(
       return true
     }catch(err){
       console.error('原生对局初始化失败：'+err)
+      index.forget(session)
       delete guarded[sid(session)]
       delete matches[sid(session)];people.forEach(function(p){if(p){delete views[key(p)];bb2NativeRelease(p);bb2SendView(p,{v:1,mode:'closed'})}})
       // Never award loot for an adapter error. Let the accepted session clean up naturally.
       session.interrupt();return true
     }
   }
-  ServerEvents.loaded(function(e){battleServer=e.server;S.ccbsmpSetHooks(begin,ended)})
+  function bind(server,reload){
+    if(battleServer)return
+    bb2RefreshCatalog()
+    index=bb2SessionIndex(server)
+    // The old stop callback must release its own menus before it is replaced.
+    index.retire(reload)
+    S.ccbsmpSetHooks(begin,ended)
+    battleServer=server
+    console.info('[BB2] hooks bound: '+(reload?'reload':'startup')+' '+epoch)
+  }
+  ServerEvents.loaded(function(e){bind(e.server,false)})
   ServerEvents.unloaded(function(){
-    battleServer=null
-    Object.keys(matches).forEach(function(k){var m=matches[k];if(m&&!m.session.isEnded())m.session.interrupt()})
-    S.ccbsmpSetHooks(null,null);matches={};views={};queue=[];guarded={}
+    try{
+      Object.keys(matches).forEach(function(k){var m=matches[k];if(m&&!m.session.isEnded())m.session.interrupt()})
+    }finally{
+      S.ccbsmpSetHooks(null,null)
+      matches={};views={};queue=[];guarded={};battleServer=null
+    }
   })
   NetworkEvents.dataReceived('ccbsmp_bb2_input',function(e){var t=e.data;bb2NativeInput(e.player,t.getInt('menu'),t.getString('key'),t.getString('id'))})
   PlayerEvents.loggedOut(function(e){

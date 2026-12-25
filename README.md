@@ -18,7 +18,8 @@ pack/                           # packwiz 整合包目录
   mods/                         # 模组下载引用（*.pw.toml，按 side 安装）
   resourcepacks/                # 资源包下载引用
   shaderpacks/                  # 光影下载引用
-  config/                       # 整合包配置预留目录
+  config/                       # 整合包配置
+  configureddefaults/           # 首次启动选项及资源包顺序
   defaultconfigs/               # 新世界默认配置预留目录
   kubejs/
     assets/                     # 语言文件和客户端资源
@@ -31,6 +32,7 @@ pack/                           # packwiz 整合包目录
   ldlib2/assets/viscript_shop/shop/  # 工业补给、货币置换
   hotai/                        # 双端及仅客户端差分，见下方
 deploy/                         # 不进入 packwiz 索引
+  server/config/ordertocook/    # 餐厅订单奖励及配送参数
   server/hotai/                 # 仅专服差分
   production-mods.lock.json     # 正式服模组文件名和哈希
   templates/                    # 无凭据配置模板
@@ -60,14 +62,18 @@ README.md
 差分文件按目标类的包路径存放，文件名为 `<类名>.badiff`。例如，专服的区块卸载修复位于 `deploy/server/hotai/net/minecraft/server/level/ChunkMap.badiff`。
 
 ```text
-pack/hotai/                              # 11 个双端 + 4 个仅客户端
+pack/hotai/                              # 11 个双端 + 8 个仅客户端
   com/aelux/buddybattles/                # 对战会话、网络、牌桌和提示
   com/forsteri/createliquidfuel/         # 燃烧室
   com/ninni/species/                     # 绳圈、鱼叉、渲染和骨骼兼容
+  com/yanny/                             # ACI 和 ALI 登录阶段处理
+  net/minecraft/client/                  # 社交与聊天异步处理
   dev/ryanhcode/sable/                   # 物理关节
   dev/terminalmc/clientsort/             # 容器整理
   net/ty/createcraftedbeginning/         # 紫晶捕捉笼和物流仪表
-deploy/server/hotai/                     # 4 个仅专服
+deploy/server/hotai/                     # 8 个仅服务端
+  cn/breezeth/ordertocook/               # 订单计价和 Numismatics 找零
+  com/wildcard/buddycards/               # 巴迪钢充能器 V2 分面物流和批量均分
   com/ninni/species/                     # Flaminco
   me/cortex/voxy/                        # 可选联机、列车采样
   net/minecraft/server/level/            # ChunkMap 卸载修复
@@ -76,6 +82,9 @@ tools/
     patches.lock.json                    # 安装侧、目标 JAR、哈希和源码路径
     README.md                            # 构建说明
   species-rope-v2/                       # 绳圈与鱼叉补丁源码
+  buddy-charger-s2-v2/                   # 充能器 V2 及隔离测试
+  otc-economy-s2/                        # 餐厅经济、测试及收益模拟
+  client-stalls-s2/                      # 客户端登录和聊天补丁
   unload-fix-s2/                         # 卸载修复源码
   …                                      # 其他生成器见清单的 source 字段
 ```
@@ -84,7 +93,7 @@ tools/
 
 ## [模组、资源包和光影列表](docs/catalog.md)
 
-v2.2 客户端 216 个 JAR，正式服 184 个，其中 182 个相同。按文件计数，不拆分 HexBundle 等合并包。安装侧来自发布包与正式服基线的交叉核对，不是单纯照搬客户端 mrpack 的环境标记。VSS（`lss`）在双端，Voxy 本体和 DirectAuth 仅在专服。
+按 2.2.1 仓库锁文件，客户端 220 个 JAR，服务端 185 个，其中 183 个相同。按文件计数，不拆分 HexBundle 等合并包。清单包含仓库新增的模组，不等同于当前运行中的实例。VSS（`lss`）在双端，Voxy 本体和 DirectAuth 仅在专服。
 
 - [模组清单](tools/test-mods.lock.json)记录 Test 与专服的并集；[正式服基线](deploy/production-mods.lock.json)按文件名和 SHA-256 校验专服子集。禁用文件不计入。
 - [资源与光影清单](tools/resources.lock.json)含 4 个外部资源包和 3 款光影。默认使用 Complementary Reimagined；Photon 是 Test 新增的可选项，默认不下载。Helian 本地编辑版只记录指纹。

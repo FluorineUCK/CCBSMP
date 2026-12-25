@@ -1,5 +1,23 @@
 [
   {
+    "path": "hotai/cn/breezeth/ordertocook/core/OrderGenerator.badiff",
+    "side": "server",
+    "sha256": "8e1cd3724fb2c7ac9b0faaa5896e45663d085ece32b63a323baa93f2bd293a15",
+    "target_mod_id": "ordertocook",
+    "target_file": "[下单了] ordertocook-1.3.6-neoforge1.21.1.jar",
+    "target_jar_sha256": "78c6070a0f6db59660b45ba37d5fbc653228a5907483cebf404206a550a347d1",
+    "source": "tools/otc-economy-s2"
+  },
+  {
+    "path": "hotai/cn/breezeth/ordertocook/util/CoinUtils.badiff",
+    "side": "server",
+    "sha256": "281b44f3ee53ab6b15273b12ecb620d1bce89be30c1dfce6cb440f103cfcd4dd",
+    "target_mod_id": "ordertocook",
+    "target_file": "[下单了] ordertocook-1.3.6-neoforge1.21.1.jar",
+    "target_jar_sha256": "78c6070a0f6db59660b45ba37d5fbc653228a5907483cebf404206a550a347d1",
+    "source": "tools/otc-economy-s2"
+  },
+  {
     "path": "hotai/com/aelux/buddybattles/client/BattleScreen.badiff",
     "side": "client",
     "sha256": "9f660d08c927dacb3fdb0964c51d803901a65463a763515e8fa74b4e879cd99f",
@@ -108,6 +126,42 @@
     "source": "tools/species-rope-v2"
   },
   {
+    "path": "hotai/com/wildcard/buddycards/Buddycards.badiff",
+    "side": "server",
+    "sha256": "60661360c96b1b9cb5592abfd32e5595e15d70daa7db72ec09e17af66c012031",
+    "target_mod_id": "buddycards",
+    "target_file": "[巴迪卡牌] buddycards-1.21.1-5.2.2.jar",
+    "target_jar_sha256": "4094d04af74904aa7a5c5e7b167c1425aeab8d2382e957c7e9b6abf0f9bcbdae",
+    "source": "tools/buddy-charger-s2-v2"
+  },
+  {
+    "path": "hotai/com/wildcard/buddycards/block/entity/BuddysteelChargerBlockEntity.badiff",
+    "side": "server",
+    "sha256": "62e809a8516b9851840e418098162a3ad5475452c83c890ea0775d04e714baf7",
+    "target_mod_id": "buddycards",
+    "target_file": "[巴迪卡牌] buddycards-1.21.1-5.2.2.jar",
+    "target_jar_sha256": "4094d04af74904aa7a5c5e7b167c1425aeab8d2382e957c7e9b6abf0f9bcbdae",
+    "source": "tools/buddy-charger-s2-v2"
+  },
+  {
+    "path": "hotai/com/yanny/aci/manager/CoreClientRegistry.badiff",
+    "side": "client",
+    "sha256": "a5384c769309ca6d01bd4c27bc319c95bbcfa6758a073017eaeffbbd761bd503",
+    "target_mod_id": "aci",
+    "target_file": "AdvancedCoreInfo-neoforge-1.21.1-1.6.0.jar",
+    "target_jar_sha256": "1368ff938b4b54abcbe54f3a45ab6d60c6fd5c6fc80f2cddca5a3ffc11750a3a",
+    "source": "tools/client-stalls-s2"
+  },
+  {
+    "path": "hotai/com/yanny/ali/jei/compatibility/JeiCompatibility.badiff",
+    "side": "client",
+    "sha256": "e6aaecc745cd4348eefc32f438d72a16c6aea58c07ef3a8c3602ec7ad4d3a6da",
+    "target_mod_id": "ali",
+    "target_file": "[高级战利品信息显示] AdvancedLootInfo-neoforge-1.21.1-2.6.0.jar",
+    "target_jar_sha256": "d296d55dc3f206ad841c1da0e0364516a1498a51e089a5aaed2372f5b96bf88e",
+    "source": "tools/client-stalls-s2"
+  },
+  {
     "path": "hotai/dev/ryanhcode/sable/physics/impl/rapier/RapierPhysicsPipeline.badiff",
     "side": "both",
     "sha256": "971082aca3fbf53ab9df231536052107c46a91241f96713c20bbaa1467c1bd99",
@@ -142,6 +196,24 @@
     "target_file": "voxy超远视野-0.4.14-1.21.1-neoforge-alpha.jar",
     "target_jar_sha256": "ea118067cfebd9b479ca267abb5dcd9f67baad1ae1389ff678bc264589a0baa5",
     "source": "tools/voxy-optional-s2"
+  },
+  {
+    "path": "hotai/net/minecraft/client/gui/screens/social/PlayerSocialManager.badiff",
+    "side": "client",
+    "sha256": "b795b39b3e3a98c6763436fa2c75f519ef29c73f530a8f3ee3e44dbb3ae1428e",
+    "target_mod_id": "minecraft",
+    "target_file": "client-1.21.1-20240808.144430-srg.jar",
+    "target_jar_sha256": "a649bd3ce77f122d0f83ae1b37b4b303e662470f928b9bee5fbc76580805ffd4",
+    "source": "tools/client-stalls-s2"
+  },
+  {
+    "path": "hotai/net/minecraft/client/multiplayer/chat/ChatListener.badiff",
+    "side": "client",
+    "sha256": "a2db0c89684a57bab86febe6918fe649ee9c6dc5f870550b6682bbf03b348f3a",
+    "target_mod_id": "minecraft",
+    "target_file": "neoforge-21.1.265-client.jar",
+    "target_jar_sha256": "374997701b28d3c9374d5dd5fa8bdd96e4143a6786ccba660246b4451a0be23d",
+    "source": "tools/client-stalls-s2"
   },
   {
     "path": "hotai/net/minecraft/server/level/ChunkMap.badiff",

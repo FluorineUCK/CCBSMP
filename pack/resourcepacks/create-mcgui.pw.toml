@@ -1,13 +1,13 @@
-# Imported version: 2.14.0
+# Imported version: 2.15.0
 name = "Create mcGUI"
-filename = "create_mcGUI_v2.14.0.zip"
+filename = "create_mcGUI_v2.15.0.zip"
 side = "client"
 
 [download]
-url = "https://mediafilez.forgecdn.net/files/10172/87/create_mcGUI_v2.14.0.zip"
+url = "https://mediafilez.forgecdn.net/files/10479/685/create_mcGUI_v2.15.0.zip"
 hash-format = "sha256"
-hash = "2926f75c23a115272c2934c112f913d41487254d9e0d8d69d217f65bb2459c95"
+hash = "1b3204cc7ee4dde9c4aa94079ebf715f33702718d288fb2265634a0fb165a1a7"
 
 [update.curseforge]
 project-id = 1674897
-file-id = 10172087
+file-id = 10479685

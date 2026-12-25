@@ -1,6 +1,6 @@
 // Keep true native vanilla cards playable without flattening unported native abilities.
 // Run after registry bootstrap and data pack tags. All in-memory decks remain rules snapshots.
-ServerEvents.loaded(function(){
+function bb2RefreshCatalog(){
   var prefix='com.aelux.buddybattles.engine.'
   var R=Java.loadClass(prefix+'CardBattleStatsRegistry'),tags=Java.loadClass(prefix+'CardTags')
   var iter=R.getAllRegisteredItems().iterator(),count=0
@@ -25,4 +25,41 @@ ServerEvents.loaded(function(){
     })
   })
   console.info('[BB2] 已接入 '+count+' 张额外的原生白板牌')
-})
+}
+
+// Server scripts cannot write global. Keep just the native lookup keys while a
+// match is live, including headless proxy matches with no connected player.
+function bb2SessionIndex(server){
+  var root=server.persistentData,key='ccbsmp_bb2_active'
+  var manager=Java.loadClass('com.aelux.buddybattles.session.BattleSessionManager').INSTANCE
+  function interrupt(id,expected){
+    var s=manager.get(id).orElse(null)
+    if(s && s.ccbsmpOwnsRules && !s.isEnded() && (!expected || String(s.sessionId)===expected))s.interrupt()
+  }
+  return {
+    track:function(s){
+      var tag=root.getCompound(key)
+      tag.putUUID(String(s.sessionId),s.p1.getParticipantId())
+      root.put(key,tag)
+    },
+    forget:function(s){
+      var tag=root.getCompound(key)
+      tag.remove(String(s.sessionId))
+      if(tag.isEmpty())root.remove(key)
+    },
+    retire:function(reload){
+      if(reload){
+        // The old stop hook can mutate the original tag during interrupt().
+        var saved=root.getCompound(key).copy(),keys=saved.getAllKeys().iterator()
+        while(keys.hasNext()){
+          var k=String(keys.next())
+          if(saved.hasUUID(k))interrupt(saved.getUUID(k),k)
+        }
+        // First upgrade from a script with no session index.
+        var players=server.getPlayerList().getPlayers().iterator()
+        while(players.hasNext())interrupt(players.next().profile.getId(),null)
+      }
+      root.remove(key)
+    }
+  }
+}
